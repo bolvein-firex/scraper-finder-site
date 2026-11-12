@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-12T20:50:10.764Z",
+  "generatedAt": "2026-11-12T22:50:08.855Z",
   "orgCount": 4,
-  "actorCount": 407,
+  "actorCount": 408,
   "actors": [
     {
       "id": "vexaloom-labs~linkedin-people-search-by-name-with-company",
@@ -36253,6 +36253,96 @@
       "popularity": 1
     },
     {
+      "id": "dataspryva~bed-bath-and-beyond-price-and-rewards-scraper",
+      "actorId": "QSbHlUkcMGIxMZfPM",
+      "title": "Bed Bath & Beyond Price & Rewards Scraper",
+      "description": "Search bedbathandbeyond.com by keyword or home-goods department and get price, sale price, brand, rating, review count, images, two-day-shipping eligibility and Welcome Rewards cash-back data. No login or proxy required.",
+      "categories": [
+        "ECOMMERCE",
+        "AUTOMATION",
+        "DEVELOPER_TOOLS"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/FYgg5zmg3Tl0mymEEF1BTSPFAOznePqicErmRAeBHWM/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20venE4bEticEx6VGpHRGF5UEMtYWN0b3ItUVNiSGxVa2NNR0l4TVpmUE0tQ0tOUHliUFQ2Yi1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/dataspryva/bed-bath-and-beyond-price-and-rewards-scraper",
+      "stats": {
+        "totalBuilds": 1,
+        "totalRuns": 0,
+        "totalUsers": 1,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "actorReviewCount": 0,
+        "actorReviewRating": 0,
+        "bookmarkCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "isPPEPlatformUsagePaidByUser": true,
+        "minimalMaxTotalChargeUsd": null,
+        "isPriceChangeNotificationSuppressed": false,
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                },
+                "PLATINUM": {
+                  "tieredEventPriceUsd": 0.03
+                },
+                "DIAMOND": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                },
+                "PLATINUM": {
+                  "tieredEventPriceUsd": 0.00049
+                },
+                "DIAMOND": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "createdAt": "2026-11-12T22:11:47.017Z",
+        "startedAt": "2026-11-12T22:11:47.017Z",
+        "apifyMarginPercentage": 0.2
+      },
+      "readmeSummary": "",
+      "successRate": null,
+      "popularity": 1
+    },
+    {
       "id": "nimbryxo-studio~bestcolleges-program-rankings-and-tuition-scraper",
       "actorId": "uCkGJlviVUcd8Xosy",
       "title": "BestColleges Program Rankings & Tuition Scraper",
@@ -36633,7 +36723,7 @@
       "pictureUrl": "https://images.apifyusercontent.com/ehymfn55bJ9ZPdFuJq5ljK6EiPn-Iezsf62AyrmCVVY/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20venE4bEticEx6VGpHRGF5UEMtYWN0b3ItV3l4d09kRTZTdTZxU3R6Z1ItZkRralFOcWxmeS1sb2dvLnBuZw.webp",
       "url": "https://apify.com/dataspryva/flashscore-live-match-score-and-status-tracker",
       "stats": {
-        "totalBuilds": 1,
+        "totalBuilds": 2,
         "totalRuns": 0,
         "totalUsers": 1,
         "totalUsers7Days": 0,
@@ -38085,7 +38175,7 @@
       "pictureUrl": "https://images.apifyusercontent.com/R1LpRV9OBGg_2YR6zIS1K-oOiRApVjIDPSZPUG59pp8/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3ItcGgzY3dmUEpnZXlzRml0OU4td2hhZWN1c094Ri1sb2dvLnBuZw.webp",
       "url": "https://apify.com/vexaloom-labs/multi-site-recipe-and-nutrition-data-extractor",
       "stats": {
-        "totalBuilds": 1,
+        "totalBuilds": 2,
         "totalRuns": 0,
         "totalUsers": 1,
         "totalUsers7Days": 0,
