@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-12T07:17:31.799Z",
+  "generatedAt": "2026-11-12T09:50:11.271Z",
   "orgCount": 4,
-  "actorCount": 394,
+  "actorCount": 395,
   "actors": [
     {
       "id": "vexaloom-labs~linkedin-people-search-by-name-with-company",
@@ -1000,13 +1000,13 @@
       "pictureUrl": "https://images.apifyusercontent.com/ZY2N8VsK0oq5SuW3p74TmP7paW7VtnjIEGcCF9rZBWQ/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vSVlnQkRpWHRIT2lqQWFVZWwtYWN0b3Itc1dJYUFPdWF1NWRFZ1RyUEEtSkEzS1JYVGM1ZC1sb2dvLnBuZw.webp",
       "url": "https://apify.com/nimbryxo-studio/booking-com-hotel-price-and-amenity-search-scraper",
       "stats": {
-        "totalBuilds": 4,
-        "totalRuns": 33,
+        "totalBuilds": 5,
+        "totalRuns": 35,
         "totalUsers": 3,
         "totalUsers7Days": 2,
         "totalUsers30Days": 2,
         "totalUsers90Days": 2,
-        "lastRunStartedAt": "2026-11-11T22:42:42.224Z",
+        "lastRunStartedAt": "2026-11-12T07:15:51.042Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
@@ -6976,7 +6976,7 @@
       "pictureUrl": "",
       "url": "https://apify.com/dataspryva/century-21-listings-and-property-detail-finder",
       "stats": {
-        "totalBuilds": 1,
+        "totalBuilds": 2,
         "totalRuns": 1,
         "totalUsers": 2,
         "totalUsers7Days": 1,
@@ -6985,7 +6985,14 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-11T16:12:26.436Z"
+        "lastRunStartedAt": "2026-11-11T16:12:26.436Z",
+        "publicActorRunStats30Days": {
+          "ABORTED": 0,
+          "FAILED": 0,
+          "SUCCEEDED": 1,
+          "TIMED-OUT": 0,
+          "TOTAL": 1
+        }
       },
       "pricing": {
         "pricingModel": "PAY_PER_EVENT",
@@ -7051,7 +7058,7 @@
         "apifyMarginPercentage": 0.2
       },
       "readmeSummary": "",
-      "successRate": null,
+      "successRate": 100,
       "popularity": 102
     },
     {
@@ -11189,8 +11196,8 @@
       "pictureUrl": "https://images.apifyusercontent.com/_sUr5wBBCBpgOb5OFWgb8ujyLJiHe4cYYe54AuqK2-Q/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vSVlnQkRpWHRIT2lqQWFVZWwtYWN0b3ItNWxXd3VRSDhkWjZMcEU0QVUtUUh3eU9hRlpMVi1sb2dvLnBuZw.webp",
       "url": "https://apify.com/nimbryxo-studio/glassdoor-employee-reviews-with-full-ratings",
       "stats": {
-        "totalBuilds": 7,
-        "totalRuns": 37,
+        "totalBuilds": 8,
+        "totalRuns": 38,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -11198,7 +11205,7 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-11T05:38:28.172Z",
+        "lastRunStartedAt": "2026-11-12T08:06:42.623Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 3,
@@ -16440,7 +16447,7 @@
       "pictureUrl": "",
       "url": "https://apify.com/vexaloom-labs/jobsdb-hong-kong-and-thailand-job-listings",
       "stats": {
-        "totalBuilds": 1,
+        "totalBuilds": 2,
         "totalRuns": 1,
         "totalUsers": 2,
         "totalUsers7Days": 1,
@@ -16449,7 +16456,14 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-11T19:12:26.842Z"
+        "lastRunStartedAt": "2026-11-11T19:12:26.842Z",
+        "publicActorRunStats30Days": {
+          "ABORTED": 0,
+          "FAILED": 0,
+          "SUCCEEDED": 1,
+          "TIMED-OUT": 0,
+          "TOTAL": 1
+        }
       },
       "pricing": {
         "pricingModel": "PAY_PER_EVENT",
@@ -16515,7 +16529,7 @@
         "apifyMarginPercentage": 0.2
       },
       "readmeSummary": "",
-      "successRate": null,
+      "successRate": 100,
       "popularity": 102
     },
     {
@@ -20750,7 +20764,7 @@
       "pictureUrl": "",
       "url": "https://apify.com/vexaloom-labs/propwire-distressed-and-high-equity-property-lead",
       "stats": {
-        "totalBuilds": 1,
+        "totalBuilds": 2,
         "totalRuns": 1,
         "totalUsers": 2,
         "totalUsers7Days": 1,
@@ -20759,7 +20773,14 @@
         "lastRunStartedAt": "2026-11-11T14:12:28.100Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
-        "bookmarkCount": 0
+        "bookmarkCount": 0,
+        "publicActorRunStats30Days": {
+          "ABORTED": 0,
+          "FAILED": 0,
+          "SUCCEEDED": 1,
+          "TIMED-OUT": 0,
+          "TOTAL": 1
+        }
       },
       "pricing": {
         "pricingModel": "PAY_PER_EVENT",
@@ -20825,7 +20846,7 @@
         "apifyMarginPercentage": 0.2
       },
       "readmeSummary": "",
-      "successRate": null,
+      "successRate": 100,
       "popularity": 102
     },
     {
@@ -36219,6 +36240,96 @@
       "popularity": 2
     },
     {
+      "id": "nimbryxo-studio~bestcolleges-program-rankings-and-tuition-scraper",
+      "actorId": "uCkGJlviVUcd8Xosy",
+      "title": "BestColleges Program Rankings & Tuition Scraper",
+      "description": "Scrape ranked US college programs and school profiles from BestColleges (bestcolleges.com). Fetch ranked schools with tuition, admission rates, retention, and earnings data; school profiles; or program pages from subject hubs.",
+      "categories": [
+        "AUTOMATION",
+        "LEAD_GENERATION",
+        "JOBS"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/k1R9I9RJtB0-EHkxcmd_IuXVzKjFHfzjMLPlW3tO0CU/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vSVlnQkRpWHRIT2lqQWFVZWwtYWN0b3ItdUNrR0psdmlWVWNkOFhvc3ktQWlRY1VhS1Fzcy1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/nimbryxo-studio/bestcolleges-program-rankings-and-tuition-scraper",
+      "stats": {
+        "totalBuilds": 1,
+        "totalRuns": 0,
+        "totalUsers": 1,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "actorReviewCount": 0,
+        "actorReviewRating": 0,
+        "bookmarkCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "isPPEPlatformUsagePaidByUser": true,
+        "minimalMaxTotalChargeUsd": null,
+        "isPriceChangeNotificationSuppressed": false,
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                },
+                "PLATINUM": {
+                  "tieredEventPriceUsd": 0.03
+                },
+                "DIAMOND": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                },
+                "PLATINUM": {
+                  "tieredEventPriceUsd": 0.00049
+                },
+                "DIAMOND": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "createdAt": "2026-11-12T09:11:41.833Z",
+        "startedAt": "2026-11-12T09:11:41.833Z",
+        "apifyMarginPercentage": 0.2
+      },
+      "readmeSummary": "",
+      "successRate": null,
+      "popularity": 1
+    },
+    {
       "id": "dataspryva~finn-no-marketplace-vehicles-property-and-jobs",
       "actorId": "FcHMEQHyrUmDEhLWS",
       "title": "Finn.no Marketplace, Vehicles, Property & Jobs Extractor",
@@ -36321,7 +36432,7 @@
       "pictureUrl": "https://images.apifyusercontent.com/OYxZ2EdPyKKRMfsuRuVlSVRHgF1L-77wDue51rMBraI/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3ItYzA4c3I3OFp0T2ZhSWJmdnctQ29YZk40RHdXZC1sb2dvLnBuZw.webp",
       "url": "https://apify.com/vexaloom-labs/getyourguide-activity-pricing-and-highlights",
       "stats": {
-        "totalBuilds": 1,
+        "totalBuilds": 2,
         "totalRuns": 0,
         "totalUsers": 1,
         "totalUsers7Days": 0,
@@ -37698,7 +37809,7 @@
       "pictureUrl": "https://images.apifyusercontent.com/BqiFrmdwTK0BaqLUQgZjHcjOku1bb3B7OPf_ri_wgeU/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3ItVG5lc2ZncUNnUGZqZXFjb1ItR2hzOWdGNkE0RC1sb2dvLnBuZw.webp",
       "url": "https://apify.com/vexaloom-labs/subito-it-classifieds-search-and-price-extractor",
       "stats": {
-        "totalBuilds": 1,
+        "totalBuilds": 2,
         "totalRuns": 0,
         "totalUsers": 1,
         "totalUsers7Days": 0,
@@ -38458,7 +38569,7 @@
       "pictureUrl": "https://images.apifyusercontent.com/dLpZuYoOLbf-IrcpXnZzMsTNpTbA7eHZhI5mTSWEFto/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20venE4bEticEx6VGpHRGF5UEMtYWN0b3ItQ1dNdEg3cGRXSFNZZzA5ZkstdlZWczlrSTJFMi1sb2dvLnBuZw.webp",
       "url": "https://apify.com/dataspryva/yelp-business-profile-hours-and-menu-extractor",
       "stats": {
-        "totalBuilds": 1,
+        "totalBuilds": 2,
         "totalRuns": 0,
         "totalUsers": 1,
         "totalUsers7Days": 0,
