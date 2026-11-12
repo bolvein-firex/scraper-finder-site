@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-12T10:50:14.689Z",
+  "generatedAt": "2026-11-12T12:50:12.705Z",
   "orgCount": 4,
-  "actorCount": 396,
+  "actorCount": 397,
   "actors": [
     {
       "id": "vexaloom-labs~linkedin-people-search-by-name-with-company",
@@ -8453,7 +8453,7 @@
       "pictureUrl": "https://images.apifyusercontent.com/PPm5DTCx5Votg7OGrkmQDcNjF8B88qWpbUodZ-o7i1A/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vSVlnQkRpWHRIT2lqQWFVZWwtYWN0b3ItWVF1dURJcGtYT3UweEVQUTEtUjZiOGljT0ZEeS1sb2dvLnBuZw.webp",
       "url": "https://apify.com/nimbryxo-studio/doordash-store-menu-and-faq-data-finder",
       "stats": {
-        "totalBuilds": 1,
+        "totalBuilds": 2,
         "totalRuns": 1,
         "totalUsers": 2,
         "totalUsers7Days": 1,
@@ -21162,13 +21162,13 @@
       "pictureUrl": "",
       "url": "https://apify.com/nimbryxo-studio/quora-space-activity-and-content-change-monitor",
       "stats": {
-        "totalBuilds": 1,
-        "totalRuns": 1,
+        "totalBuilds": 3,
+        "totalRuns": 2,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-11T15:12:26.629Z",
+        "lastRunStartedAt": "2026-11-12T11:25:47.825Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
@@ -21751,7 +21751,7 @@
       "pictureUrl": "https://images.apifyusercontent.com/_iYIDFGick2AZetbuyJwQtvr1fJkUGCV3Zw4YEvhlJg/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vSVlnQkRpWHRIT2lqQWFVZWwtYWN0b3ItalZyM0xWMVFjTU92eWxrV2Ytb01JV2xqMHVvVi1sb2dvLnBuZw.webp",
       "url": "https://apify.com/nimbryxo-studio/reddit-post-comment-thread-and-filter-extractor",
       "stats": {
-        "totalBuilds": 1,
+        "totalBuilds": 2,
         "totalRuns": 6,
         "totalUsers": 2,
         "totalUsers7Days": 1,
@@ -36351,6 +36351,96 @@
       "popularity": 1
     },
     {
+      "id": "dataspryva~copart-auction-lot-finder-by-search-url",
+      "actorId": "d2EK0rlchMTYqagut",
+      "title": "Copart Auction Lot Finder by Search URL",
+      "description": "Paste any Copart.com search or lot URL to get vehicle specs, VIN, damage, odometer, current bid, title details, auction date, and photos for each lot.",
+      "categories": [
+        "AUTOMATION",
+        "ECOMMERCE",
+        "LEAD_GENERATION"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/SUY_SWrcqTMFk4fZ1nCLX-RFoErhVgluXD4gSXyMx4k/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20venE4bEticEx6VGpHRGF5UEMtYWN0b3ItZDJFSzBybGNoTVRZcWFndXQtaThTZFhxZ2xrSS1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/dataspryva/copart-auction-lot-finder-by-search-url",
+      "stats": {
+        "totalBuilds": 1,
+        "totalRuns": 0,
+        "totalUsers": 1,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "actorReviewCount": 0,
+        "actorReviewRating": 0,
+        "bookmarkCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "isPPEPlatformUsagePaidByUser": true,
+        "minimalMaxTotalChargeUsd": null,
+        "isPriceChangeNotificationSuppressed": false,
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                },
+                "PLATINUM": {
+                  "tieredEventPriceUsd": 0.03
+                },
+                "DIAMOND": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                },
+                "PLATINUM": {
+                  "tieredEventPriceUsd": 0.00049
+                },
+                "DIAMOND": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "createdAt": "2026-11-12T12:12:04.213Z",
+        "startedAt": "2026-11-12T12:12:04.213Z",
+        "apifyMarginPercentage": 0.2
+      },
+      "readmeSummary": "",
+      "successRate": null,
+      "popularity": 1
+    },
+    {
       "id": "dataspryva~finn-no-marketplace-vehicles-property-and-jobs",
       "actorId": "FcHMEQHyrUmDEhLWS",
       "title": "Finn.no Marketplace, Vehicles, Property & Jobs Extractor",
@@ -36363,7 +36453,7 @@
       "pictureUrl": "https://images.apifyusercontent.com/Jlxc0rB8MPt0ZM6khdvdZAl6yqzXUizIPDNZu8L8bzo/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20venE4bEticEx6VGpHRGF5UEMtYWN0b3ItRmNITUVRSHlyVW1ERWhMV1MtWFc5V2xlR2RXZi1sb2dvLnBuZw.webp",
       "url": "https://apify.com/dataspryva/finn-no-marketplace-vehicles-property-and-jobs",
       "stats": {
-        "totalBuilds": 1,
+        "totalBuilds": 2,
         "totalRuns": 0,
         "totalUsers": 1,
         "totalUsers7Days": 0,
@@ -37553,7 +37643,7 @@
       "pictureUrl": "https://images.apifyusercontent.com/enASRJPp8lcxASi4zKt0OuuhS0kerHNSW1OponeIppI/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3ItZUJ6WXNtYzJMdXc2bGVWNUUtWGJ4SWJpNG9lYi1sb2dvLnBuZw.webp",
       "url": "https://apify.com/vexaloom-labs/odysee-video-search-by-keyword-channel-and-tag",
       "stats": {
-        "totalBuilds": 1,
+        "totalBuilds": 2,
         "totalRuns": 0,
         "totalUsers": 1,
         "totalUsers7Days": 0,
@@ -38592,7 +38682,7 @@
       "pictureUrl": "https://images.apifyusercontent.com/JyjOJfSUagchvJapUbIZGqCtCQoYFCjNT07o37JA97E/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vSVlnQkRpWHRIT2lqQWFVZWwtYWN0b3ItYnhLaEF3WUF3M0lxMjNuVVYtV3hVZDJqNDVQcy1sb2dvLnBuZw.webp",
       "url": "https://apify.com/nimbryxo-studio/wildberries-product-price-and-review-scraper",
       "stats": {
-        "totalBuilds": 1,
+        "totalBuilds": 2,
         "totalRuns": 0,
         "totalUsers": 1,
         "totalUsers7Days": 0,
