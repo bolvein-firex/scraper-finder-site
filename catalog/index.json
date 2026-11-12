@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-12T17:50:08.406Z",
+  "generatedAt": "2026-11-12T19:50:11.069Z",
   "orgCount": 4,
-  "actorCount": 405,
+  "actorCount": 406,
   "actors": [
     {
       "id": "vexaloom-labs~linkedin-people-search-by-name-with-company",
@@ -36163,6 +36163,96 @@
       "popularity": 2
     },
     {
+      "id": "nimbryxo-studio~10times-trade-show-and-conference-finder-by-city",
+      "actorId": "vdv14gWsIHotcJPdP",
+      "title": "10times Trade Show & Conference Finder by City",
+      "description": "Find trade shows, conferences, workshops, and festivals listed on 10times.com by city, country, date range, or category, with venue, organizer, and attendance details.",
+      "categories": [
+        "TRAVEL",
+        "LEAD_GENERATION",
+        "OTHER"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/2KwK_qrXdRO-I77gJ2v-orsuwq1J3-wU5483O775TMs/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vSVlnQkRpWHRIT2lqQWFVZWwtYWN0b3ItdmR2MTRnV3NJSG90Y0pQZFAtNjNkdmdEOHpiby1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/nimbryxo-studio/10times-trade-show-and-conference-finder-by-city",
+      "stats": {
+        "totalBuilds": 1,
+        "totalRuns": 0,
+        "totalUsers": 1,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "actorReviewCount": 0,
+        "actorReviewRating": 0,
+        "bookmarkCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "isPPEPlatformUsagePaidByUser": true,
+        "minimalMaxTotalChargeUsd": null,
+        "isPriceChangeNotificationSuppressed": false,
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                },
+                "PLATINUM": {
+                  "tieredEventPriceUsd": 0.03
+                },
+                "DIAMOND": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                },
+                "PLATINUM": {
+                  "tieredEventPriceUsd": 0.00049
+                },
+                "DIAMOND": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "createdAt": "2026-11-12T19:11:37.679Z",
+        "startedAt": "2026-11-12T19:11:37.679Z",
+        "apifyMarginPercentage": 0.2
+      },
+      "readmeSummary": "",
+      "successRate": null,
+      "popularity": 1
+    },
+    {
       "id": "nimbryxo-studio~bestcolleges-program-rankings-and-tuition-scraper",
       "actorId": "uCkGJlviVUcd8Xosy",
       "title": "BestColleges Program Rankings & Tuition Scraper",
@@ -37152,7 +37242,7 @@
       "pictureUrl": "https://images.apifyusercontent.com/pKoESuggn5vtBgMzRI7LzQj4uSLxUZuHufzVNLKwy0E/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdG5CVmp0M0NYbWNVckVFM0wtYWN0b3ItWU1yNDlDbDU2dXJWUGJmekItdkRvaUExTTlkVC1sb2dvLnBuZw.webp",
       "url": "https://apify.com/xyrelith-data/jobteaser-graduate-and-internship-listings-finder",
       "stats": {
-        "totalBuilds": 1,
+        "totalBuilds": 2,
         "totalRuns": 0,
         "totalUsers": 1,
         "totalUsers7Days": 0,
@@ -38183,7 +38273,7 @@
       "pictureUrl": "https://images.apifyusercontent.com/sgpB_lWhbmGbI5LRUUHjQr586dgI1T1FznkEd5kZAM0/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3ItUFBlYU5laW56aFFHQk5ERnUtaHFVTjhpSkpkcy1sb2dvLnBuZw.webp",
       "url": "https://apify.com/vexaloom-labs/olx-pl-used-car-listings-by-make-and-fuel-type",
       "stats": {
-        "totalBuilds": 1,
+        "totalBuilds": 2,
         "totalRuns": 0,
         "totalUsers": 1,
         "totalUsers7Days": 0,
@@ -38461,7 +38551,7 @@
       "pictureUrl": "https://images.apifyusercontent.com/MCjNrOXTO78NQTUrGSzINo4sreVwSSfbcp8otbAgu6w/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdG5CVmp0M0NYbWNVckVFM0wtYWN0b3ItTHhjWmV4MkJBb1Bvbmt5clEtSThSZXVzNHJmWi1sb2dvLnBuZw.webp",
       "url": "https://apify.com/xyrelith-data/reddit-keyword-monitor-with-score-and-karma",
       "stats": {
-        "totalBuilds": 1,
+        "totalBuilds": 2,
         "totalRuns": 0,
         "totalUsers": 1,
         "totalUsers7Days": 0,
@@ -38641,7 +38731,7 @@
       "pictureUrl": "https://images.apifyusercontent.com/2pillOQhvWq9QWZlPa1mVm3QO37IMWL_H8Va2KTxnQ8/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdG5CVmp0M0NYbWNVckVFM0wtYWN0b3ItRHFic01sZWZqRHY5Q3JSNDYtYVFra1lmTWJlUi1sb2dvLnBuZw.webp",
       "url": "https://apify.com/xyrelith-data/snapchat-spotlight-video-transcript-extractor",
       "stats": {
-        "totalBuilds": 1,
+        "totalBuilds": 2,
         "totalRuns": 0,
         "totalUsers": 1,
         "totalUsers7Days": 0,
