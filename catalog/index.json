@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-12T09:50:11.271Z",
+  "generatedAt": "2026-11-12T10:50:14.689Z",
   "orgCount": 4,
-  "actorCount": 395,
+  "actorCount": 396,
   "actors": [
     {
       "id": "vexaloom-labs~linkedin-people-search-by-name-with-company",
@@ -116,21 +116,21 @@
       "url": "https://apify.com/vexaloom-labs/tiktok-keyword-search-and-discovery-scraper",
       "stats": {
         "totalBuilds": 7,
-        "totalRuns": 72,
+        "totalRuns": 73,
         "totalUsers": 15,
         "totalUsers7Days": 5,
         "totalUsers30Days": 9,
         "totalUsers90Days": 9,
-        "lastRunStartedAt": "2026-11-11T07:05:22.950Z",
+        "lastRunStartedAt": "2026-11-12T07:07:07.772Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
-          "ABORTED": 5,
+          "ABORTED": 6,
           "FAILED": 9,
           "SUCCEEDED": 49,
           "TIMED-OUT": 2,
-          "TOTAL": 65
+          "TOTAL": 66
         }
       },
       "pricing": {
@@ -197,7 +197,7 @@
         "apifyMarginPercentage": 0.2
       },
       "readmeSummary": "",
-      "successRate": 75,
+      "successRate": 74,
       "popularity": 915
     },
     {
@@ -214,21 +214,21 @@
       "url": "https://apify.com/vexaloom-labs/facebook-page-and-profile-finder-by-keyword-or-url",
       "stats": {
         "totalBuilds": 3,
-        "totalRuns": 449,
+        "totalRuns": 450,
         "totalUsers": 7,
         "totalUsers7Days": 1,
         "totalUsers30Days": 4,
         "totalUsers90Days": 4,
-        "lastRunStartedAt": "2026-11-11T06:47:24.682Z",
+        "lastRunStartedAt": "2026-11-12T06:13:00.904Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 22,
           "FAILED": 3,
-          "SUCCEEDED": 419,
+          "SUCCEEDED": 420,
           "TIMED-OUT": 0,
-          "TOTAL": 444
+          "TOTAL": 445
         }
       },
       "pricing": {
@@ -297,6 +297,104 @@
       "readmeSummary": "",
       "successRate": 94,
       "popularity": 407
+    },
+    {
+      "id": "dataspryva~reddit-subreddit-profile-rules-and-post-filter",
+      "actorId": "ArU0Lx9NfPdbDYHu8",
+      "title": "Reddit Subreddit Profile, Rules & Post Filter Scraper",
+      "description": "Scrape full community intelligence for any subreddit: description, subscriber count, active users, weekly activity, posting rules, wiki pages, icons/colors and settings - plus optional recent posts. No API key or login.",
+      "categories": [
+        "SOCIAL_MEDIA",
+        "AUTOMATION",
+        "LEAD_GENERATION"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/iLV11SrfCiq97laCZ3Mj7_hO-RaNmOBVQIYZaC6bzuU/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20venE4bEticEx6VGpHRGF5UEMtYWN0b3ItQXJVMEx4OU5mUGRiRFlIdTgtV2VpSDNGUFJiQS1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/dataspryva/reddit-subreddit-profile-rules-and-post-filter",
+      "stats": {
+        "totalBuilds": 2,
+        "totalRuns": 15,
+        "totalUsers": 4,
+        "totalUsers7Days": 4,
+        "totalUsers30Days": 4,
+        "totalUsers90Days": 4,
+        "lastRunStartedAt": "2026-11-12T02:44:37.903Z",
+        "actorReviewCount": 0,
+        "actorReviewRating": 0,
+        "bookmarkCount": 0,
+        "publicActorRunStats30Days": {
+          "ABORTED": 2,
+          "FAILED": 2,
+          "SUCCEEDED": 8,
+          "TIMED-OUT": 1,
+          "TOTAL": 13
+        }
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "isPPEPlatformUsagePaidByUser": true,
+        "minimalMaxTotalChargeUsd": null,
+        "isPriceChangeNotificationSuppressed": false,
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                },
+                "PLATINUM": {
+                  "tieredEventPriceUsd": 0.03
+                },
+                "DIAMOND": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                },
+                "PLATINUM": {
+                  "tieredEventPriceUsd": 0.00049
+                },
+                "DIAMOND": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "createdAt": "2026-11-05T05:12:09.547Z",
+        "startedAt": "2026-11-05T05:12:09.547Z",
+        "apifyMarginPercentage": 0.2
+      },
+      "readmeSummary": "",
+      "successRate": 62,
+      "popularity": 404
     },
     {
       "id": "dataspryva~amazon-review-aggregates-and-extended-history",
@@ -398,104 +496,6 @@
       "popularity": 306
     },
     {
-      "id": "dataspryva~reddit-subreddit-profile-rules-and-post-filter",
-      "actorId": "ArU0Lx9NfPdbDYHu8",
-      "title": "Reddit Subreddit Profile, Rules & Post Filter Scraper",
-      "description": "Scrape full community intelligence for any subreddit: description, subscriber count, active users, weekly activity, posting rules, wiki pages, icons/colors and settings - plus optional recent posts. No API key or login.",
-      "categories": [
-        "SOCIAL_MEDIA",
-        "AUTOMATION",
-        "LEAD_GENERATION"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/iLV11SrfCiq97laCZ3Mj7_hO-RaNmOBVQIYZaC6bzuU/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20venE4bEticEx6VGpHRGF5UEMtYWN0b3ItQXJVMEx4OU5mUGRiRFlIdTgtV2VpSDNGUFJiQS1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/dataspryva/reddit-subreddit-profile-rules-and-post-filter",
-      "stats": {
-        "totalBuilds": 2,
-        "totalRuns": 14,
-        "totalUsers": 3,
-        "totalUsers7Days": 3,
-        "totalUsers30Days": 3,
-        "totalUsers90Days": 3,
-        "lastRunStartedAt": "2026-11-11T05:22:32.002Z",
-        "actorReviewCount": 0,
-        "actorReviewRating": 0,
-        "bookmarkCount": 0,
-        "publicActorRunStats30Days": {
-          "ABORTED": 2,
-          "FAILED": 1,
-          "SUCCEEDED": 8,
-          "TIMED-OUT": 1,
-          "TOTAL": 12
-        }
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "isPPEPlatformUsagePaidByUser": true,
-        "minimalMaxTotalChargeUsd": null,
-        "isPriceChangeNotificationSuppressed": false,
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                },
-                "PLATINUM": {
-                  "tieredEventPriceUsd": 0.03
-                },
-                "DIAMOND": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                },
-                "PLATINUM": {
-                  "tieredEventPriceUsd": 0.00049
-                },
-                "DIAMOND": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "createdAt": "2026-11-05T05:12:09.547Z",
-        "startedAt": "2026-11-05T05:12:09.547Z",
-        "apifyMarginPercentage": 0.2
-      },
-      "readmeSummary": "",
-      "successRate": 67,
-      "popularity": 303
-    },
-    {
       "id": "vexaloom-labs~facebook-page-photo-gallery-and-engagement-scraper",
       "actorId": "2EIffCKePvtaP7w1K",
       "title": "Facebook Page Photo Gallery & Engagement Scraper",
@@ -509,21 +509,21 @@
       "url": "https://apify.com/vexaloom-labs/facebook-page-photo-gallery-and-engagement-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 71,
+        "totalRuns": 72,
         "totalUsers": 9,
         "totalUsers7Days": 1,
         "totalUsers30Days": 2,
         "totalUsers90Days": 2,
-        "lastRunStartedAt": "2026-11-10T19:40:28.161Z",
+        "lastRunStartedAt": "2026-11-11T19:40:36.347Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 7,
           "FAILED": 0,
-          "SUCCEEDED": 58,
+          "SUCCEEDED": 59,
           "TIMED-OUT": 2,
-          "TOTAL": 67
+          "TOTAL": 68
         }
       },
       "pricing": {
@@ -706,21 +706,21 @@
       "url": "https://apify.com/dataspryva/amazon-deals-grid-tracker-by-category-and-discount",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 22,
+        "totalRuns": 23,
         "totalUsers": 3,
         "totalUsers7Days": 2,
         "totalUsers30Days": 2,
         "totalUsers90Days": 2,
-        "lastRunStartedAt": "2026-11-10T18:42:26.037Z",
+        "lastRunStartedAt": "2026-11-11T18:42:30.056Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 19,
+          "SUCCEEDED": 20,
           "TIMED-OUT": 0,
-          "TOTAL": 19
+          "TOTAL": 20
         }
       },
       "pricing": {
@@ -791,105 +791,6 @@
       "popularity": 203
     },
     {
-      "id": "nimbryxo-studio~amazon-multi-domain-product-price-and-detail",
-      "actorId": "MxUZNzhP5Ay03gil8",
-      "title": "Amazon Multi-Domain Product Price & Detail Scraper",
-      "description": "Pull pricing, ratings, seller, variant and technical detail for Amazon products by URL or ASIN, across 21 country domains, with optional delivery postal-code targeting.",
-      "categories": [
-        "ECOMMERCE",
-        "AUTOMATION",
-        "DEVELOPER_TOOLS"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/Jk-xSWbxqibH_Tc7ua3eZRxL4XQrdT2aEkwHVaczRLo/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vSVlnQkRpWHRIT2lqQWFVZWwtYWN0b3ItTXhVWk56aFA1QXkwM2dpbDgtTkpzcFF2eWM4VC1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/nimbryxo-studio/amazon-multi-domain-product-price-and-detail",
-      "stats": {
-        "totalBuilds": 5,
-        "totalRuns": 31,
-        "totalUsers": 3,
-        "totalUsers7Days": 2,
-        "totalUsers30Days": 2,
-        "totalUsers90Days": 2,
-        "actorReviewCount": 0,
-        "actorReviewRating": 0,
-        "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T15:46:31.851Z",
-        "publicActorRunStats30Days": {
-          "ABORTED": 1,
-          "FAILED": 0,
-          "SUCCEEDED": 24,
-          "TIMED-OUT": 0,
-          "TOTAL": 25
-        }
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "isPPEPlatformUsagePaidByUser": true,
-        "minimalMaxTotalChargeUsd": null,
-        "isPriceChangeNotificationSuppressed": false,
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                },
-                "PLATINUM": {
-                  "tieredEventPriceUsd": 0.03
-                },
-                "DIAMOND": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                },
-                "PLATINUM": {
-                  "tieredEventPriceUsd": 0.00049
-                },
-                "DIAMOND": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "createdAt": "2026-10-19T09:04:05.504Z",
-        "startedAt": "2026-10-19T09:04:05.504Z",
-        "apifyMarginPercentage": 0.2,
-        "notifiedAboutChangeAt": "2026-10-19T09:30:32.909Z"
-      },
-      "readmeSummary": "",
-      "successRate": 96,
-      "popularity": 203
-    },
-    {
       "id": "nimbryxo-studio~bing-organic-search-results-scraper",
       "actorId": "ejJfAkvcxctisOheG",
       "title": "Bing Organic Search Results Scraper",
@@ -903,21 +804,21 @@
       "url": "https://apify.com/nimbryxo-studio/bing-organic-search-results-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 20,
+        "totalRuns": 21,
         "totalUsers": 3,
         "totalUsers7Days": 2,
         "totalUsers30Days": 2,
         "totalUsers90Days": 2,
-        "lastRunStartedAt": "2026-11-10T13:22:53.482Z",
+        "lastRunStartedAt": "2026-11-11T11:36:34.408Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 1,
           "FAILED": 0,
-          "SUCCEEDED": 14,
+          "SUCCEEDED": 15,
           "TIMED-OUT": 0,
-          "TOTAL": 15
+          "TOTAL": 16
         }
       },
       "pricing": {
@@ -984,105 +885,7 @@
         "apifyMarginPercentage": 0.2
       },
       "readmeSummary": "",
-      "successRate": 93,
-      "popularity": 203
-    },
-    {
-      "id": "nimbryxo-studio~booking-com-hotel-price-and-amenity-search-scraper",
-      "actorId": "sWIaAOuau5dEgTrPA",
-      "title": "Booking.com Hotel Price & Amenity Search Scraper",
-      "description": "Search Booking.com for a destination and dates, and collect each property's price, rating, review count, amenities, and breakfast info for the stay you specify.",
-      "categories": [
-        "TRAVEL",
-        "AUTOMATION",
-        "ECOMMERCE"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/ZY2N8VsK0oq5SuW3p74TmP7paW7VtnjIEGcCF9rZBWQ/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vSVlnQkRpWHRIT2lqQWFVZWwtYWN0b3Itc1dJYUFPdWF1NWRFZ1RyUEEtSkEzS1JYVGM1ZC1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/nimbryxo-studio/booking-com-hotel-price-and-amenity-search-scraper",
-      "stats": {
-        "totalBuilds": 5,
-        "totalRuns": 35,
-        "totalUsers": 3,
-        "totalUsers7Days": 2,
-        "totalUsers30Days": 2,
-        "totalUsers90Days": 2,
-        "lastRunStartedAt": "2026-11-12T07:15:51.042Z",
-        "actorReviewCount": 0,
-        "actorReviewRating": 0,
-        "bookmarkCount": 0,
-        "publicActorRunStats30Days": {
-          "ABORTED": 0,
-          "FAILED": 5,
-          "SUCCEEDED": 17,
-          "TIMED-OUT": 0,
-          "TOTAL": 22
-        }
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "isPPEPlatformUsagePaidByUser": true,
-        "minimalMaxTotalChargeUsd": null,
-        "isPriceChangeNotificationSuppressed": false,
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                },
-                "PLATINUM": {
-                  "tieredEventPriceUsd": 0.03
-                },
-                "DIAMOND": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                },
-                "PLATINUM": {
-                  "tieredEventPriceUsd": 0.00049
-                },
-                "DIAMOND": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "createdAt": "2026-10-24T21:14:07.767Z",
-        "startedAt": "2026-10-24T21:14:07.767Z",
-        "apifyMarginPercentage": 0.2
-      },
-      "readmeSummary": "",
-      "successRate": 77,
+      "successRate": 94,
       "popularity": 203
     },
     {
@@ -1197,21 +1000,21 @@
       "url": "https://apify.com/nimbryxo-studio/etsy-product-listings-and-shop-research-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 26,
+        "totalRuns": 27,
         "totalUsers": 3,
         "totalUsers7Days": 2,
         "totalUsers30Days": 2,
         "totalUsers90Days": 2,
-        "lastRunStartedAt": "2026-11-10T19:40:29.114Z",
+        "lastRunStartedAt": "2026-11-11T19:42:29.121Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 1,
-          "SUCCEEDED": 19,
+          "SUCCEEDED": 20,
           "TIMED-OUT": 1,
-          "TOTAL": 21
+          "TOTAL": 22
         }
       },
       "pricing": {
@@ -1278,7 +1081,7 @@
         "apifyMarginPercentage": 0.2
       },
       "readmeSummary": "",
-      "successRate": 90,
+      "successRate": 91,
       "popularity": 203
     },
     {
@@ -1478,6 +1281,104 @@
       "popularity": 203
     },
     {
+      "id": "dataspryva~google-maps-business-lead-and-email-finder",
+      "actorId": "nzmL4XdPKeDa1Ahe3",
+      "title": "Google Maps Business Lead & Email Finder",
+      "description": "Find business leads on Google Maps by category, keyword, or location and collect name, address, phone, website, rating, review count, and coordinates. Optionally adds emails and social links found on each business's own website.",
+      "categories": [
+        "LEAD_GENERATION",
+        "AUTOMATION",
+        "OTHER"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/OGj9SqytPRf8CCXwNAFJuZ4gC23rPOpEXAiKhZAIVAU/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20venE4bEticEx6VGpHRGF5UEMtYWN0b3ItbnptTDRYZFBLZURhMUFoZTMtdWNXWVBGTWduRC1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/dataspryva/google-maps-business-lead-and-email-finder",
+      "stats": {
+        "totalBuilds": 2,
+        "totalRuns": 22,
+        "totalUsers": 3,
+        "totalUsers7Days": 2,
+        "totalUsers30Days": 2,
+        "totalUsers90Days": 2,
+        "lastRunStartedAt": "2026-11-11T21:03:37.383Z",
+        "actorReviewCount": 0,
+        "actorReviewRating": 0,
+        "bookmarkCount": 0,
+        "publicActorRunStats30Days": {
+          "ABORTED": 0,
+          "FAILED": 0,
+          "SUCCEEDED": 18,
+          "TIMED-OUT": 0,
+          "TOTAL": 18
+        }
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "isPPEPlatformUsagePaidByUser": true,
+        "minimalMaxTotalChargeUsd": null,
+        "isPriceChangeNotificationSuppressed": false,
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                },
+                "PLATINUM": {
+                  "tieredEventPriceUsd": 0.03
+                },
+                "DIAMOND": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                },
+                "PLATINUM": {
+                  "tieredEventPriceUsd": 0.00049
+                },
+                "DIAMOND": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "createdAt": "2026-10-26T14:12:24.816Z",
+        "startedAt": "2026-10-26T14:12:24.816Z",
+        "apifyMarginPercentage": 0.2
+      },
+      "readmeSummary": "",
+      "successRate": 100,
+      "popularity": 203
+    },
+    {
       "id": "vexaloom-labs~gulftalent-job-listings-across-16-middle-east",
       "actorId": "j1nrC2bK9hXJRNcOJ",
       "title": "GulfTalent Job Listings Across 16 Middle East Markets",
@@ -1503,9 +1404,9 @@
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 25,
+          "SUCCEEDED": 26,
           "TIMED-OUT": 0,
-          "TOTAL": 25
+          "TOTAL": 26
         }
       },
       "pricing": {
@@ -1589,21 +1490,21 @@
       "url": "https://apify.com/dataspryva/instagram-profile-scraper-bio-and-posts",
       "stats": {
         "totalBuilds": 10,
-        "totalRuns": 100,
+        "totalRuns": 101,
         "totalUsers": 3,
         "totalUsers7Days": 2,
         "totalUsers30Days": 2,
         "totalUsers90Days": 2,
-        "lastRunStartedAt": "2026-11-10T18:22:31.654Z",
+        "lastRunStartedAt": "2026-11-11T18:24:31.789Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 3,
           "FAILED": 0,
-          "SUCCEEDED": 7,
+          "SUCCEEDED": 8,
           "TIMED-OUT": 0,
-          "TOTAL": 10
+          "TOTAL": 11
         }
       },
       "pricing": {
@@ -1671,7 +1572,7 @@
         "apifyMarginPercentage": 0.2
       },
       "readmeSummary": "",
-      "successRate": 70,
+      "successRate": 73,
       "popularity": 203
     },
     {
@@ -1786,7 +1687,7 @@
       "url": "https://apify.com/dataspryva/linkedin-university-alumni-search-by-degree",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 27,
+        "totalRuns": 28,
         "totalUsers": 3,
         "totalUsers7Days": 1,
         "totalUsers30Days": 2,
@@ -1794,13 +1695,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T17:40:30.329Z",
+        "lastRunStartedAt": "2026-11-11T17:42:31.210Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 22,
+          "SUCCEEDED": 23,
           "TIMED-OUT": 0,
-          "TOTAL": 22
+          "TOTAL": 23
         }
       },
       "pricing": {
@@ -1982,7 +1883,7 @@
       "url": "https://apify.com/nimbryxo-studio/m-video-russia-electronics-product-and-review",
       "stats": {
         "totalBuilds": 3,
-        "totalRuns": 42,
+        "totalRuns": 43,
         "totalUsers": 3,
         "totalUsers7Days": 1,
         "totalUsers30Days": 2,
@@ -1990,13 +1891,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T12:00:48.937Z",
+        "lastRunStartedAt": "2026-11-11T12:02:39.039Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 1,
-          "SUCCEEDED": 31,
+          "SUCCEEDED": 32,
           "TIMED-OUT": 0,
-          "TOTAL": 32
+          "TOTAL": 33
         }
       },
       "pricing": {
@@ -2067,6 +1968,104 @@
       "popularity": 203
     },
     {
+      "id": "vexaloom-labs~mercadolibre-multi-country-marketplace-scraper",
+      "actorId": "s1MOuPRNCpig0Bsnr",
+      "title": "MercadoLibre Multi-Country Marketplace Scraper",
+      "description": "Search MercadoLibre by keyword or category, fetch item detail by ID, or list a country's category tree across 9 Latin American sites. Returns price, seller, shipping and category data per item.",
+      "categories": [
+        "ECOMMERCE",
+        "AUTOMATION",
+        "LEAD_GENERATION"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/ILEZBUWwB5LKdqckkA4JXECcJOHB1KEF2v-294-OTHY/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3ItczFNT3VQUk5DcGlnMEJzbnItYTVSOFhvNFpoZS1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/vexaloom-labs/mercadolibre-multi-country-marketplace-scraper",
+      "stats": {
+        "totalBuilds": 2,
+        "totalRuns": 19,
+        "totalUsers": 3,
+        "totalUsers7Days": 2,
+        "totalUsers30Days": 2,
+        "totalUsers90Days": 2,
+        "lastRunStartedAt": "2026-11-12T08:18:30.761Z",
+        "actorReviewCount": 0,
+        "actorReviewRating": 0,
+        "bookmarkCount": 0,
+        "publicActorRunStats30Days": {
+          "ABORTED": 0,
+          "FAILED": 0,
+          "SUCCEEDED": 15,
+          "TIMED-OUT": 0,
+          "TOTAL": 15
+        }
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "isPPEPlatformUsagePaidByUser": true,
+        "minimalMaxTotalChargeUsd": null,
+        "isPriceChangeNotificationSuppressed": false,
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                },
+                "PLATINUM": {
+                  "tieredEventPriceUsd": 0.03
+                },
+                "DIAMOND": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                },
+                "PLATINUM": {
+                  "tieredEventPriceUsd": 0.00049
+                },
+                "DIAMOND": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "createdAt": "2026-10-29T15:11:59.332Z",
+        "startedAt": "2026-10-29T15:11:59.332Z",
+        "apifyMarginPercentage": 0.2
+      },
+      "readmeSummary": "",
+      "successRate": 100,
+      "popularity": 203
+    },
+    {
       "id": "dataspryva~netease-cloud-music-song-chart-and-playlist",
       "actorId": "vXYLnAW7cJHKOW6xQ",
       "title": "NetEase Cloud Music Song, Chart & Playlist Scraper",
@@ -2080,7 +2079,7 @@
       "url": "https://apify.com/dataspryva/netease-cloud-music-song-chart-and-playlist",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 28,
+        "totalRuns": 29,
         "totalUsers": 3,
         "totalUsers7Days": 2,
         "totalUsers30Days": 2,
@@ -2088,13 +2087,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T11:36:37.264Z",
+        "lastRunStartedAt": "2026-11-11T11:38:31.786Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 25,
+          "SUCCEEDED": 26,
           "TIMED-OUT": 0,
-          "TOTAL": 25
+          "TOTAL": 26
         }
       },
       "pricing": {
@@ -2263,6 +2262,104 @@
       "popularity": 203
     },
     {
+      "id": "vexaloom-labs~shein-homepage-featured-products-scraper",
+      "actorId": "DeYvCwCnIKlepvXdy",
+      "title": "Shein Homepage Featured Products Scraper",
+      "description": "Collect the featured products shown on a Shein regional homepage: title, product URL, sale and retail price, discount percentage and images in local currency, for 22 countries.",
+      "categories": [
+        "ECOMMERCE",
+        "AUTOMATION",
+        "DEVELOPER_TOOLS"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/35jhmlWypAmQ2LkLcpU1rRcEN161fEoIWj5islnrwWI/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3ItRGVZdkN3Q25JS2xlcHZYZHktVzVpdDllZ3JCdy1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/vexaloom-labs/shein-homepage-featured-products-scraper",
+      "stats": {
+        "totalBuilds": 2,
+        "totalRuns": 17,
+        "totalUsers": 3,
+        "totalUsers7Days": 2,
+        "totalUsers30Days": 2,
+        "totalUsers90Days": 2,
+        "actorReviewCount": 0,
+        "actorReviewRating": 0,
+        "bookmarkCount": 0,
+        "lastRunStartedAt": "2026-11-11T17:26:40.058Z",
+        "publicActorRunStats30Days": {
+          "ABORTED": 0,
+          "FAILED": 0,
+          "SUCCEEDED": 15,
+          "TIMED-OUT": 0,
+          "TOTAL": 15
+        }
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "isPPEPlatformUsagePaidByUser": true,
+        "minimalMaxTotalChargeUsd": null,
+        "isPriceChangeNotificationSuppressed": false,
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                },
+                "PLATINUM": {
+                  "tieredEventPriceUsd": 0.03
+                },
+                "DIAMOND": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                },
+                "PLATINUM": {
+                  "tieredEventPriceUsd": 0.00049
+                },
+                "DIAMOND": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "createdAt": "2026-10-29T00:11:38.918Z",
+        "startedAt": "2026-10-29T00:11:38.918Z",
+        "apifyMarginPercentage": 0.2
+      },
+      "readmeSummary": "",
+      "successRate": 100,
+      "popularity": 203
+    },
+    {
       "id": "vexaloom-labs~threads-public-post-reply-and-profile-data",
       "actorId": "NDX2IJDj7DrmBJF2J",
       "title": "Threads Public Post, Reply & Profile Data Extractor",
@@ -2359,6 +2456,104 @@
       },
       "readmeSummary": "",
       "successRate": 100,
+      "popularity": 203
+    },
+    {
+      "id": "vexaloom-labs~tiktok-anonymous-for-you-feed-snapshot-scraper",
+      "actorId": "P50cIhupfxfmYN9hW",
+      "title": "TikTok Anonymous For You Feed Snapshot Scraper",
+      "description": "Capture a snapshot of posts currently surfacing on TikTok's anonymous For You feed, with engagement stats, author, music, and hashtag details for each video or slideshow.",
+      "categories": [
+        "SOCIAL_MEDIA",
+        "VIDEOS",
+        "AUTOMATION"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/lcPJYWy4GzXZWFpjkISGRcRM1oQ1VLb_wta8a-NkYog/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3ItUDUwY0lodXBmeGZtWU45aFctMFJabHd3WDdaaC1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/vexaloom-labs/tiktok-anonymous-for-you-feed-snapshot-scraper",
+      "stats": {
+        "totalBuilds": 2,
+        "totalRuns": 12,
+        "totalUsers": 3,
+        "totalUsers7Days": 2,
+        "totalUsers30Days": 2,
+        "totalUsers90Days": 2,
+        "actorReviewCount": 0,
+        "actorReviewRating": 0,
+        "bookmarkCount": 0,
+        "lastRunStartedAt": "2026-11-12T05:57:01.684Z",
+        "publicActorRunStats30Days": {
+          "ABORTED": 0,
+          "FAILED": 0,
+          "SUCCEEDED": 8,
+          "TIMED-OUT": 1,
+          "TOTAL": 9
+        }
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "isPPEPlatformUsagePaidByUser": true,
+        "minimalMaxTotalChargeUsd": null,
+        "isPriceChangeNotificationSuppressed": false,
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                },
+                "PLATINUM": {
+                  "tieredEventPriceUsd": 0.03
+                },
+                "DIAMOND": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                },
+                "PLATINUM": {
+                  "tieredEventPriceUsd": 0.00049
+                },
+                "DIAMOND": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "createdAt": "2026-11-04T16:12:18.148Z",
+        "startedAt": "2026-11-04T16:12:18.148Z",
+        "apifyMarginPercentage": 0.2
+      },
+      "readmeSummary": "",
+      "successRate": 89,
       "popularity": 203
     },
     {
@@ -2571,7 +2766,7 @@
       "url": "https://apify.com/nimbryxo-studio/tiktok-video-audio-and-cover-downloader",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 25,
+        "totalRuns": 26,
         "totalUsers": 3,
         "totalUsers7Days": 2,
         "totalUsers30Days": 2,
@@ -2579,13 +2774,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T18:44:28.880Z",
+        "lastRunStartedAt": "2026-11-11T18:46:28.357Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 23,
+          "SUCCEEDED": 24,
           "TIMED-OUT": 0,
-          "TOTAL": 23
+          "TOTAL": 24
         }
       },
       "pricing": {
@@ -2767,7 +2962,7 @@
       "url": "https://apify.com/nimbryxo-studio/facebook-timeline-posts-and-reel-transcript",
       "stats": {
         "totalBuilds": 3,
-        "totalRuns": 36,
+        "totalRuns": 37,
         "totalUsers": 2,
         "totalUsers7Days": 2,
         "totalUsers30Days": 2,
@@ -2775,7 +2970,7 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T10:26:28.226Z",
+        "lastRunStartedAt": "2026-11-11T10:28:33.905Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
@@ -2964,21 +3159,21 @@
       "url": "https://apify.com/dataspryva/twitter-x-media-downloader",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 34,
+        "totalRuns": 40,
         "totalUsers": 10,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-11T08:47:57.318Z",
+        "lastRunStartedAt": "2026-11-12T04:33:52.880Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 29,
+          "SUCCEEDED": 35,
           "TIMED-OUT": 0,
-          "TOTAL": 29
+          "TOTAL": 35
         }
       },
       "pricing": {
@@ -3258,7 +3453,7 @@
       "url": "https://apify.com/vexaloom-labs/tiktok-comment-and-reply-thread-extractor",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 35,
+        "totalRuns": 36,
         "totalUsers": 4,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -3266,13 +3461,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T12:00:49.843Z",
+        "lastRunStartedAt": "2026-11-11T12:02:39.469Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 2,
-          "SUCCEEDED": 29,
+          "SUCCEEDED": 30,
           "TIMED-OUT": 0,
-          "TOTAL": 31
+          "TOTAL": 32
         }
       },
       "pricing": {
@@ -3455,7 +3650,7 @@
       "url": "https://apify.com/dataspryva/99acres-city-and-bhk-property-listing-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 23,
+        "totalRuns": 24,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -3463,13 +3658,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T15:42:28.829Z",
+        "lastRunStartedAt": "2026-11-11T15:44:31.719Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 20,
+          "SUCCEEDED": 21,
           "TIMED-OUT": 0,
-          "TOTAL": 20
+          "TOTAL": 21
         }
       },
       "pricing": {
@@ -3749,7 +3944,7 @@
       "url": "https://apify.com/nimbryxo-studio/airbnb-listing-price-and-location-finder",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 26,
+        "totalRuns": 29,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -3757,13 +3952,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T14:02:32.527Z",
+        "lastRunStartedAt": "2026-11-11T14:04:31.500Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 21,
+          "SUCCEEDED": 22,
           "TIMED-OUT": 0,
-          "TOTAL": 21
+          "TOTAL": 22
         }
       },
       "pricing": {
@@ -3847,7 +4042,7 @@
       "url": "https://apify.com/vexaloom-labs/alibaba-com-wholesale-sourcing-and-supplier",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 3,
+        "totalRuns": 4,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -3855,13 +4050,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T16:12:28.999Z",
+        "lastRunStartedAt": "2026-11-11T16:14:27.333Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 2,
+          "SUCCEEDED": 3,
           "TIMED-OUT": 0,
-          "TOTAL": 2
+          "TOTAL": 3
         }
       },
       "pricing": {
@@ -4337,12 +4532,12 @@
       "url": "https://apify.com/nimbryxo-studio/amazon-best-sellers-and-rankings-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 12,
+        "totalRuns": 14,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T21:18:32.921Z",
+        "lastRunStartedAt": "2026-11-11T13:42:27.690Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
@@ -4533,21 +4728,21 @@
       "url": "https://apify.com/nimbryxo-studio/amazon-creator-storefront-and-idea-list-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 8,
+        "totalRuns": 9,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-11T09:20:32.606Z",
+        "lastRunStartedAt": "2026-11-11T11:16:20.220Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 5,
+          "SUCCEEDED": 6,
           "TIMED-OUT": 0,
-          "TOTAL": 5
+          "TOTAL": 6
         }
       },
       "pricing": {
@@ -4729,7 +4924,7 @@
       "url": "https://apify.com/nimbryxo-studio/amazon-third-party-seller-profile-and-storefront",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 6,
+        "totalRuns": 7,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -4737,7 +4932,7 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-11T05:20:31.683Z",
+        "lastRunStartedAt": "2026-11-11T11:16:59.800Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
@@ -4925,7 +5120,7 @@
       "url": "https://apify.com/vexaloom-labs/apartment-therapy-article-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 1,
+        "totalRuns": 2,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -4933,7 +5128,14 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-11T09:12:31.829Z"
+        "lastRunStartedAt": "2026-11-11T11:42:20.018Z",
+        "publicActorRunStats30Days": {
+          "ABORTED": 0,
+          "FAILED": 0,
+          "SUCCEEDED": 1,
+          "TIMED-OUT": 0,
+          "TOTAL": 1
+        }
       },
       "pricing": {
         "pricingModel": "PAY_PER_EVENT",
@@ -4999,7 +5201,7 @@
         "apifyMarginPercentage": 0.2
       },
       "readmeSummary": "",
-      "successRate": null,
+      "successRate": 100,
       "popularity": 102
     },
     {
@@ -5212,7 +5414,7 @@
       "url": "https://apify.com/nimbryxo-studio/autoscout24-car-search-across-9-european-markets",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 20,
+        "totalRuns": 21,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -5220,13 +5422,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T19:36:31.412Z",
+        "lastRunStartedAt": "2026-11-11T19:38:29.524Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 15,
+          "SUCCEEDED": 16,
           "TIMED-OUT": 0,
-          "TOTAL": 15
+          "TOTAL": 16
         }
       },
       "pricing": {
@@ -5310,21 +5512,21 @@
       "url": "https://apify.com/vexaloom-labs/autoscout24-vehicle-listings-with-dealer-contact",
       "stats": {
         "totalBuilds": 4,
-        "totalRuns": 17,
+        "totalRuns": 18,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T13:48:31.335Z",
+        "lastRunStartedAt": "2026-11-11T13:50:32.890Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 14,
+          "SUCCEEDED": 15,
           "TIMED-OUT": 1,
-          "TOTAL": 15
+          "TOTAL": 16
         }
       },
       "pricing": {
@@ -5391,7 +5593,7 @@
         "apifyMarginPercentage": 0.2
       },
       "readmeSummary": "",
-      "successRate": 93,
+      "successRate": 94,
       "popularity": 102
     },
     {
@@ -5605,7 +5807,7 @@
       "url": "https://apify.com/nimbryxo-studio/bar-standards-board-barrister-register-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 12,
+        "totalRuns": 13,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -5613,7 +5815,7 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-11T01:22:31.968Z",
+        "lastRunStartedAt": "2026-11-11T13:37:34.645Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 2,
@@ -5703,7 +5905,7 @@
       "url": "https://apify.com/dataspryva/bayt-com-mena-job-listing-and-salary-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 14,
+        "totalRuns": 15,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -5711,13 +5913,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T12:38:31.372Z",
+        "lastRunStartedAt": "2026-11-11T12:40:29.837Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 13,
+          "SUCCEEDED": 14,
           "TIMED-OUT": 0,
-          "TOTAL": 13
+          "TOTAL": 14
         }
       },
       "pricing": {
@@ -5899,7 +6101,7 @@
       "url": "https://apify.com/nimbryxo-studio/bilibili-video-search-ranking-and-metadata-scraper",
       "stats": {
         "totalBuilds": 3,
-        "totalRuns": 29,
+        "totalRuns": 30,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -5907,13 +6109,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T16:48:31.360Z",
+        "lastRunStartedAt": "2026-11-11T16:50:32.165Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 23,
+          "SUCCEEDED": 24,
           "TIMED-OUT": 0,
-          "TOTAL": 23
+          "TOTAL": 24
         }
       },
       "pricing": {
@@ -6193,7 +6395,7 @@
       "url": "https://apify.com/nimbryxo-studio/bluesky-posts-profiles-feeds-and-threads-scraper",
       "stats": {
         "totalBuilds": 3,
-        "totalRuns": 15,
+        "totalRuns": 16,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -6201,13 +6403,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T19:24:29.579Z",
+        "lastRunStartedAt": "2026-11-11T19:26:29.355Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 10,
+          "SUCCEEDED": 11,
           "TIMED-OUT": 0,
-          "TOTAL": 10
+          "TOTAL": 11
         }
       },
       "pricing": {
@@ -6487,21 +6689,21 @@
       "url": "https://apify.com/nimbryxo-studio/booking-com-things-to-do-price-and-rating-snapshot",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 1,
+        "totalRuns": 3,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T13:18:26.848Z",
+        "lastRunStartedAt": "2026-11-11T13:20:30.747Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 1,
-          "SUCCEEDED": 0,
+          "SUCCEEDED": 1,
           "TIMED-OUT": 0,
-          "TOTAL": 1
+          "TOTAL": 2
         }
       },
       "pricing": {
@@ -6568,7 +6770,7 @@
         "apifyMarginPercentage": 0.2
       },
       "readmeSummary": "",
-      "successRate": 0,
+      "successRate": 50,
       "popularity": 102
     },
     {
@@ -6585,21 +6787,21 @@
       "url": "https://apify.com/dataspryva/brazil-rental-and-sale-listings-by-city",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 12,
+        "totalRuns": 13,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T10:24:30.503Z",
+        "lastRunStartedAt": "2026-11-11T10:26:29.480Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 10,
+          "SUCCEEDED": 11,
           "TIMED-OUT": 0,
-          "TOTAL": 10
+          "TOTAL": 11
         }
       },
       "pricing": {
@@ -6879,7 +7081,7 @@
       "url": "https://apify.com/nimbryxo-studio/capterra-software-pricing-and-feature-extractor",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 3,
+        "totalRuns": 4,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -6887,13 +7089,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T12:14:31.705Z",
+        "lastRunStartedAt": "2026-11-11T12:16:30.392Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 2,
+          "SUCCEEDED": 3,
           "TIMED-OUT": 0,
-          "TOTAL": 2
+          "TOTAL": 3
         }
       },
       "pricing": {
@@ -6977,7 +7179,7 @@
       "url": "https://apify.com/dataspryva/century-21-listings-and-property-detail-finder",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 1,
+        "totalRuns": 2,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -6985,7 +7187,7 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-11T16:12:26.436Z",
+        "lastRunStartedAt": "2026-11-12T09:17:51.427Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
@@ -7185,9 +7387,9 @@
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 11,
+          "SUCCEEDED": 12,
           "TIMED-OUT": 0,
-          "TOTAL": 11
+          "TOTAL": 12
         }
       },
       "pricing": {
@@ -7271,21 +7473,21 @@
       "url": "https://apify.com/nimbryxo-studio/full-page-website-screenshot-and-pdf-capture",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 11,
+        "totalRuns": 12,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T10:22:29.685Z",
+        "lastRunStartedAt": "2026-11-11T10:24:30.153Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 9,
+          "SUCCEEDED": 10,
           "TIMED-OUT": 0,
-          "TOTAL": 9
+          "TOTAL": 10
         }
       },
       "pricing": {
@@ -7369,7 +7571,7 @@
       "url": "https://apify.com/nimbryxo-studio/coupang-product-finder-with-rocket-delivery-flags",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 23,
+        "totalRuns": 24,
         "totalUsers": 2,
         "totalUsers7Days": 0,
         "totalUsers30Days": 1,
@@ -7377,13 +7579,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T10:34:32.061Z",
+        "lastRunStartedAt": "2026-11-11T10:36:32.155Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 19,
+          "SUCCEEDED": 20,
           "TIMED-OUT": 0,
-          "TOTAL": 19
+          "TOTAL": 20
         }
       },
       "pricing": {
@@ -7565,7 +7767,7 @@
       "url": "https://apify.com/vexaloom-labs/craigslist-classifieds-scraper-with-category",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 21,
+        "totalRuns": 22,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -7573,13 +7775,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T16:36:35.162Z",
+        "lastRunStartedAt": "2026-11-11T16:38:30.959Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 17,
+          "SUCCEEDED": 18,
           "TIMED-OUT": 0,
-          "TOTAL": 17
+          "TOTAL": 18
         }
       },
       "pricing": {
@@ -7663,7 +7865,7 @@
       "url": "https://apify.com/vexaloom-labs/crunchbase-news-and-funding-coverage-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 5,
+        "totalRuns": 6,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -7671,13 +7873,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T19:16:28.396Z",
+        "lastRunStartedAt": "2026-11-11T19:18:26.364Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 4,
+          "SUCCEEDED": 5,
           "TIMED-OUT": 0,
-          "TOTAL": 4
+          "TOTAL": 5
         }
       },
       "pricing": {
@@ -7859,7 +8061,7 @@
       "url": "https://apify.com/dataspryva/dailymotion-video-discovery-by-topic-and-channel",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 31,
+        "totalRuns": 32,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -7867,13 +8069,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T15:46:31.923Z",
+        "lastRunStartedAt": "2026-11-11T15:48:29.841Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 25,
+          "SUCCEEDED": 26,
           "TIMED-OUT": 0,
-          "TOTAL": 25
+          "TOTAL": 26
         }
       },
       "pricing": {
@@ -7958,7 +8160,7 @@
       "url": "https://apify.com/dataspryva/decrypt-crypto-news-finder-by-category-and-keyword",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 12,
+        "totalRuns": 13,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -7966,13 +8168,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T11:26:33.115Z",
+        "lastRunStartedAt": "2026-11-11T11:28:42.525Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 9,
+          "SUCCEEDED": 10,
           "TIMED-OUT": 0,
-          "TOTAL": 9
+          "TOTAL": 10
         }
       },
       "pricing": {
@@ -8546,7 +8748,7 @@
       "url": "https://apify.com/vexaloom-labs/ebay-multi-marketplace-listing-and-seller-data",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 4,
+        "totalRuns": 5,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -8554,13 +8756,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T15:16:30.537Z",
+        "lastRunStartedAt": "2026-11-11T15:18:28.319Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 3,
+          "SUCCEEDED": 4,
           "TIMED-OUT": 0,
-          "TOTAL": 3
+          "TOTAL": 4
         }
       },
       "pricing": {
@@ -8644,21 +8846,21 @@
       "url": "https://apify.com/nimbryxo-studio/ebay-seller-reputation-and-dsr-feedback-lookup",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 3,
+        "totalRuns": 4,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T17:12:32.688Z",
+        "lastRunStartedAt": "2026-11-11T17:14:32.003Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 2,
+          "SUCCEEDED": 3,
           "TIMED-OUT": 0,
-          "TOTAL": 2
+          "TOTAL": 3
         }
       },
       "pricing": {
@@ -8754,9 +8956,9 @@
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 8,
+          "SUCCEEDED": 9,
           "TIMED-OUT": 0,
-          "TOTAL": 8
+          "TOTAL": 9
         }
       },
       "pricing": {
@@ -8840,7 +9042,7 @@
       "url": "https://apify.com/nimbryxo-studio/espn-live-scores-schedules-and-game-odds-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 17,
+        "totalRuns": 18,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -8848,13 +9050,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T12:36:32.107Z",
+        "lastRunStartedAt": "2026-11-11T12:38:29.689Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 12,
+          "SUCCEEDED": 13,
           "TIMED-OUT": 0,
-          "TOTAL": 12
+          "TOTAL": 13
         }
       },
       "pricing": {
@@ -9048,9 +9250,9 @@
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 15,
+          "SUCCEEDED": 16,
           "TIMED-OUT": 0,
-          "TOTAL": 15
+          "TOTAL": 16
         }
       },
       "pricing": {
@@ -9232,7 +9434,7 @@
       "url": "https://apify.com/nimbryxo-studio/facebook-ad-library-byline-and-advertiser-ad",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 15,
+        "totalRuns": 16,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -9240,13 +9442,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T13:42:27.020Z",
+        "lastRunStartedAt": "2026-11-11T13:42:34.935Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 11,
+          "SUCCEEDED": 12,
           "TIMED-OUT": 0,
-          "TOTAL": 11
+          "TOTAL": 12
         }
       },
       "pricing": {
@@ -9921,21 +10123,21 @@
       "url": "https://apify.com/vexaloom-labs/facebook-post-and-group-comment-thread-extractor",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 33,
+        "totalRuns": 34,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T16:50:30.443Z",
+        "lastRunStartedAt": "2026-11-11T16:52:28.945Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 25,
+          "SUCCEEDED": 26,
           "TIMED-OUT": 0,
-          "TOTAL": 25
+          "TOTAL": 26
         }
       },
       "pricing": {
@@ -10412,21 +10614,21 @@
       "url": "https://apify.com/dataspryva/g2-software-reviews-product-info-and-competitor",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 30,
+        "totalRuns": 31,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T12:14:35.881Z",
+        "lastRunStartedAt": "2026-11-11T12:16:34.620Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 24,
+          "SUCCEEDED": 25,
           "TIMED-OUT": 0,
-          "TOTAL": 24
+          "TOTAL": 25
         }
       },
       "pricing": {
@@ -10707,7 +10909,7 @@
       "url": "https://apify.com/nimbryxo-studio/github-marketplace-app-and-action-listings",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 1,
+        "totalRuns": 2,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -10715,7 +10917,7 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-11T05:12:26.615Z",
+        "lastRunStartedAt": "2026-11-11T18:45:53.694Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
@@ -10903,7 +11105,7 @@
       "url": "https://apify.com/nimbryxo-studio/github-repository-metadata-and-readme-extractor",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 1,
+        "totalRuns": 2,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -10911,7 +11113,7 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-11T10:12:26.816Z",
+        "lastRunStartedAt": "2026-11-11T18:46:15.305Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
@@ -11013,9 +11215,9 @@
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 1,
+          "SUCCEEDED": 2,
           "TIMED-OUT": 0,
-          "TOTAL": 1
+          "TOTAL": 2
         }
       },
       "pricing": {
@@ -11295,7 +11497,7 @@
       "url": "https://apify.com/dataspryva/global-b2b-supplier-finder-by-product-and-country",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 13,
+        "totalRuns": 14,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -11303,13 +11505,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T15:26:32.764Z",
+        "lastRunStartedAt": "2026-11-11T15:28:30.781Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 10,
+          "SUCCEEDED": 11,
           "TIMED-OUT": 0,
-          "TOTAL": 10
+          "TOTAL": 11
         }
       },
       "pricing": {
@@ -11589,7 +11791,7 @@
       "url": "https://apify.com/vexaloom-labs/google-ads-transparency-creative-lookup-by-domain",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 25,
+        "totalRuns": 26,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -11597,13 +11799,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T12:54:35.888Z",
+        "lastRunStartedAt": "2026-11-11T12:58:29.280Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 21,
+          "SUCCEEDED": 22,
           "TIMED-OUT": 0,
-          "TOTAL": 21
+          "TOTAL": 22
         }
       },
       "pricing": {
@@ -11785,21 +11987,21 @@
       "url": "https://apify.com/nimbryxo-studio/google-earth-location-coordinate-finder",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 6,
+        "totalRuns": 8,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-11T10:18:29.703Z",
+        "lastRunStartedAt": "2026-11-11T13:54:55.945Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 4,
+          "SUCCEEDED": 5,
           "TIMED-OUT": 0,
-          "TOTAL": 4
+          "TOTAL": 5
         }
       },
       "pricing": {
@@ -12157,104 +12359,6 @@
         },
         "createdAt": "2026-11-05T22:11:57.025Z",
         "startedAt": "2026-11-05T22:11:57.025Z",
-        "apifyMarginPercentage": 0.2
-      },
-      "readmeSummary": "",
-      "successRate": 100,
-      "popularity": 102
-    },
-    {
-      "id": "dataspryva~google-maps-business-lead-and-email-finder",
-      "actorId": "nzmL4XdPKeDa1Ahe3",
-      "title": "Google Maps Business Lead & Email Finder",
-      "description": "Find business leads on Google Maps by category, keyword, or location and collect name, address, phone, website, rating, review count, and coordinates. Optionally adds emails and social links found on each business's own website.",
-      "categories": [
-        "LEAD_GENERATION",
-        "AUTOMATION",
-        "OTHER"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/OGj9SqytPRf8CCXwNAFJuZ4gC23rPOpEXAiKhZAIVAU/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20venE4bEticEx6VGpHRGF5UEMtYWN0b3ItbnptTDRYZFBLZURhMUFoZTMtdWNXWVBGTWduRC1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/dataspryva/google-maps-business-lead-and-email-finder",
-      "stats": {
-        "totalBuilds": 2,
-        "totalRuns": 20,
-        "totalUsers": 2,
-        "totalUsers7Days": 1,
-        "totalUsers30Days": 1,
-        "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T14:46:31.275Z",
-        "actorReviewCount": 0,
-        "actorReviewRating": 0,
-        "bookmarkCount": 0,
-        "publicActorRunStats30Days": {
-          "ABORTED": 0,
-          "FAILED": 0,
-          "SUCCEEDED": 16,
-          "TIMED-OUT": 0,
-          "TOTAL": 16
-        }
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "isPPEPlatformUsagePaidByUser": true,
-        "minimalMaxTotalChargeUsd": null,
-        "isPriceChangeNotificationSuppressed": false,
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                },
-                "PLATINUM": {
-                  "tieredEventPriceUsd": 0.03
-                },
-                "DIAMOND": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                },
-                "PLATINUM": {
-                  "tieredEventPriceUsd": 0.00049
-                },
-                "DIAMOND": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "createdAt": "2026-10-26T14:12:24.816Z",
-        "startedAt": "2026-10-26T14:12:24.816Z",
         "apifyMarginPercentage": 0.2
       },
       "readmeSummary": "",
@@ -12767,21 +12871,21 @@
       "url": "https://apify.com/dataspryva/google-maps-related-place-and-competitor-finder",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 15,
+        "totalRuns": 16,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T17:26:31.024Z",
+        "lastRunStartedAt": "2026-11-11T17:28:30.366Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 13,
+          "SUCCEEDED": 14,
           "TIMED-OUT": 0,
-          "TOTAL": 13
+          "TOTAL": 14
         }
       },
       "pricing": {
@@ -13356,7 +13460,7 @@
       "url": "https://apify.com/dataspryva/google-patents-inventor-assignee-and-citation",
       "stats": {
         "totalBuilds": 3,
-        "totalRuns": 21,
+        "totalRuns": 22,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -13364,13 +13468,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T12:48:31.404Z",
+        "lastRunStartedAt": "2026-11-11T12:50:33.977Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 18,
+          "SUCCEEDED": 19,
           "TIMED-OUT": 0,
-          "TOTAL": 18
+          "TOTAL": 19
         }
       },
       "pricing": {
@@ -13552,7 +13656,7 @@
       "url": "https://apify.com/dataspryva/google-scholar-paper-and-citation-search-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 23,
+        "totalRuns": 24,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -13560,13 +13664,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T11:06:31.087Z",
+        "lastRunStartedAt": "2026-11-11T11:08:28.691Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 20,
+          "SUCCEEDED": 21,
           "TIMED-OUT": 0,
-          "TOTAL": 20
+          "TOTAL": 21
         }
       },
       "pricing": {
@@ -13650,21 +13754,21 @@
       "url": "https://apify.com/vexaloom-labs/google-search-results-scraper-organic-and-serp",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 21,
+        "totalRuns": 22,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T15:40:31.370Z",
+        "lastRunStartedAt": "2026-11-11T15:42:29.793Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 18,
+          "SUCCEEDED": 19,
           "TIMED-OUT": 0,
-          "TOTAL": 18
+          "TOTAL": 19
         }
       },
       "pricing": {
@@ -13858,9 +13962,9 @@
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 24,
+          "SUCCEEDED": 25,
           "TIMED-OUT": 0,
-          "TOTAL": 24
+          "TOTAL": 25
         }
       },
       "pricing": {
@@ -13945,7 +14049,7 @@
       "url": "https://apify.com/nimbryxo-studio/google-workspace-marketplace-app-review-extractor",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 5,
+        "totalRuns": 9,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -13953,13 +14057,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T15:16:30.848Z",
+        "lastRunStartedAt": "2026-11-11T21:47:31.642Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 4,
+          "SUCCEEDED": 5,
           "TIMED-OUT": 0,
-          "TOTAL": 4
+          "TOTAL": 5
         }
       },
       "pricing": {
@@ -14043,7 +14147,7 @@
       "url": "https://apify.com/nimbryxo-studio/google-workspace-marketplace-app-search",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 9,
+        "totalRuns": 10,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -14051,13 +14155,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T14:24:34.509Z",
+        "lastRunStartedAt": "2026-11-11T14:28:28.657Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 5,
+          "SUCCEEDED": 6,
           "TIMED-OUT": 0,
-          "TOTAL": 5
+          "TOTAL": 6
         }
       },
       "pricing": {
@@ -14533,21 +14637,21 @@
       "url": "https://apify.com/dataspryva/handshake-campus-jobs-and-employer-showcase",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 26,
+        "totalRuns": 27,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T18:50:26.670Z",
+        "lastRunStartedAt": "2026-11-11T18:50:29.350Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 1,
-          "SUCCEEDED": 21,
+          "SUCCEEDED": 22,
           "TIMED-OUT": 0,
-          "TOTAL": 22
+          "TOTAL": 23
         }
       },
       "pricing": {
@@ -14614,7 +14718,7 @@
         "apifyMarginPercentage": 0.2
       },
       "readmeSummary": "",
-      "successRate": 95,
+      "successRate": 96,
       "popularity": 102
     },
     {
@@ -14828,7 +14932,7 @@
       "url": "https://apify.com/dataspryva/hepsiburada-product-search-and-category-price",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 23,
+        "totalRuns": 24,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -14836,13 +14940,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T16:38:33.328Z",
+        "lastRunStartedAt": "2026-11-11T16:40:33.370Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 19,
+          "SUCCEEDED": 20,
           "TIMED-OUT": 0,
-          "TOTAL": 19
+          "TOTAL": 20
         }
       },
       "pricing": {
@@ -15122,7 +15226,7 @@
       "url": "https://apify.com/dataspryva/houzz-pro-directory-finder-by-city-and-category",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 11,
+        "totalRuns": 12,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -15130,13 +15234,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T16:26:33.946Z",
+        "lastRunStartedAt": "2026-11-11T16:28:30.886Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 9,
+          "SUCCEEDED": 10,
           "TIMED-OUT": 0,
-          "TOTAL": 9
+          "TOTAL": 10
         }
       },
       "pricing": {
@@ -15220,21 +15324,21 @@
       "url": "https://apify.com/vexaloom-labs/idealista-search-listings-price-and-feature",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 25,
+        "totalRuns": 26,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T18:44:28.922Z",
+        "lastRunStartedAt": "2026-11-11T18:46:28.398Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 20,
+          "SUCCEEDED": 21,
           "TIMED-OUT": 0,
-          "TOTAL": 20
+          "TOTAL": 21
         }
       },
       "pricing": {
@@ -15330,9 +15434,9 @@
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 3,
+          "SUCCEEDED": 4,
           "TIMED-OUT": 0,
-          "TOTAL": 3
+          "TOTAL": 4
         }
       },
       "pricing": {
@@ -15612,7 +15716,7 @@
       "url": "https://apify.com/nimbryxo-studio/importyeti-us-importer-and-global-supplier-search",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 14,
+        "totalRuns": 15,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -15620,13 +15724,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T15:26:32.523Z",
+        "lastRunStartedAt": "2026-11-11T15:28:30.448Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 9,
+          "SUCCEEDED": 10,
           "TIMED-OUT": 0,
-          "TOTAL": 9
+          "TOTAL": 10
         }
       },
       "pricing": {
@@ -15710,7 +15814,7 @@
       "url": "https://apify.com/vexaloom-labs/indeed-job-search-scraper-with-salary-and-benefits",
       "stats": {
         "totalBuilds": 4,
-        "totalRuns": 30,
+        "totalRuns": 31,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -15718,13 +15822,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T17:54:27.884Z",
+        "lastRunStartedAt": "2026-11-11T17:54:31.719Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 26,
+          "SUCCEEDED": 27,
           "TIMED-OUT": 0,
-          "TOTAL": 26
+          "TOTAL": 27
         }
       },
       "pricing": {
@@ -15821,9 +15925,9 @@
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 2,
-          "SUCCEEDED": 8,
+          "SUCCEEDED": 9,
           "TIMED-OUT": 0,
-          "TOTAL": 10
+          "TOTAL": 11
         }
       },
       "pricing": {
@@ -15890,7 +15994,7 @@
         "apifyMarginPercentage": 0.2
       },
       "readmeSummary": "",
-      "successRate": 80,
+      "successRate": 82,
       "popularity": 102
     },
     {
@@ -15907,7 +16011,7 @@
       "url": "https://apify.com/dataspryva/indian-property-listings-finder-by-city-and-bhk",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 13,
+        "totalRuns": 14,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -15915,13 +16019,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T19:28:28.576Z",
+        "lastRunStartedAt": "2026-11-11T19:30:29.535Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 11,
+          "SUCCEEDED": 12,
           "TIMED-OUT": 0,
-          "TOTAL": 11
+          "TOTAL": 12
         }
       },
       "pricing": {
@@ -16005,21 +16109,21 @@
       "url": "https://apify.com/dataspryva/instagram-downloader-api-reels-video-and-photo",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 40,
+        "totalRuns": 41,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T19:14:26.257Z",
+        "lastRunStartedAt": "2026-11-11T19:14:33.192Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 2,
+          "SUCCEEDED": 3,
           "TIMED-OUT": 0,
-          "TOTAL": 2
+          "TOTAL": 3
         }
       },
       "pricing": {
@@ -16154,7 +16258,7 @@
       "url": "https://apify.com/dataspryva/iqiyi-album-profile-and-channel-ranking-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 18,
+        "totalRuns": 19,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -16162,13 +16266,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T19:36:33.039Z",
+        "lastRunStartedAt": "2026-11-11T19:38:32.451Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 16,
+          "SUCCEEDED": 17,
           "TIMED-OUT": 0,
-          "TOTAL": 16
+          "TOTAL": 17
         }
       },
       "pricing": {
@@ -16350,7 +16454,7 @@
       "url": "https://apify.com/vexaloom-labs/jobs-ch-swiss-job-listings-by-region-and-industry",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 11,
+        "totalRuns": 12,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -16358,13 +16462,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T14:36:31.554Z",
+        "lastRunStartedAt": "2026-11-11T14:38:33.647Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 9,
+          "SUCCEEDED": 10,
           "TIMED-OUT": 0,
-          "TOTAL": 9
+          "TOTAL": 10
         }
       },
       "pricing": {
@@ -16448,7 +16552,7 @@
       "url": "https://apify.com/vexaloom-labs/jobsdb-hong-kong-and-thailand-job-listings",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 1,
+        "totalRuns": 2,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -16456,7 +16560,7 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-11T19:12:26.842Z",
+        "lastRunStartedAt": "2026-11-12T09:22:36.397Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
@@ -16546,7 +16650,7 @@
       "url": "https://apify.com/vexaloom-labs/jobstreet-southeast-asia-job-search-by-keyword",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 16,
+        "totalRuns": 17,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -16554,13 +16658,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T14:44:34.770Z",
+        "lastRunStartedAt": "2026-11-11T14:48:31.475Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 1,
-          "SUCCEEDED": 13,
+          "SUCCEEDED": 14,
           "TIMED-OUT": 0,
-          "TOTAL": 14
+          "TOTAL": 15
         }
       },
       "pricing": {
@@ -16644,7 +16748,7 @@
       "url": "https://apify.com/vexaloom-labs/kayak-flight-hotel-and-cheap-destination-finder",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 2,
+        "totalRuns": 3,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -16652,13 +16756,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T14:54:27.039Z",
+        "lastRunStartedAt": "2026-11-11T12:16:30.301Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 1,
+          "SUCCEEDED": 2,
           "TIMED-OUT": 0,
-          "TOTAL": 1
+          "TOTAL": 2
         }
       },
       "pricing": {
@@ -16840,7 +16944,7 @@
       "url": "https://apify.com/nimbryxo-studio/linkedin-activity-feed-scraper-with-engagement",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 22,
+        "totalRuns": 23,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -16848,13 +16952,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T14:02:32.496Z",
+        "lastRunStartedAt": "2026-11-11T14:04:31.419Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 20,
+          "SUCCEEDED": 21,
           "TIMED-OUT": 0,
-          "TOTAL": 20
+          "TOTAL": 21
         }
       },
       "pricing": {
@@ -17037,7 +17141,7 @@
       "url": "https://apify.com/nimbryxo-studio/linkedin-company-headcount-and-team-directory",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 19,
+        "totalRuns": 20,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -17045,13 +17149,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T19:40:30.008Z",
+        "lastRunStartedAt": "2026-11-11T19:42:29.735Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 18,
+          "SUCCEEDED": 19,
           "TIMED-OUT": 0,
-          "TOTAL": 18
+          "TOTAL": 19
         }
       },
       "pricing": {
@@ -17247,9 +17351,9 @@
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 30,
+          "SUCCEEDED": 29,
           "TIMED-OUT": 0,
-          "TOTAL": 30
+          "TOTAL": 29
         }
       },
       "pricing": {
@@ -17334,12 +17438,12 @@
       "url": "https://apify.com/nimbryxo-studio/linkedin-jobs-scraper-with-salary-and-company",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 5,
+        "totalRuns": 7,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T20:16:28.879Z",
+        "lastRunStartedAt": "2026-11-11T21:48:33.268Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
@@ -17432,7 +17536,7 @@
       "url": "https://apify.com/nimbryxo-studio/linkedin-learning-course-and-learning-path-finder",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 5,
+        "totalRuns": 6,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -17440,7 +17544,7 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-11T01:16:27.546Z",
+        "lastRunStartedAt": "2026-11-11T18:46:37.480Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
@@ -17628,7 +17732,7 @@
       "url": "https://apify.com/nimbryxo-studio/linkedin-profile-scraper-with-company",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 7,
+        "totalRuns": 8,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -17636,13 +17740,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T19:18:28.571Z",
+        "lastRunStartedAt": "2026-11-11T19:20:30.231Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 5,
+          "SUCCEEDED": 6,
           "TIMED-OUT": 0,
-          "TOTAL": 5
+          "TOTAL": 6
         }
       },
       "pricing": {
@@ -17824,7 +17928,7 @@
       "url": "https://apify.com/dataspryva/medium-article-discovery-and-metadata-extractor",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 3,
+        "totalRuns": 4,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -17832,13 +17936,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T14:14:29.811Z",
+        "lastRunStartedAt": "2026-11-11T14:16:32.405Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 2,
+          "SUCCEEDED": 3,
           "TIMED-OUT": 0,
-          "TOTAL": 2
+          "TOTAL": 3
         }
       },
       "pricing": {
@@ -18020,7 +18124,7 @@
       "url": "https://apify.com/dataspryva/mercadolibre-mexico-marketplace-price-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 2,
+        "totalRuns": 3,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -18028,13 +18132,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-11T09:02:38.050Z",
+        "lastRunStartedAt": "2026-11-11T15:14:27.507Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 1,
+          "SUCCEEDED": 2,
           "TIMED-OUT": 0,
-          "TOTAL": 1
+          "TOTAL": 2
         }
       },
       "pricing": {
@@ -18098,104 +18202,6 @@
         },
         "createdAt": "2026-11-10T15:11:37.987Z",
         "startedAt": "2026-11-10T15:11:37.987Z",
-        "apifyMarginPercentage": 0.2
-      },
-      "readmeSummary": "",
-      "successRate": 100,
-      "popularity": 102
-    },
-    {
-      "id": "vexaloom-labs~mercadolibre-multi-country-marketplace-scraper",
-      "actorId": "s1MOuPRNCpig0Bsnr",
-      "title": "MercadoLibre Multi-Country Marketplace Scraper",
-      "description": "Search MercadoLibre by keyword or category, fetch item detail by ID, or list a country's category tree across 9 Latin American sites. Returns price, seller, shipping and category data per item.",
-      "categories": [
-        "ECOMMERCE",
-        "AUTOMATION",
-        "LEAD_GENERATION"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/ILEZBUWwB5LKdqckkA4JXECcJOHB1KEF2v-294-OTHY/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3ItczFNT3VQUk5DcGlnMEJzbnItYTVSOFhvNFpoZS1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/vexaloom-labs/mercadolibre-multi-country-marketplace-scraper",
-      "stats": {
-        "totalBuilds": 2,
-        "totalRuns": 17,
-        "totalUsers": 2,
-        "totalUsers7Days": 1,
-        "totalUsers30Days": 1,
-        "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T15:28:29.142Z",
-        "actorReviewCount": 0,
-        "actorReviewRating": 0,
-        "bookmarkCount": 0,
-        "publicActorRunStats30Days": {
-          "ABORTED": 0,
-          "FAILED": 0,
-          "SUCCEEDED": 13,
-          "TIMED-OUT": 0,
-          "TOTAL": 13
-        }
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "isPPEPlatformUsagePaidByUser": true,
-        "minimalMaxTotalChargeUsd": null,
-        "isPriceChangeNotificationSuppressed": false,
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                },
-                "PLATINUM": {
-                  "tieredEventPriceUsd": 0.03
-                },
-                "DIAMOND": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                },
-                "PLATINUM": {
-                  "tieredEventPriceUsd": 0.00049
-                },
-                "DIAMOND": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "createdAt": "2026-10-29T15:11:59.332Z",
-        "startedAt": "2026-10-29T15:11:59.332Z",
         "apifyMarginPercentage": 0.2
       },
       "readmeSummary": "",
@@ -18609,7 +18615,7 @@
       "url": "https://apify.com/dataspryva/myntra-fashion-catalog-finder-by-category",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 10,
+        "totalRuns": 11,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -18617,13 +18623,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T18:22:31.714Z",
+        "lastRunStartedAt": "2026-11-11T18:24:31.808Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 8,
+          "SUCCEEDED": 9,
           "TIMED-OUT": 0,
-          "TOTAL": 8
+          "TOTAL": 9
         }
       },
       "pricing": {
@@ -18707,21 +18713,21 @@
       "url": "https://apify.com/nimbryxo-studio/naukri-com-job-listings-extractor-with-salary",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 27,
+        "totalRuns": 28,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T10:46:30.982Z",
+        "lastRunStartedAt": "2026-11-11T10:46:34.939Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 24,
+          "SUCCEEDED": 25,
           "TIMED-OUT": 0,
-          "TOTAL": 24
+          "TOTAL": 25
         }
       },
       "pricing": {
@@ -18806,21 +18812,21 @@
       "url": "https://apify.com/nimbryxo-studio/naver-blog-post-search-and-full-content-extractor",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 19,
+        "totalRuns": 20,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T15:34:31.530Z",
+        "lastRunStartedAt": "2026-11-11T15:36:31.463Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 14,
+          "SUCCEEDED": 15,
           "TIMED-OUT": 0,
-          "TOTAL": 14
+          "TOTAL": 15
         }
       },
       "pricing": {
@@ -18916,9 +18922,9 @@
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 26,
+          "SUCCEEDED": 27,
           "TIMED-OUT": 0,
-          "TOTAL": 26
+          "TOTAL": 27
         }
       },
       "pricing": {
@@ -19003,7 +19009,7 @@
       "url": "https://apify.com/vexaloom-labs/naver-shopping-price-comparison-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 15,
+        "totalRuns": 16,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -19011,13 +19017,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T10:34:31.388Z",
+        "lastRunStartedAt": "2026-11-11T10:36:31.375Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 13,
+          "SUCCEEDED": 14,
           "TIMED-OUT": 0,
-          "TOTAL": 13
+          "TOTAL": 14
         }
       },
       "pricing": {
@@ -19101,7 +19107,7 @@
       "url": "https://apify.com/vexaloom-labs/naver-web-blog-cafe-and-news-results-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 13,
+        "totalRuns": 14,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -19109,13 +19115,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T13:36:34.138Z",
+        "lastRunStartedAt": "2026-11-11T13:38:34.183Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 10,
+          "SUCCEEDED": 11,
           "TIMED-OUT": 0,
-          "TOTAL": 10
+          "TOTAL": 11
         }
       },
       "pricing": {
@@ -19491,7 +19497,7 @@
       "url": "https://apify.com/vexaloom-labs/nike-product-catalog-colorway-and-price-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 3,
+        "totalRuns": 4,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -19499,13 +19505,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T11:14:31.526Z",
+        "lastRunStartedAt": "2026-11-11T11:16:29.384Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 2,
+          "SUCCEEDED": 3,
           "TIMED-OUT": 0,
-          "TOTAL": 2
+          "TOTAL": 3
         }
       },
       "pricing": {
@@ -19981,7 +19987,7 @@
       "url": "https://apify.com/vexaloom-labs/paste-site-keyword-leak-finder-pastebin-gist",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 13,
+        "totalRuns": 14,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -19989,13 +19995,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T18:24:30.209Z",
+        "lastRunStartedAt": "2026-11-11T18:26:30.502Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 10,
+          "SUCCEEDED": 11,
           "TIMED-OUT": 0,
-          "TOTAL": 10
+          "TOTAL": 11
         }
       },
       "pricing": {
@@ -20177,21 +20183,21 @@
       "url": "https://apify.com/nimbryxo-studio/pexels-stock-media-scraper-2",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 11,
+        "totalRuns": 12,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T11:24:35.418Z",
+        "lastRunStartedAt": "2026-11-11T11:26:31.855Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 8,
+          "SUCCEEDED": 9,
           "TIMED-OUT": 0,
-          "TOTAL": 8
+          "TOTAL": 9
         }
       },
       "pricing": {
@@ -20471,7 +20477,7 @@
       "url": "https://apify.com/vexaloom-labs/pinterest-pins-profiles-and-boards-collector",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 9,
+        "totalRuns": 10,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -20479,13 +20485,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T12:24:32.322Z",
+        "lastRunStartedAt": "2026-11-11T12:26:32.849Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 6,
+          "SUCCEEDED": 7,
           "TIMED-OUT": 0,
-          "TOTAL": 6
+          "TOTAL": 7
         }
       },
       "pricing": {
@@ -20679,9 +20685,9 @@
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 21,
+          "SUCCEEDED": 22,
           "TIMED-OUT": 0,
-          "TOTAL": 21
+          "TOTAL": 22
         }
       },
       "pricing": {
@@ -20765,12 +20771,12 @@
       "url": "https://apify.com/vexaloom-labs/propwire-distressed-and-high-equity-property-lead",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 1,
+        "totalRuns": 2,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-11T14:12:28.100Z",
+        "lastRunStartedAt": "2026-11-12T09:23:29.453Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
@@ -20863,21 +20869,21 @@
       "url": "https://apify.com/vexaloom-labs/quora-keyword-search-and-author-discovery-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 24,
+        "totalRuns": 25,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T10:36:31.610Z",
+        "lastRunStartedAt": "2026-11-11T10:38:33.480Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 18,
+          "SUCCEEDED": 19,
           "TIMED-OUT": 0,
-          "TOTAL": 18
+          "TOTAL": 19
         }
       },
       "pricing": {
@@ -21059,21 +21065,21 @@
       "url": "https://apify.com/nimbryxo-studio/quora-question-answer-and-relationship-dataset",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 28,
+        "totalRuns": 29,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T16:38:33.443Z",
+        "lastRunStartedAt": "2026-11-11T16:40:33.507Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 18,
+          "SUCCEEDED": 19,
           "TIMED-OUT": 0,
-          "TOTAL": 18
+          "TOTAL": 19
         }
       },
       "pricing": {
@@ -21165,7 +21171,14 @@
         "lastRunStartedAt": "2026-11-11T15:12:26.629Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
-        "bookmarkCount": 0
+        "bookmarkCount": 0,
+        "publicActorRunStats30Days": {
+          "ABORTED": 0,
+          "FAILED": 0,
+          "SUCCEEDED": 1,
+          "TIMED-OUT": 0,
+          "TOTAL": 1
+        }
       },
       "pricing": {
         "pricingModel": "PAY_PER_EVENT",
@@ -21231,7 +21244,7 @@
         "apifyMarginPercentage": 0.2
       },
       "readmeSummary": "",
-      "successRate": null,
+      "successRate": 100,
       "popularity": 102
     },
     {
@@ -21346,7 +21359,7 @@
       "url": "https://apify.com/vexaloom-labs/reddit-comment-thread-scraper-with-score",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 23,
+        "totalRuns": 24,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -21354,13 +21367,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T14:02:32.928Z",
+        "lastRunStartedAt": "2026-11-11T14:04:31.859Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 20,
+          "SUCCEEDED": 21,
           "TIMED-OUT": 0,
-          "TOTAL": 20
+          "TOTAL": 21
         }
       },
       "pricing": {
@@ -21444,21 +21457,21 @@
       "url": "https://apify.com/nimbryxo-studio/reddit-keyword-search-with-advanced-filters",
       "stats": {
         "totalBuilds": 4,
-        "totalRuns": 16,
+        "totalRuns": 17,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T18:20:28.771Z",
+        "lastRunStartedAt": "2026-11-11T18:22:30.346Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
-          "FAILED": 0,
+          "FAILED": 1,
           "SUCCEEDED": 6,
           "TIMED-OUT": 0,
-          "TOTAL": 6
+          "TOTAL": 7
         }
       },
       "pricing": {
@@ -21525,7 +21538,7 @@
         "apifyMarginPercentage": 0.2
       },
       "readmeSummary": "",
-      "successRate": 100,
+      "successRate": 86,
       "popularity": 102
     },
     {
@@ -21641,21 +21654,21 @@
       "url": "https://apify.com/vexaloom-labs/reddit-multi-mode-scraper-with-advanced-pro",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 9,
+        "totalRuns": 10,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T13:20:34.483Z",
+        "lastRunStartedAt": "2026-11-11T13:24:30.535Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 5,
+          "SUCCEEDED": 6,
           "TIMED-OUT": 0,
-          "TOTAL": 5
+          "TOTAL": 6
         }
       },
       "pricing": {
@@ -22131,7 +22144,7 @@
       "url": "https://apify.com/nimbryxo-studio/redfin-sale-rental-and-sold-listings-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 7,
+        "totalRuns": 8,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -22139,13 +22152,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T16:16:30.617Z",
+        "lastRunStartedAt": "2026-11-11T16:18:27.122Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 3,
+          "SUCCEEDED": 4,
           "TIMED-OUT": 0,
-          "TOTAL": 3
+          "TOTAL": 4
         }
       },
       "pricing": {
@@ -22229,7 +22242,7 @@
       "url": "https://apify.com/vexaloom-labs/reed-co-uk-uk-job-listings-and-pay-extractor",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 20,
+        "totalRuns": 21,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -22237,13 +22250,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T17:38:26.631Z",
+        "lastRunStartedAt": "2026-11-11T17:38:31.296Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 16,
+          "SUCCEEDED": 17,
           "TIMED-OUT": 0,
-          "TOTAL": 16
+          "TOTAL": 17
         }
       },
       "pricing": {
@@ -22610,104 +22623,6 @@
       "popularity": 102
     },
     {
-      "id": "vexaloom-labs~shein-homepage-featured-products-scraper",
-      "actorId": "DeYvCwCnIKlepvXdy",
-      "title": "Shein Homepage Featured Products Scraper",
-      "description": "Collect the featured products shown on a Shein regional homepage: title, product URL, sale and retail price, discount percentage and images in local currency, for 22 countries.",
-      "categories": [
-        "ECOMMERCE",
-        "AUTOMATION",
-        "DEVELOPER_TOOLS"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/35jhmlWypAmQ2LkLcpU1rRcEN161fEoIWj5islnrwWI/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3ItRGVZdkN3Q25JS2xlcHZYZHktVzVpdDllZ3JCdy1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/vexaloom-labs/shein-homepage-featured-products-scraper",
-      "stats": {
-        "totalBuilds": 2,
-        "totalRuns": 16,
-        "totalUsers": 2,
-        "totalUsers7Days": 1,
-        "totalUsers30Days": 1,
-        "totalUsers90Days": 1,
-        "actorReviewCount": 0,
-        "actorReviewRating": 0,
-        "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-11T00:34:27.079Z",
-        "publicActorRunStats30Days": {
-          "ABORTED": 0,
-          "FAILED": 0,
-          "SUCCEEDED": 14,
-          "TIMED-OUT": 0,
-          "TOTAL": 14
-        }
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "isPPEPlatformUsagePaidByUser": true,
-        "minimalMaxTotalChargeUsd": null,
-        "isPriceChangeNotificationSuppressed": false,
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                },
-                "PLATINUM": {
-                  "tieredEventPriceUsd": 0.03
-                },
-                "DIAMOND": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                },
-                "PLATINUM": {
-                  "tieredEventPriceUsd": 0.00049
-                },
-                "DIAMOND": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "createdAt": "2026-10-29T00:11:38.918Z",
-        "startedAt": "2026-10-29T00:11:38.918Z",
-        "apifyMarginPercentage": 0.2
-      },
-      "readmeSummary": "",
-      "successRate": 100,
-      "popularity": 102
-    },
-    {
       "id": "nimbryxo-studio~shopify-store-catalog-and-pricing-extractor",
       "actorId": "MaKZQdevxgpAmpJ8l",
       "title": "Shopify Store Catalog & Pricing Extractor",
@@ -22721,7 +22636,7 @@
       "url": "https://apify.com/nimbryxo-studio/shopify-store-catalog-and-pricing-extractor",
       "stats": {
         "totalBuilds": 3,
-        "totalRuns": 21,
+        "totalRuns": 22,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -22729,7 +22644,7 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-11T03:36:32.185Z",
+        "lastRunStartedAt": "2026-11-11T14:22:50.301Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
@@ -22819,21 +22734,21 @@
       "url": "https://apify.com/vexaloom-labs/similarweb-traffic-and-ai-chatbot-analytics",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 26,
+        "totalRuns": 27,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T16:42:30.799Z",
+        "lastRunStartedAt": "2026-11-11T16:44:30.358Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 22,
+          "SUCCEEDED": 23,
           "TIMED-OUT": 0,
-          "TOTAL": 22
+          "TOTAL": 23
         }
       },
       "pricing": {
@@ -23114,21 +23029,21 @@
       "url": "https://apify.com/vexaloom-labs/snapchat-ar-lens-metadata-and-related-spotlight",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 6,
+        "totalRuns": 7,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T18:16:28.952Z",
+        "lastRunStartedAt": "2026-11-11T18:18:27.457Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 5,
+          "SUCCEEDED": 6,
           "TIMED-OUT": 0,
-          "TOTAL": 5
+          "TOTAL": 6
         }
       },
       "pricing": {
@@ -23212,7 +23127,7 @@
       "url": "https://apify.com/vexaloom-labs/snapchat-creator-profile-and-highlights-extractor",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 11,
+        "totalRuns": 12,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -23220,13 +23135,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T11:22:37.684Z",
+        "lastRunStartedAt": "2026-11-11T11:24:34.223Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 9,
+          "SUCCEEDED": 10,
           "TIMED-OUT": 0,
-          "TOTAL": 9
+          "TOTAL": 10
         }
       },
       "pricing": {
@@ -23310,7 +23225,7 @@
       "url": "https://apify.com/nimbryxo-studio/snapchat-discover-publisher-show-extractor",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 4,
+        "totalRuns": 5,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -23318,7 +23233,7 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-11T11:16:34.542Z",
+        "lastRunStartedAt": "2026-11-11T18:46:42.088Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
@@ -23408,7 +23323,7 @@
       "url": "https://apify.com/nimbryxo-studio/snapchat-eu-ads-library-impressions-and-targeting",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 8,
+        "totalRuns": 9,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -23416,13 +23331,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T12:24:33.645Z",
+        "lastRunStartedAt": "2026-11-11T12:26:34.074Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 7,
+          "SUCCEEDED": 8,
           "TIMED-OUT": 0,
-          "TOTAL": 7
+          "TOTAL": 8
         }
       },
       "pricing": {
@@ -23800,7 +23715,7 @@
       "url": "https://apify.com/dataspryva/snapchat-snap-map-place-and-live-snap-extractor",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 4,
+        "totalRuns": 5,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -23808,13 +23723,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T12:16:35.500Z",
+        "lastRunStartedAt": "2026-11-11T12:18:35.632Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 4,
+          "SUCCEEDED": 5,
           "TIMED-OUT": 0,
-          "TOTAL": 4
+          "TOTAL": 5
         }
       },
       "pricing": {
@@ -23898,7 +23813,7 @@
       "url": "https://apify.com/nimbryxo-studio/snapchat-snapcode-image-downloader",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 15,
+        "totalRuns": 16,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -23906,13 +23821,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T17:26:31.076Z",
+        "lastRunStartedAt": "2026-11-11T17:28:30.391Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 12,
+          "SUCCEEDED": 13,
           "TIMED-OUT": 0,
-          "TOTAL": 12
+          "TOTAL": 13
         }
       },
       "pricing": {
@@ -23996,21 +23911,21 @@
       "url": "https://apify.com/dataspryva/snapchat-spotlight-comment-and-reaction-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 14,
+        "totalRuns": 15,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T13:42:27.147Z",
+        "lastRunStartedAt": "2026-11-11T13:42:35.054Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 13,
+          "SUCCEEDED": 14,
           "TIMED-OUT": 0,
-          "TOTAL": 13
+          "TOTAL": 14
         }
       },
       "pricing": {
@@ -24094,21 +24009,21 @@
       "url": "https://apify.com/vexaloom-labs/snapchat-spotlight-hashtag-video-extractor",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 8,
+        "totalRuns": 9,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T17:18:31.251Z",
+        "lastRunStartedAt": "2026-11-11T17:20:30.071Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 6,
+          "SUCCEEDED": 7,
           "TIMED-OUT": 0,
-          "TOTAL": 6
+          "TOTAL": 7
         }
       },
       "pricing": {
@@ -24192,7 +24107,7 @@
       "url": "https://apify.com/nimbryxo-studio/snapchat-spotlight-video-link-and-caption",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 12,
+        "totalRuns": 14,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -24200,7 +24115,7 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-11T07:24:28.706Z",
+        "lastRunStartedAt": "2026-11-11T21:45:52.094Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
@@ -24302,9 +24217,9 @@
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 22,
+          "SUCCEEDED": 23,
           "TIMED-OUT": 0,
-          "TOTAL": 22
+          "TOTAL": 23
         }
       },
       "pricing": {
@@ -24388,21 +24303,21 @@
       "url": "https://apify.com/nimbryxo-studio/soundcloud-charts-search-and-artist-catalog",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 11,
+        "totalRuns": 12,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T16:24:31.527Z",
+        "lastRunStartedAt": "2026-11-11T16:26:29.512Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 8,
+          "SUCCEEDED": 9,
           "TIMED-OUT": 0,
-          "TOTAL": 8
+          "TOTAL": 9
         }
       },
       "pricing": {
@@ -24486,7 +24401,7 @@
       "url": "https://apify.com/dataspryva/southeast-asia-property-listings-by-country",
       "stats": {
         "totalBuilds": 3,
-        "totalRuns": 14,
+        "totalRuns": 15,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -24494,7 +24409,7 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-11T00:26:29.943Z",
+        "lastRunStartedAt": "2026-11-11T11:43:14.318Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
@@ -24682,7 +24597,7 @@
       "url": "https://apify.com/vexaloom-labs/startup-jobs-category-and-keyword-job-scraper",
       "stats": {
         "totalBuilds": 3,
-        "totalRuns": 23,
+        "totalRuns": 24,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -24690,13 +24605,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T14:48:31.861Z",
+        "lastRunStartedAt": "2026-11-11T14:50:35.777Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 19,
+          "SUCCEEDED": 20,
           "TIMED-OUT": 0,
-          "TOTAL": 19
+          "TOTAL": 20
         }
       },
       "pricing": {
@@ -25172,7 +25087,7 @@
       "url": "https://apify.com/vexaloom-labs/substack-publication-post-exporter",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 19,
+        "totalRuns": 20,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -25180,13 +25095,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T11:42:33.598Z",
+        "lastRunStartedAt": "2026-11-11T11:44:34.376Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 17,
+          "SUCCEEDED": 18,
           "TIMED-OUT": 0,
-          "TOTAL": 17
+          "TOTAL": 18
         }
       },
       "pricing": {
@@ -25270,21 +25185,21 @@
       "url": "https://apify.com/dataspryva/target-price-stock-and-deals-finder",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 4,
+        "totalRuns": 5,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T13:16:29.978Z",
+        "lastRunStartedAt": "2026-11-11T13:18:30.743Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 3,
+          "SUCCEEDED": 4,
           "TIMED-OUT": 0,
-          "TOTAL": 3
+          "TOTAL": 4
         }
       },
       "pricing": {
@@ -25368,7 +25283,7 @@
       "url": "https://apify.com/vexaloom-labs/ticketmaster-us-event-and-on-sale-date-finder",
       "stats": {
         "totalBuilds": 3,
-        "totalRuns": 5,
+        "totalRuns": 6,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -25376,13 +25291,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T14:22:31.339Z",
+        "lastRunStartedAt": "2026-11-11T14:24:33.928Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 4,
+          "SUCCEEDED": 5,
           "TIMED-OUT": 0,
-          "TOTAL": 4
+          "TOTAL": 5
         }
       },
       "pricing": {
@@ -25466,21 +25381,21 @@
       "url": "https://apify.com/vexaloom-labs/tiktok-account-stats-and-repost-history-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 35,
+        "totalRuns": 36,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T12:04:31.381Z",
+        "lastRunStartedAt": "2026-11-11T12:06:29.672Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 27,
+          "SUCCEEDED": 28,
           "TIMED-OUT": 0,
-          "TOTAL": 27
+          "TOTAL": 28
         }
       },
       "pricing": {
@@ -25546,104 +25461,6 @@
         "startedAt": "2026-10-19T09:05:09.486Z",
         "apifyMarginPercentage": 0.2,
         "notifiedAboutChangeAt": "2026-10-19T09:30:33.080Z"
-      },
-      "readmeSummary": "",
-      "successRate": 100,
-      "popularity": 102
-    },
-    {
-      "id": "vexaloom-labs~tiktok-anonymous-for-you-feed-snapshot-scraper",
-      "actorId": "P50cIhupfxfmYN9hW",
-      "title": "TikTok Anonymous For You Feed Snapshot Scraper",
-      "description": "Capture a snapshot of posts currently surfacing on TikTok's anonymous For You feed, with engagement stats, author, music, and hashtag details for each video or slideshow.",
-      "categories": [
-        "SOCIAL_MEDIA",
-        "VIDEOS",
-        "AUTOMATION"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/lcPJYWy4GzXZWFpjkISGRcRM1oQ1VLb_wta8a-NkYog/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3ItUDUwY0lodXBmeGZtWU45aFctMFJabHd3WDdaaC1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/vexaloom-labs/tiktok-anonymous-for-you-feed-snapshot-scraper",
-      "stats": {
-        "totalBuilds": 2,
-        "totalRuns": 10,
-        "totalUsers": 2,
-        "totalUsers7Days": 1,
-        "totalUsers30Days": 1,
-        "totalUsers90Days": 1,
-        "actorReviewCount": 0,
-        "actorReviewRating": 0,
-        "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T16:18:32.955Z",
-        "publicActorRunStats30Days": {
-          "ABORTED": 0,
-          "FAILED": 0,
-          "SUCCEEDED": 7,
-          "TIMED-OUT": 0,
-          "TOTAL": 7
-        }
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "isPPEPlatformUsagePaidByUser": true,
-        "minimalMaxTotalChargeUsd": null,
-        "isPriceChangeNotificationSuppressed": false,
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                },
-                "PLATINUM": {
-                  "tieredEventPriceUsd": 0.03
-                },
-                "DIAMOND": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                },
-                "PLATINUM": {
-                  "tieredEventPriceUsd": 0.00049
-                },
-                "DIAMOND": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "createdAt": "2026-11-04T16:12:18.148Z",
-        "startedAt": "2026-11-04T16:12:18.148Z",
-        "apifyMarginPercentage": 0.2
       },
       "readmeSummary": "",
       "successRate": 100,
@@ -25761,21 +25578,21 @@
       "url": "https://apify.com/dataspryva/tiktok-hashtag-momentum-and-top-creator-tracker",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 30,
+        "totalRuns": 31,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T16:48:31.459Z",
+        "lastRunStartedAt": "2026-11-11T16:50:32.335Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 24,
+          "SUCCEEDED": 25,
           "TIMED-OUT": 0,
-          "TOTAL": 24
+          "TOTAL": 25
         }
       },
       "pricing": {
@@ -25958,21 +25775,21 @@
       "url": "https://apify.com/vexaloom-labs/tiktok-sound-lookup-metadata-and-videos-using-it",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 15,
+        "totalRuns": 16,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T12:34:30.024Z",
+        "lastRunStartedAt": "2026-11-11T12:36:39.235Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 13,
+          "SUCCEEDED": 14,
           "TIMED-OUT": 0,
-          "TOTAL": 13
+          "TOTAL": 14
         }
       },
       "pricing": {
@@ -26056,21 +25873,21 @@
       "url": "https://apify.com/nimbryxo-studio/tiktok-top-ads-leaderboard-by-country",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 12,
+        "totalRuns": 13,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T14:40:32.167Z",
+        "lastRunStartedAt": "2026-11-11T14:42:34.542Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 10,
+          "SUCCEEDED": 11,
           "TIMED-OUT": 0,
-          "TOTAL": 10
+          "TOTAL": 11
         }
       },
       "pricing": {
@@ -26252,21 +26069,21 @@
       "url": "https://apify.com/dataspryva/tokopedia-search-category-and-price-drop-scraper",
       "stats": {
         "totalBuilds": 3,
-        "totalRuns": 22,
+        "totalRuns": 23,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T13:52:35.805Z",
+        "lastRunStartedAt": "2026-11-11T13:56:29.327Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 1,
-          "SUCCEEDED": 16,
+          "SUCCEEDED": 17,
           "TIMED-OUT": 0,
-          "TOTAL": 17
+          "TOTAL": 18
         }
       },
       "pricing": {
@@ -26547,7 +26364,7 @@
       "url": "https://apify.com/dataspryva/trading-economics-market-indicator-and-calendar",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 15,
+        "totalRuns": 16,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -26555,13 +26372,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T18:30:27.850Z",
+        "lastRunStartedAt": "2026-11-11T18:30:30.408Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 13,
+          "SUCCEEDED": 14,
           "TIMED-OUT": 0,
-          "TOTAL": 13
+          "TOTAL": 14
         }
       },
       "pricing": {
@@ -26743,7 +26560,7 @@
       "url": "https://apify.com/vexaloom-labs/trendyol-product-finder-with-price-and-discount",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 16,
+        "totalRuns": 17,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -26751,13 +26568,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T19:32:31.800Z",
+        "lastRunStartedAt": "2026-11-11T19:34:30.802Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 14,
+          "SUCCEEDED": 15,
           "TIMED-OUT": 0,
-          "TOTAL": 14
+          "TOTAL": 15
         }
       },
       "pricing": {
@@ -26939,21 +26756,21 @@
       "url": "https://apify.com/vexaloom-labs/tripadvisor-guest-review-and-rating-extractor",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 23,
+        "totalRuns": 24,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T17:42:28.932Z",
+        "lastRunStartedAt": "2026-11-11T17:44:29.403Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 21,
+          "SUCCEEDED": 22,
           "TIMED-OUT": 0,
-          "TOTAL": 21
+          "TOTAL": 22
         }
       },
       "pricing": {
@@ -27135,7 +26952,7 @@
       "url": "https://apify.com/vexaloom-labs/trulia-listings-and-price-history-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 2,
+        "totalRuns": 3,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -27143,13 +26960,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-11T09:01:32.814Z",
+        "lastRunStartedAt": "2026-11-11T17:28:30.979Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 1,
+          "SUCCEEDED": 2,
           "TIMED-OUT": 0,
-          "TOTAL": 1
+          "TOTAL": 2
         }
       },
       "pricing": {
@@ -27233,7 +27050,7 @@
       "url": "https://apify.com/vexaloom-labs/trustpilot-company-review-extractor",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 28,
+        "totalRuns": 29,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -27241,13 +27058,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T11:52:32.507Z",
+        "lastRunStartedAt": "2026-11-11T11:54:33.176Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 22,
+          "SUCCEEDED": 23,
           "TIMED-OUT": 0,
-          "TOTAL": 22
+          "TOTAL": 23
         }
       },
       "pricing": {
@@ -27527,21 +27344,21 @@
       "url": "https://apify.com/nimbryxo-studio/twitter-x-screenshot-generator",
       "stats": {
         "totalBuilds": 6,
-        "totalRuns": 20,
+        "totalRuns": 21,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T13:24:30.391Z",
+        "lastRunStartedAt": "2026-11-11T13:26:31.880Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 6,
+          "SUCCEEDED": 7,
           "TIMED-OUT": 0,
-          "TOTAL": 6
+          "TOTAL": 7
         }
       },
       "pricing": {
@@ -27919,7 +27736,7 @@
       "url": "https://apify.com/dataspryva/unsplash-photo-search-by-topic-collection",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 24,
+        "totalRuns": 25,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -27927,13 +27744,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T14:04:36.004Z",
+        "lastRunStartedAt": "2026-11-11T14:08:28.224Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 22,
+          "SUCCEEDED": 23,
           "TIMED-OUT": 0,
-          "TOTAL": 22
+          "TOTAL": 23
         }
       },
       "pricing": {
@@ -28017,7 +27834,7 @@
       "url": "https://apify.com/vexaloom-labs/us-county-and-city-unclaimed-funds-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 14,
+        "totalRuns": 15,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -28025,13 +27842,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T16:28:34.796Z",
+        "lastRunStartedAt": "2026-11-11T16:30:34.542Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 12,
+          "SUCCEEDED": 13,
           "TIMED-OUT": 0,
-          "TOTAL": 12
+          "TOTAL": 13
         }
       },
       "pricing": {
@@ -28115,7 +27932,7 @@
       "url": "https://apify.com/dataspryva/us-walkability-transit-and-bike-score-extractor",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 26,
+        "totalRuns": 27,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -28123,13 +27940,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T14:50:33.359Z",
+        "lastRunStartedAt": "2026-11-11T14:52:35.367Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 21,
+          "SUCCEEDED": 22,
           "TIMED-OUT": 0,
-          "TOTAL": 21
+          "TOTAL": 22
         }
       },
       "pricing": {
@@ -29193,7 +29010,7 @@
       "url": "https://apify.com/dataspryva/wayback-machine-snapshot-history-and-archived-text",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 4,
+        "totalRuns": 5,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -29201,13 +29018,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T18:14:30.436Z",
+        "lastRunStartedAt": "2026-11-11T18:16:32.565Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 3,
+          "SUCCEEDED": 4,
           "TIMED-OUT": 0,
-          "TOTAL": 3
+          "TOTAL": 4
         }
       },
       "pricing": {
@@ -29291,7 +29108,7 @@
       "url": "https://apify.com/dataspryva/we-work-remotely-job-listings-and-salary-extractor",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 29,
+        "totalRuns": 30,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -29299,13 +29116,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T17:44:36.670Z",
+        "lastRunStartedAt": "2026-11-11T17:46:34.922Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 23,
+          "SUCCEEDED": 24,
           "TIMED-OUT": 0,
-          "TOTAL": 23
+          "TOTAL": 24
         }
       },
       "pricing": {
@@ -29585,7 +29402,7 @@
       "url": "https://apify.com/nimbryxo-studio/wellfound-startup-jobs-finder-with-pay-and-remote",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 21,
+        "totalRuns": 22,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -29593,13 +29410,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T14:44:35.409Z",
+        "lastRunStartedAt": "2026-11-11T14:48:32.161Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 15,
+          "SUCCEEDED": 16,
           "TIMED-OUT": 0,
-          "TOTAL": 15
+          "TOTAL": 16
         }
       },
       "pricing": {
@@ -29683,7 +29500,7 @@
       "url": "https://apify.com/nimbryxo-studio/wholesale-central-supplier-directory-scraper",
       "stats": {
         "totalBuilds": 4,
-        "totalRuns": 28,
+        "totalRuns": 29,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -29691,13 +29508,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T12:56:32.008Z",
+        "lastRunStartedAt": "2026-11-11T12:58:31.710Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 22,
+          "SUCCEEDED": 23,
           "TIMED-OUT": 0,
-          "TOTAL": 22
+          "TOTAL": 23
         }
       },
       "pricing": {
@@ -29879,7 +29696,7 @@
       "url": "https://apify.com/vexaloom-labs/wikipedia-article-lookup-by-url-or-keyword",
       "stats": {
         "totalBuilds": 7,
-        "totalRuns": 8,
+        "totalRuns": 10,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -29887,7 +29704,7 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T19:04:59.412Z",
+        "lastRunStartedAt": "2026-11-11T18:32:17.141Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
@@ -29977,7 +29794,7 @@
       "url": "https://apify.com/dataspryva/willhaben-marketplace-cars-and-real-estate",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 17,
+        "totalRuns": 18,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -29985,13 +29802,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T15:36:35.691Z",
+        "lastRunStartedAt": "2026-11-11T15:38:33.471Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 15,
+          "SUCCEEDED": 16,
           "TIMED-OUT": 0,
-          "TOTAL": 15
+          "TOTAL": 16
         }
       },
       "pricing": {
@@ -30075,21 +29892,21 @@
       "url": "https://apify.com/nimbryxo-studio/workday-careers-site-job-listings-extractor",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 16,
+        "totalRuns": 17,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T16:30:37.546Z",
+        "lastRunStartedAt": "2026-11-11T16:32:37.842Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 13,
+          "SUCCEEDED": 14,
           "TIMED-OUT": 0,
-          "TOTAL": 13
+          "TOTAL": 14
         }
       },
       "pricing": {
@@ -30173,7 +29990,7 @@
       "url": "https://apify.com/nimbryxo-studio/world-market-product-scraper",
       "stats": {
         "totalBuilds": 4,
-        "totalRuns": 25,
+        "totalRuns": 26,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -30181,13 +29998,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T17:42:29.194Z",
+        "lastRunStartedAt": "2026-11-11T17:44:29.715Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 22,
+          "SUCCEEDED": 23,
           "TIMED-OUT": 0,
-          "TOTAL": 22
+          "TOTAL": 23
         }
       },
       "pricing": {
@@ -30271,7 +30088,7 @@
       "url": "https://apify.com/dataspryva/wta-singles-doubles-and-race-rankings-finder",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 1,
+        "totalRuns": 2,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -30279,7 +30096,14 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-11T11:12:28.289Z"
+        "lastRunStartedAt": "2026-11-11T13:10:30.653Z",
+        "publicActorRunStats30Days": {
+          "ABORTED": 0,
+          "FAILED": 0,
+          "SUCCEEDED": 1,
+          "TIMED-OUT": 0,
+          "TOTAL": 1
+        }
       },
       "pricing": {
         "pricingModel": "PAY_PER_EVENT",
@@ -30345,7 +30169,7 @@
         "apifyMarginPercentage": 0.2
       },
       "readmeSummary": "",
-      "successRate": null,
+      "successRate": 100,
       "popularity": 102
     },
     {
@@ -30854,7 +30678,7 @@
       "url": "https://apify.com/nimbryxo-studio/x-video-subtitle-and-caption-transcript-converter",
       "stats": {
         "totalBuilds": 4,
-        "totalRuns": 16,
+        "totalRuns": 17,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -30862,13 +30686,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T17:22:30.012Z",
+        "lastRunStartedAt": "2026-11-11T17:24:28.773Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 7,
+          "SUCCEEDED": 8,
           "TIMED-OUT": 0,
-          "TOTAL": 7
+          "TOTAL": 8
         }
       },
       "pricing": {
@@ -31344,7 +31168,7 @@
       "url": "https://apify.com/nimbryxo-studio/yandex-maps-business-search-details-and-reviews",
       "stats": {
         "totalBuilds": 3,
-        "totalRuns": 22,
+        "totalRuns": 23,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -31352,13 +31176,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T11:46:36.346Z",
+        "lastRunStartedAt": "2026-11-11T11:48:35.508Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 18,
+          "SUCCEEDED": 19,
           "TIMED-OUT": 0,
-          "TOTAL": 18
+          "TOTAL": 19
         }
       },
       "pricing": {
@@ -31442,12 +31266,12 @@
       "url": "https://apify.com/nimbryxo-studio/yandex-market-price-and-seller-offer-comparison",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 14,
+        "totalRuns": 16,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-11T02:24:28.448Z",
+        "lastRunStartedAt": "2026-11-11T13:44:40.708Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
@@ -31540,7 +31364,7 @@
       "url": "https://apify.com/vexaloom-labs/yandex-news-story-clusters-across-russia",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 18,
+        "totalRuns": 19,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -31548,13 +31372,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T18:36:26.946Z",
+        "lastRunStartedAt": "2026-11-11T18:36:29.074Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 15,
+          "SUCCEEDED": 16,
           "TIMED-OUT": 0,
-          "TOTAL": 15
+          "TOTAL": 16
         }
       },
       "pricing": {
@@ -31638,21 +31462,21 @@
       "url": "https://apify.com/vexaloom-labs/yandex-serp-and-knowledge-graph-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 14,
+        "totalRuns": 15,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T11:32:32.422Z",
+        "lastRunStartedAt": "2026-11-11T11:34:35.624Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 12,
+          "SUCCEEDED": 13,
           "TIMED-OUT": 0,
-          "TOTAL": 12
+          "TOTAL": 13
         }
       },
       "pricing": {
@@ -31834,7 +31658,7 @@
       "url": "https://apify.com/nimbryxo-studio/yelp-business-search-and-review-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 24,
+        "totalRuns": 25,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -31842,13 +31666,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T15:40:31.504Z",
+        "lastRunStartedAt": "2026-11-11T15:42:29.897Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 19,
+          "SUCCEEDED": 20,
           "TIMED-OUT": 0,
-          "TOTAL": 19
+          "TOTAL": 20
         }
       },
       "pricing": {
@@ -32325,7 +32149,7 @@
       "url": "https://apify.com/dataspryva/youtube-hashtag-video-and-shorts-ranking-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 8,
+        "totalRuns": 9,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -32333,13 +32157,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T10:24:28.953Z",
+        "lastRunStartedAt": "2026-11-11T10:24:30.884Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 6,
+          "SUCCEEDED": 7,
           "TIMED-OUT": 0,
-          "TOTAL": 6
+          "TOTAL": 7
         }
       },
       "pricing": {
@@ -32423,7 +32247,7 @@
       "url": "https://apify.com/dataspryva/youtube-live-stream-and-replay-chat-extractor",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 15,
+        "totalRuns": 16,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -32431,13 +32255,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T13:30:29.660Z",
+        "lastRunStartedAt": "2026-11-11T13:32:31.890Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 8,
+          "SUCCEEDED": 9,
           "TIMED-OUT": 0,
-          "TOTAL": 8
+          "TOTAL": 9
         }
       },
       "pricing": {
@@ -32521,21 +32345,21 @@
       "url": "https://apify.com/vexaloom-labs/youtube-playlist-contents-and-channel-playlist",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 15,
+        "totalRuns": 16,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T17:26:29.536Z",
+        "lastRunStartedAt": "2026-11-11T17:28:28.996Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 13,
+          "SUCCEEDED": 14,
           "TIMED-OUT": 0,
-          "TOTAL": 13
+          "TOTAL": 14
         }
       },
       "pricing": {
@@ -32717,21 +32541,21 @@
       "url": "https://apify.com/dataspryva/youtube-sponsorblock-segments-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 8,
+        "totalRuns": 9,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T15:16:31.972Z",
+        "lastRunStartedAt": "2026-11-11T15:18:29.765Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 6,
+          "SUCCEEDED": 7,
           "TIMED-OUT": 0,
-          "TOTAL": 6
+          "TOTAL": 7
         }
       },
       "pricing": {
@@ -33012,7 +32836,7 @@
       "url": "https://apify.com/vexaloom-labs/youtube-video-metadata-and-chapter-extractor",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 20,
+        "totalRuns": 21,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -33020,13 +32844,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T12:44:34.203Z",
+        "lastRunStartedAt": "2026-11-11T12:46:32.378Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 16,
+          "SUCCEEDED": 17,
           "TIMED-OUT": 0,
-          "TOTAL": 16
+          "TOTAL": 17
         }
       },
       "pricing": {
@@ -33319,9 +33143,9 @@
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 25,
+          "SUCCEEDED": 26,
           "TIMED-OUT": 0,
-          "TOTAL": 25
+          "TOTAL": 26
         }
       },
       "pricing": {
@@ -33406,7 +33230,7 @@
       "url": "https://apify.com/nimbryxo-studio/zillow-for-sale-rent-and-sold-listing-extractor",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 23,
+        "totalRuns": 25,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -33414,7 +33238,7 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T23:34:29.252Z",
+        "lastRunStartedAt": "2026-11-11T14:37:48.519Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
@@ -33896,21 +33720,21 @@
       "url": "https://apify.com/nimbryxo-studio/zillow-upcoming-open-house-finder-by-city-or-zip",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 24,
+        "totalRuns": 25,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T14:48:32.117Z",
+        "lastRunStartedAt": "2026-11-11T14:50:36.054Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 20,
+          "SUCCEEDED": 21,
           "TIMED-OUT": 0,
-          "TOTAL": 20
+          "TOTAL": 21
         }
       },
       "pricing": {
@@ -33994,21 +33818,21 @@
       "url": "https://apify.com/vexaloom-labs/ziprecruiter-job-search-results-and-salary-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 11,
+        "totalRuns": 12,
         "totalUsers": 2,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T19:22:31.067Z",
+        "lastRunStartedAt": "2026-11-11T19:24:31.003Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 8,
+          "SUCCEEDED": 9,
           "TIMED-OUT": 1,
-          "TOTAL": 9
+          "TOTAL": 10
         }
       },
       "pricing": {
@@ -34075,7 +33899,7 @@
         "apifyMarginPercentage": 0.2
       },
       "readmeSummary": "",
-      "successRate": 89,
+      "successRate": 90,
       "popularity": 102
     },
     {
@@ -34191,21 +34015,21 @@
       "url": "https://apify.com/vexaloom-labs/amazon-customer-review-and-rating-summary-scraper",
       "stats": {
         "totalBuilds": 3,
-        "totalRuns": 32,
+        "totalRuns": 33,
         "totalUsers": 1,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T10:46:31.376Z",
+        "lastRunStartedAt": "2026-11-11T10:46:35.333Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 20,
+          "SUCCEEDED": 21,
           "TIMED-OUT": 4,
-          "TOTAL": 24
+          "TOTAL": 25
         }
       },
       "pricing": {
@@ -34272,7 +34096,106 @@
         "apifyMarginPercentage": 0.2
       },
       "readmeSummary": "",
-      "successRate": 83,
+      "successRate": 84,
+      "popularity": 101
+    },
+    {
+      "id": "nimbryxo-studio~amazon-multi-domain-product-price-and-detail",
+      "actorId": "MxUZNzhP5Ay03gil8",
+      "title": "Amazon Multi-Domain Product Price & Detail Scraper",
+      "description": "Pull pricing, ratings, seller, variant and technical detail for Amazon products by URL or ASIN, across 21 country domains, with optional delivery postal-code targeting.",
+      "categories": [
+        "ECOMMERCE",
+        "AUTOMATION",
+        "DEVELOPER_TOOLS"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/Jk-xSWbxqibH_Tc7ua3eZRxL4XQrdT2aEkwHVaczRLo/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vSVlnQkRpWHRIT2lqQWFVZWwtYWN0b3ItTXhVWk56aFA1QXkwM2dpbDgtTkpzcFF2eWM4VC1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/nimbryxo-studio/amazon-multi-domain-product-price-and-detail",
+      "stats": {
+        "totalBuilds": 5,
+        "totalRuns": 34,
+        "totalUsers": 1,
+        "totalUsers7Days": 1,
+        "totalUsers30Days": 1,
+        "totalUsers90Days": 1,
+        "actorReviewCount": 0,
+        "actorReviewRating": 0,
+        "bookmarkCount": 0,
+        "lastRunStartedAt": "2026-11-11T15:48:29.774Z",
+        "publicActorRunStats30Days": {
+          "ABORTED": 1,
+          "FAILED": 0,
+          "SUCCEEDED": 25,
+          "TIMED-OUT": 0,
+          "TOTAL": 26
+        }
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "isPPEPlatformUsagePaidByUser": true,
+        "minimalMaxTotalChargeUsd": null,
+        "isPriceChangeNotificationSuppressed": false,
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                },
+                "PLATINUM": {
+                  "tieredEventPriceUsd": 0.03
+                },
+                "DIAMOND": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                },
+                "PLATINUM": {
+                  "tieredEventPriceUsd": 0.00049
+                },
+                "DIAMOND": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "createdAt": "2026-10-19T09:04:05.504Z",
+        "startedAt": "2026-10-19T09:04:05.504Z",
+        "apifyMarginPercentage": 0.2,
+        "notifiedAboutChangeAt": "2026-10-19T09:30:32.909Z"
+      },
+      "readmeSummary": "",
+      "successRate": 96,
       "popularity": 101
     },
     {
@@ -34289,7 +34212,7 @@
       "url": "https://apify.com/dataspryva/apartments-com-rental-listing-and-floor-plan",
       "stats": {
         "totalBuilds": 3,
-        "totalRuns": 31,
+        "totalRuns": 32,
         "totalUsers": 1,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -34297,13 +34220,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T16:36:33.384Z",
+        "lastRunStartedAt": "2026-11-11T16:38:29.285Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 27,
+          "SUCCEEDED": 28,
           "TIMED-OUT": 0,
-          "TOTAL": 27
+          "TOTAL": 28
         }
       },
       "pricing": {
@@ -34486,7 +34409,7 @@
       "url": "https://apify.com/vexaloom-labs/domain-scoped-site-crawler-for-markdown-datasets",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 39,
+        "totalRuns": 40,
         "totalUsers": 1,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
@@ -34494,13 +34417,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T12:06:32.423Z",
+        "lastRunStartedAt": "2026-11-11T12:08:31.364Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 30,
+          "SUCCEEDED": 31,
           "TIMED-OUT": 0,
-          "TOTAL": 30
+          "TOTAL": 31
         }
       },
       "pricing": {
@@ -34585,21 +34508,21 @@
       "url": "https://apify.com/dataspryva/google-maps-restaurant-menu-and-popular-dish",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 12,
+        "totalRuns": 13,
         "totalUsers": 1,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T14:30:38.854Z",
+        "lastRunStartedAt": "2026-11-11T14:32:35.840Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 10,
+          "SUCCEEDED": 11,
           "TIMED-OUT": 0,
-          "TOTAL": 10
+          "TOTAL": 11
         }
       },
       "pricing": {
@@ -34683,21 +34606,21 @@
       "url": "https://apify.com/dataspryva/home-depot-search-results-and-price-tracker",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 85,
+        "totalRuns": 86,
         "totalUsers": 1,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-10T14:44:31.265Z",
+        "lastRunStartedAt": "2026-11-11T14:46:32.888Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 9,
           "FAILED": 0,
-          "SUCCEEDED": 75,
+          "SUCCEEDED": 76,
           "TIMED-OUT": 0,
-          "TOTAL": 84
+          "TOTAL": 85
         }
       },
       "pricing": {
@@ -34781,12 +34704,12 @@
       "url": "https://apify.com/nimbryxo-studio/indeed-global-job-scraper-with-company-salary",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 31,
+        "totalRuns": 33,
         "totalUsers": 1,
-        "totalUsers7Days": 1,
+        "totalUsers7Days": 0,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
-        "lastRunStartedAt": "2026-11-11T03:54:30.969Z",
+        "lastRunStartedAt": "2026-11-11T14:43:13.940Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
@@ -35074,7 +34997,7 @@
       "url": "https://apify.com/vexaloom-labs/linkedin-profile-feed-scraper-with-likers",
       "stats": {
         "totalBuilds": 3,
-        "totalRuns": 30,
+        "totalRuns": 31,
         "totalUsers": 1,
         "totalUsers7Days": 0,
         "totalUsers30Days": 1,
@@ -35082,13 +35005,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-11T06:48:26.881Z",
+        "lastRunStartedAt": "2026-11-11T11:46:10.571Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 23,
+          "SUCCEEDED": 24,
           "TIMED-OUT": 0,
-          "TOTAL": 23
+          "TOTAL": 24
         }
       },
       "pricing": {
@@ -35185,9 +35108,9 @@
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 21,
+          "SUCCEEDED": 22,
           "TIMED-OUT": 0,
-          "TOTAL": 21
+          "TOTAL": 22
         }
       },
       "pricing": {
@@ -35467,7 +35390,7 @@
       "url": "https://apify.com/nimbryxo-studio/youtube-caption-and-whisper-ai-transcript",
       "stats": {
         "totalBuilds": 3,
-        "totalRuns": 31,
+        "totalRuns": 32,
         "totalUsers": 1,
         "totalUsers7Days": 0,
         "totalUsers30Days": 1,
@@ -35475,13 +35398,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T14:54:33.666Z",
+        "lastRunStartedAt": "2026-11-11T14:58:28.229Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 24,
+          "SUCCEEDED": 25,
           "TIMED-OUT": 2,
-          "TOTAL": 26
+          "TOTAL": 27
         }
       },
       "pricing": {
@@ -35549,7 +35472,7 @@
         "notifiedAboutChangeAt": "2026-10-19T09:30:32.797Z"
       },
       "readmeSummary": "",
-      "successRate": 92,
+      "successRate": 93,
       "popularity": 101
     },
     {
@@ -35566,21 +35489,21 @@
       "url": "https://apify.com/dataspryva/x-broadcast-viewer-history-and-replay-link-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 32,
-        "totalUsers": 6,
+        "totalRuns": 33,
+        "totalUsers": 7,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T22:36:30.617Z",
+        "lastRunStartedAt": "2026-11-12T04:22:53.436Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 28,
+          "SUCCEEDED": 29,
           "TIMED-OUT": 0,
-          "TOTAL": 28
+          "TOTAL": 29
         }
       },
       "pricing": {
@@ -35648,7 +35571,7 @@
       },
       "readmeSummary": "",
       "successRate": 100,
-      "popularity": 6
+      "popularity": 7
     },
     {
       "id": "nimbryxo-studio~facebook-public-follower-and-following-snapshot",
@@ -35664,7 +35587,7 @@
       "url": "https://apify.com/nimbryxo-studio/facebook-public-follower-and-following-snapshot",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 32,
+        "totalRuns": 33,
         "totalUsers": 5,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
@@ -35672,13 +35595,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T12:46:40.957Z",
+        "lastRunStartedAt": "2026-11-11T12:48:33.052Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 4,
-          "SUCCEEDED": 24,
+          "SUCCEEDED": 25,
           "TIMED-OUT": 0,
-          "TOTAL": 28
+          "TOTAL": 29
         }
       },
       "pricing": {
@@ -35872,9 +35795,9 @@
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 23,
+          "SUCCEEDED": 24,
           "TIMED-OUT": 0,
-          "TOTAL": 23
+          "TOTAL": 24
         }
       },
       "pricing": {
@@ -36056,21 +35979,21 @@
       "url": "https://apify.com/dataspryva/youtube-community-tab-post-and-poll-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 25,
+        "totalRuns": 26,
         "totalUsers": 2,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
-        "lastRunStartedAt": "2026-11-10T11:46:36.247Z",
+        "lastRunStartedAt": "2026-11-11T11:48:35.421Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 23,
+          "SUCCEEDED": 24,
           "TIMED-OUT": 0,
-          "TOTAL": 23
+          "TOTAL": 24
         }
       },
       "pricing": {
@@ -36154,21 +36077,21 @@
       "url": "https://apify.com/vexaloom-labs/youtube-shorts-metadata-extractor-for-channels",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 30,
+        "totalRuns": 31,
         "totalUsers": 2,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
-        "lastRunStartedAt": "2026-11-10T14:50:34.299Z",
+        "lastRunStartedAt": "2026-11-11T14:54:31.297Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 26,
+          "SUCCEEDED": 27,
           "TIMED-OUT": 0,
-          "TOTAL": 26
+          "TOTAL": 27
         }
       },
       "pricing": {
@@ -36330,6 +36253,104 @@
       "popularity": 1
     },
     {
+      "id": "nimbryxo-studio~booking-com-hotel-price-and-amenity-search-scraper",
+      "actorId": "sWIaAOuau5dEgTrPA",
+      "title": "Booking.com Hotel Price & Amenity Search Scraper",
+      "description": "Search Booking.com for a destination and dates, and collect each property's price, rating, review count, amenities, and breakfast info for the stay you specify.",
+      "categories": [
+        "TRAVEL",
+        "AUTOMATION",
+        "ECOMMERCE"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/ZY2N8VsK0oq5SuW3p74TmP7paW7VtnjIEGcCF9rZBWQ/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vSVlnQkRpWHRIT2lqQWFVZWwtYWN0b3Itc1dJYUFPdWF1NWRFZ1RyUEEtSkEzS1JYVGM1ZC1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/nimbryxo-studio/booking-com-hotel-price-and-amenity-search-scraper",
+      "stats": {
+        "totalBuilds": 5,
+        "totalRuns": 36,
+        "totalUsers": 1,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "lastRunStartedAt": "2026-11-12T07:22:30.372Z",
+        "actorReviewCount": 0,
+        "actorReviewRating": 0,
+        "bookmarkCount": 0,
+        "publicActorRunStats30Days": {
+          "ABORTED": 0,
+          "FAILED": 5,
+          "SUCCEEDED": 17,
+          "TIMED-OUT": 0,
+          "TOTAL": 22
+        }
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "isPPEPlatformUsagePaidByUser": true,
+        "minimalMaxTotalChargeUsd": null,
+        "isPriceChangeNotificationSuppressed": false,
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                },
+                "PLATINUM": {
+                  "tieredEventPriceUsd": 0.03
+                },
+                "DIAMOND": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                },
+                "PLATINUM": {
+                  "tieredEventPriceUsd": 0.00049
+                },
+                "DIAMOND": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "createdAt": "2026-10-24T21:14:07.767Z",
+        "startedAt": "2026-10-24T21:14:07.767Z",
+        "apifyMarginPercentage": 0.2
+      },
+      "readmeSummary": "",
+      "successRate": 77,
+      "popularity": 1
+    },
+    {
       "id": "dataspryva~finn-no-marketplace-vehicles-property-and-jobs",
       "actorId": "FcHMEQHyrUmDEhLWS",
       "title": "Finn.no Marketplace, Vehicles, Property & Jobs Extractor",
@@ -36433,14 +36454,15 @@
       "url": "https://apify.com/vexaloom-labs/getyourguide-activity-pricing-and-highlights",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 0,
+        "totalRuns": 1,
         "totalUsers": 1,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
         "actorReviewCount": 0,
         "actorReviewRating": 0,
-        "bookmarkCount": 0
+        "bookmarkCount": 0,
+        "lastRunStartedAt": "2026-11-12T09:21:07.306Z"
       },
       "pricing": {
         "pricingModel": "PAY_PER_EVENT",
@@ -36523,7 +36545,7 @@
       "url": "https://apify.com/vexaloom-labs/google-maps-business-search-and-reviews-mcp-server",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 1,
+        "totalRuns": 2,
         "totalUsers": 1,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
@@ -36531,7 +36553,7 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-07T12:30:53.883Z"
+        "lastRunStartedAt": "2026-11-11T18:32:31.832Z"
       },
       "pricing": {
         "pricingModel": "PAY_PER_EVENT",
@@ -36712,21 +36734,21 @@
       "url": "https://apify.com/dataspryva/instagram-transcript-scraper-reels-and-video",
       "stats": {
         "totalBuilds": 6,
-        "totalRuns": 64,
+        "totalRuns": 65,
         "totalUsers": 1,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
-        "lastRunStartedAt": "2026-11-10T21:25:00.548Z",
+        "lastRunStartedAt": "2026-11-11T16:20:30.819Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 1,
           "FAILED": 0,
-          "SUCCEEDED": 18,
+          "SUCCEEDED": 19,
           "TIMED-OUT": 0,
-          "TOTAL": 19
+          "TOTAL": 20
         }
       },
       "pricing": {
@@ -37434,7 +37456,7 @@
       "url": "https://apify.com/dataspryva/naver-place-visitor-and-blog-review-finder",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 17,
+        "totalRuns": 18,
         "totalUsers": 1,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
@@ -37442,13 +37464,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-11T03:22:28.895Z",
+        "lastRunStartedAt": "2026-11-11T13:30:03.040Z",
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 15,
+          "SUCCEEDED": 16,
           "TIMED-OUT": 0,
-          "TOTAL": 15
+          "TOTAL": 16
         }
       },
       "pricing": {
@@ -37516,6 +37538,96 @@
       },
       "readmeSummary": "",
       "successRate": 100,
+      "popularity": 1
+    },
+    {
+      "id": "vexaloom-labs~odysee-video-search-by-keyword-channel-and-tag",
+      "actorId": "eBzYsmc2Luw6leV5E",
+      "title": "Odysee Video Search by Keyword, Channel & Tag",
+      "description": "Search Odysee by keyword, browse a creator's channel, or filter by content tag, and get each video's title, description, duration, tags, view count, and publish date.",
+      "categories": [
+        "VIDEOS",
+        "SOCIAL_MEDIA",
+        "AUTOMATION"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/enASRJPp8lcxASi4zKt0OuuhS0kerHNSW1OponeIppI/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3ItZUJ6WXNtYzJMdXc2bGVWNUUtWGJ4SWJpNG9lYi1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/vexaloom-labs/odysee-video-search-by-keyword-channel-and-tag",
+      "stats": {
+        "totalBuilds": 1,
+        "totalRuns": 0,
+        "totalUsers": 1,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "actorReviewCount": 0,
+        "actorReviewRating": 0,
+        "bookmarkCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "isPPEPlatformUsagePaidByUser": true,
+        "minimalMaxTotalChargeUsd": null,
+        "isPriceChangeNotificationSuppressed": false,
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                },
+                "PLATINUM": {
+                  "tieredEventPriceUsd": 0.03
+                },
+                "DIAMOND": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                },
+                "PLATINUM": {
+                  "tieredEventPriceUsd": 0.00049
+                },
+                "DIAMOND": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "createdAt": "2026-11-12T10:11:38.355Z",
+        "startedAt": "2026-11-12T10:11:38.355Z",
+        "apifyMarginPercentage": 0.2
+      },
+      "readmeSummary": "",
+      "successRate": null,
       "popularity": 1
     },
     {
@@ -37810,14 +37922,15 @@
       "url": "https://apify.com/vexaloom-labs/subito-it-classifieds-search-and-price-extractor",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 0,
+        "totalRuns": 1,
         "totalUsers": 1,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
         "actorReviewCount": 0,
         "actorReviewRating": 0,
-        "bookmarkCount": 0
+        "bookmarkCount": 0,
+        "lastRunStartedAt": "2026-11-12T09:24:48.704Z"
       },
       "pricing": {
         "pricingModel": "PAY_PER_EVENT",
@@ -37998,21 +38111,21 @@
       "url": "https://apify.com/dataspryva/tiktok-keyword-and-brand-mention-monitor",
       "stats": {
         "totalBuilds": 3,
-        "totalRuns": 26,
+        "totalRuns": 27,
         "totalUsers": 1,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
-        "lastRunStartedAt": "2026-11-10T19:42:28.786Z",
+        "lastRunStartedAt": "2026-11-11T19:44:27.525Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 20,
+          "SUCCEEDED": 21,
           "TIMED-OUT": 2,
-          "TOTAL": 22
+          "TOTAL": 23
         }
       },
       "pricing": {
@@ -38096,21 +38209,21 @@
       "url": "https://apify.com/vexaloom-labs/tiktok-playlist-discovery-and-video-order-scraper",
       "stats": {
         "totalBuilds": 3,
-        "totalRuns": 14,
+        "totalRuns": 15,
         "totalUsers": 1,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
-        "lastRunStartedAt": "2026-11-10T15:24:30.777Z",
+        "lastRunStartedAt": "2026-11-11T15:26:30.688Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 12,
+          "SUCCEEDED": 13,
           "TIMED-OUT": 0,
-          "TOTAL": 12
+          "TOTAL": 13
         }
       },
       "pricing": {
@@ -38382,21 +38495,21 @@
       "url": "https://apify.com/dataspryva/twitter-x-space-scraper",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 17,
+        "totalRuns": 19,
         "totalUsers": 1,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
-        "lastRunStartedAt": "2026-11-11T05:03:16.009Z",
+        "lastRunStartedAt": "2026-11-12T05:00:30.357Z",
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
         "publicActorRunStats30Days": {
           "ABORTED": 0,
           "FAILED": 0,
-          "SUCCEEDED": 16,
+          "SUCCEEDED": 18,
           "TIMED-OUT": 0,
-          "TOTAL": 16
+          "TOTAL": 18
         }
       },
       "pricing": {
@@ -38570,14 +38683,15 @@
       "url": "https://apify.com/dataspryva/yelp-business-profile-hours-and-menu-extractor",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 0,
+        "totalRuns": 1,
         "totalUsers": 1,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
         "actorReviewCount": 0,
         "actorReviewRating": 0,
-        "bookmarkCount": 0
+        "bookmarkCount": 0,
+        "lastRunStartedAt": "2026-11-12T09:18:43.832Z"
       },
       "pricing": {
         "pricingModel": "PAY_PER_EVENT",
@@ -38660,7 +38774,7 @@
       "url": "https://apify.com/nimbryxo-studio/youtube-channel-contact-email-finder",
       "stats": {
         "totalBuilds": 2,
-        "totalRuns": 26,
+        "totalRuns": 27,
         "totalUsers": 1,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
@@ -38668,13 +38782,13 @@
         "actorReviewCount": 0,
         "actorReviewRating": 0,
         "bookmarkCount": 0,
-        "lastRunStartedAt": "2026-11-10T10:38:29.876Z",
+        "lastRunStartedAt": "2026-11-11T10:38:36.740Z",
         "publicActorRunStats30Days": {
           "ABORTED": 2,
           "FAILED": 0,
-          "SUCCEEDED": 20,
+          "SUCCEEDED": 21,
           "TIMED-OUT": 0,
-          "TOTAL": 22
+          "TOTAL": 23
         }
       },
       "pricing": {
