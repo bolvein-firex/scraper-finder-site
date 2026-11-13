@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-13T03:50:10.494Z",
+  "generatedAt": "2026-11-13T05:50:09.276Z",
   "orgCount": 4,
-  "actorCount": 411,
+  "actorCount": 412,
   "actors": [
     {
       "id": "vexaloom-labs~linkedin-people-search-by-name-with-company",
@@ -30152,6 +30152,97 @@
       "popularity": 102
     },
     {
+      "id": "nimbryxo-studio~wish-com-product-price-and-rating-scraper",
+      "actorId": "OdpCviyaMqxLPWUbK",
+      "title": "Wish.com Product Price & Rating Scraper",
+      "description": "Search, browse, or look up Wish.com products and get price, rating, merchant ID, and image for each one, filterable by price range, rating, and sale status.",
+      "categories": [
+        "ECOMMERCE",
+        "AUTOMATION",
+        "DEVELOPER_TOOLS"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/6I_-Tb9Nw7kZnn1i31ldm072yWjL-2eyIVAJUKaYQb8/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vSVlnQkRpWHRIT2lqQWFVZWwtYWN0b3ItT2RwQ3ZpeWFNcXhMUFdVYkstMXViRm9hNlA2RS1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/nimbryxo-studio/wish-com-product-price-and-rating-scraper",
+      "stats": {
+        "totalBuilds": 1,
+        "totalRuns": 1,
+        "totalUsers": 2,
+        "totalUsers7Days": 1,
+        "totalUsers30Days": 1,
+        "totalUsers90Days": 1,
+        "actorReviewCount": 0,
+        "actorReviewRating": 0,
+        "bookmarkCount": 0,
+        "lastRunStartedAt": "2026-11-13T05:12:28.687Z"
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "isPPEPlatformUsagePaidByUser": true,
+        "minimalMaxTotalChargeUsd": null,
+        "isPriceChangeNotificationSuppressed": false,
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                },
+                "PLATINUM": {
+                  "tieredEventPriceUsd": 0.03
+                },
+                "DIAMOND": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                },
+                "PLATINUM": {
+                  "tieredEventPriceUsd": 0.00049
+                },
+                "DIAMOND": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "createdAt": "2026-11-13T05:11:40.919Z",
+        "startedAt": "2026-11-13T05:11:40.919Z",
+        "apifyMarginPercentage": 0.2
+      },
+      "readmeSummary": "",
+      "successRate": null,
+      "popularity": 102
+    },
+    {
       "id": "nimbryxo-studio~workday-careers-site-job-listings-extractor",
       "actorId": "vBZKUgBIGEdKTY5mi",
       "title": "Workday Careers Site Job Listings Extractor",
@@ -36628,7 +36719,7 @@
       "pictureUrl": "https://images.apifyusercontent.com/k1R9I9RJtB0-EHkxcmd_IuXVzKjFHfzjMLPlW3tO0CU/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vSVlnQkRpWHRIT2lqQWFVZWwtYWN0b3ItdUNrR0psdmlWVWNkOFhvc3ktQWlRY1VhS1Fzcy1sb2dvLnBuZw.webp",
       "url": "https://apify.com/nimbryxo-studio/bestcolleges-program-rankings-and-tuition-scraper",
       "stats": {
-        "totalBuilds": 1,
+        "totalBuilds": 2,
         "totalRuns": 0,
         "totalUsers": 1,
         "totalUsers7Days": 0,
@@ -37695,7 +37786,7 @@
       "pictureUrl": "https://images.apifyusercontent.com/UBIDamSoBJF4gOx7UaBLWU-y9QXTLvJX0pCV8_q5OW0/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vSVlnQkRpWHRIT2lqQWFVZWwtYWN0b3ItS3FlSXhEdFlodGN1aVlsQjItbVZ0akdOMnB6SC1sb2dvLnBuZw.webp",
       "url": "https://apify.com/nimbryxo-studio/linkedin-company-pages-with-funding-and-affiliates",
       "stats": {
-        "totalBuilds": 1,
+        "totalBuilds": 2,
         "totalRuns": 0,
         "totalUsers": 1,
         "totalUsers7Days": 0,
@@ -38071,7 +38162,7 @@
       "pictureUrl": "https://images.apifyusercontent.com/Fmd-2RO5CNGZyA5MRa3Zs8vC7eRyM9OrIfoA_BPyFEc/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vSVlnQkRpWHRIT2lqQWFVZWwtYWN0b3ItTTdESEg1WHBYMFhheTNlTHktOWYwbjJjNnNnei1sb2dvLnBuZw.webp",
       "url": "https://apify.com/nimbryxo-studio/linkedin-people-finder-by-role-seniority",
       "stats": {
-        "totalBuilds": 1,
+        "totalBuilds": 2,
         "totalRuns": 1,
         "totalUsers": 1,
         "totalUsers7Days": 0,
@@ -38169,7 +38260,7 @@
       "pictureUrl": "https://images.apifyusercontent.com/iqEi81uDhT0pNnM8-ZIt-0bnhzrcj-GJoVu64I6OA7g/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vSVlnQkRpWHRIT2lqQWFVZWwtYWN0b3ItOUlyRE1ZZDB6V0RnRjFIdEEteGpFN25JTTRUai1sb2dvLnBuZw.webp",
       "url": "https://apify.com/nimbryxo-studio/linkedin-post-comment-and-reply-thread-extractor",
       "stats": {
-        "totalBuilds": 1,
+        "totalBuilds": 2,
         "totalRuns": 0,
         "totalUsers": 1,
         "totalUsers7Days": 0,
