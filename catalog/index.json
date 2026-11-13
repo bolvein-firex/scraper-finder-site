@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-13T11:50:11.688Z",
+  "generatedAt": "2026-11-13T13:50:08.796Z",
   "orgCount": 4,
-  "actorCount": 416,
+  "actorCount": 417,
   "actors": [
     {
       "id": "vexaloom-labs~linkedin-people-search-by-name-with-company",
@@ -311,7 +311,7 @@
       "pictureUrl": "https://images.apifyusercontent.com/iLV11SrfCiq97laCZ3Mj7_hO-RaNmOBVQIYZaC6bzuU/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20venE4bEticEx6VGpHRGF5UEMtYWN0b3ItQXJVMEx4OU5mUGRiRFlIdTgtV2VpSDNGUFJiQS1sb2dvLnBuZw.webp",
       "url": "https://apify.com/dataspryva/reddit-subreddit-profile-rules-and-post-filter",
       "stats": {
-        "totalBuilds": 2,
+        "totalBuilds": 3,
         "totalRuns": 16,
         "totalUsers": 4,
         "totalUsers7Days": 4,
@@ -11175,6 +11175,97 @@
       "popularity": 102
     },
     {
+      "id": "dataspryva~gartner-peer-insights-product-and-market-data",
+      "actorId": "fteDom5AGrhvjdchX",
+      "title": "Gartner Peer Insights Product & Market Data Extractor",
+      "description": "Get Gartner Peer Insights product profiles with rating breakdowns, available customer reviews with reviewer industry/company size/job title, or a market's full product and category listing. No login required.",
+      "categories": [
+        "LEAD_GENERATION",
+        "AUTOMATION",
+        "OTHER"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/3v9TpcWy-ozTtsGzP7lFfJHsWJbCk8-gGwC8Mi9cp_8/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20venE4bEticEx6VGpHRGF5UEMtYWN0b3ItZnRlRG9tNUFHcmh2amRjaFgteDhTdkxXWDlobi1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/dataspryva/gartner-peer-insights-product-and-market-data",
+      "stats": {
+        "totalBuilds": 1,
+        "totalRuns": 1,
+        "totalUsers": 2,
+        "totalUsers7Days": 1,
+        "totalUsers30Days": 1,
+        "totalUsers90Days": 1,
+        "lastRunStartedAt": "2026-11-13T13:12:28.949Z",
+        "actorReviewCount": 0,
+        "actorReviewRating": 0,
+        "bookmarkCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "isPPEPlatformUsagePaidByUser": true,
+        "minimalMaxTotalChargeUsd": null,
+        "isPriceChangeNotificationSuppressed": false,
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                },
+                "PLATINUM": {
+                  "tieredEventPriceUsd": 0.03
+                },
+                "DIAMOND": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                },
+                "PLATINUM": {
+                  "tieredEventPriceUsd": 0.00049
+                },
+                "DIAMOND": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "createdAt": "2026-11-13T13:12:06.048Z",
+        "startedAt": "2026-11-13T13:12:06.048Z",
+        "apifyMarginPercentage": 0.2
+      },
+      "readmeSummary": "",
+      "successRate": null,
+      "popularity": 102
+    },
+    {
       "id": "vexaloom-labs~general-chiropractic-council-register-scraper",
       "actorId": "nnU6SFiDP7MgEYLqO",
       "title": "General Chiropractic Council Register Scraper",
@@ -21924,7 +22015,7 @@
       "pictureUrl": "https://images.apifyusercontent.com/rqcea2VAT83PpD3VCVaMVR2Beo5x5-oZNzdn0-X2KhI/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3ItaHpmaHhad01zSVEyY3JoYjQta0NjemhodWlEcy1sb2dvLnBuZw.webp",
       "url": "https://apify.com/vexaloom-labs/reddit-comment-thread-scraper-with-score",
       "stats": {
-        "totalBuilds": 2,
+        "totalBuilds": 3,
         "totalRuns": 24,
         "totalUsers": 2,
         "totalUsers7Days": 1,
@@ -22219,7 +22310,7 @@
       "pictureUrl": "https://images.apifyusercontent.com/hahGvcjpIGV-AJzd3g2xMJ1fwK6SGE0gdsKcsE8FaSY/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3ItWHlqczJSZTgzY0k2bUNEWkotVXBnc2lKUkdNZS1sb2dvLnBuZw.webp",
       "url": "https://apify.com/vexaloom-labs/reddit-multi-mode-scraper-with-advanced-pro",
       "stats": {
-        "totalBuilds": 2,
+        "totalBuilds": 3,
         "totalRuns": 10,
         "totalUsers": 2,
         "totalUsers7Days": 1,
@@ -22415,7 +22506,7 @@
       "pictureUrl": "https://images.apifyusercontent.com/M88rXjZ1SkO6UpikxeadKqxvDjq5AM0-dmRIgXcp9-8/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3ItQktlUHMxc1dIQUNhU3B6eWgtQmJRT1I4M2F0Vi1sb2dvLnBuZw.webp",
       "url": "https://apify.com/vexaloom-labs/reddit-subreddit-post-and-comment-harvester",
       "stats": {
-        "totalBuilds": 2,
+        "totalBuilds": 3,
         "totalRuns": 21,
         "totalUsers": 2,
         "totalUsers7Days": 1,
@@ -22611,7 +22702,7 @@
       "pictureUrl": "https://images.apifyusercontent.com/O4xFnWYIqkzshehFKlqb87Xs2m3m-X2968EcjK5HmTM/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20venE4bEticEx6VGpHRGF5UEMtYWN0b3Itcll3YmJRQnhoRHJ0MmM4WU4tYlVLRG9vNU0wVC1sb2dvLnBuZw.webp",
       "url": "https://apify.com/dataspryva/reddit-user-profile-and-post-history-crawler-pro",
       "stats": {
-        "totalBuilds": 2,
+        "totalBuilds": 3,
         "totalRuns": 2,
         "totalUsers": 2,
         "totalUsers7Days": 1,
@@ -39810,7 +39901,7 @@
       "pictureUrl": "https://images.apifyusercontent.com/MCjNrOXTO78NQTUrGSzINo4sreVwSSfbcp8otbAgu6w/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdG5CVmp0M0NYbWNVckVFM0wtYWN0b3ItTHhjWmV4MkJBb1Bvbmt5clEtSThSZXVzNHJmWi1sb2dvLnBuZw.webp",
       "url": "https://apify.com/xyrelith-data/reddit-keyword-monitor-with-score-and-karma",
       "stats": {
-        "totalBuilds": 2,
+        "totalBuilds": 3,
         "totalRuns": 4,
         "totalUsers": 1,
         "totalUsers7Days": 0,
