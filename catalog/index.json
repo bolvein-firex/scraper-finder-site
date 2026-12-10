@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T18:50:32.236Z",
+  "generatedAt": "2026-12-10T00:56:45.814Z",
   "orgCount": 5,
-  "actorCount": 1024,
+  "actorCount": 1027,
   "actors": [
     {
       "id": "vexaloom-labs~linkedin-people-search-by-name-with-company",
@@ -182,7 +182,7 @@
       "url": "https://apify.com/dataspryva/instagram-downloader-api-reels-video-and-photo",
       "stats": {
         "totalUsers": 13,
-        "totalRuns": 140,
+        "totalRuns": 145,
         "totalUsers7Days": 4,
         "totalUsers30Days": 9,
         "totalUsers90Days": 9,
@@ -1573,8 +1573,8 @@
       "pictureUrl": "https://images.apifyusercontent.com/Z9AR88kWgIcJLbA8Xvj078DPLOrcdCsrkG_t22fAW70/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20venE4bEticEx6VGpHRGF5UEMtYWN0b3ItZm5IQkxxTWtHYWQ1VXVzclktWmxiM09HUTZudS1sb2dvLnBuZw.webp",
       "url": "https://apify.com/dataspryva/twitter-x-media-downloader",
       "stats": {
-        "totalUsers": 33,
-        "totalRuns": 79,
+        "totalUsers": 34,
+        "totalRuns": 81,
         "totalUsers7Days": 0,
         "totalUsers30Days": 2,
         "totalUsers90Days": 3,
@@ -1629,7 +1629,7 @@
       },
       "readmeSummary": "## Twitter (X) Media Downloader\n\nA media scraper and downloader for Twitter/X that collects public post media without an account, cookies, or a browser. The Actor accepts post links or profile identifiers and returns downloadable media files and rich post/profile metadata: videos (multiple available MP4 quality variants including best/2160p/1080p/720p/480p), photos (original/large/medium/small), animated GIFs (MP4), audio tracks extracted from video (M4A or MP3), and poster/thumbnail images. It operates in single-post and profile-scan modes with de-duplication across modes, can include media from quoted posts, applies profile-level filters (minimum likes, minimum reposts, verified-only), and attaches author and post context such as timestamps, engagement counts, hashtags, mentions and links. Technically, the Actor merges data from X public endpoints and an FxTwitter mirror, falls back to X status pages and oEmbed when needed, prefers X CDN direct media URLs with a yt-dlp fallback for difficult files, streams and validates files, reports download status per item, and exposes quality and format variants alongside metadata for each collected media item.\n\n## Use cases\n\n- Download media from one or more specific Tweet/X post links, obtaining video/photo/GIF files and poster thumbnails.\n- Bulk-scan a profile’s media timeline page-by-page to collect media across many posts.\n- Retrieve all available video quality variants or target a specific video quality (e.g., 1080p, 720p, 2160p).\n- Extract audio tracks from videos as M4A or MP3 audio-only files.\n- Include media contained in quoted posts and mark quoted-post media separately.\n- Filter profile scans by minimum likes, minimum reposts, and verified authors only.\n- Save poster/thumbnail images and attach image descriptions (alt text) when present.\n- Produce explicit status entries for deleted, protected, media-less, or rate-limited targets to aid auditing and error handling.",
       "successRate": null,
-      "popularity": 233
+      "popularity": 234
     },
     {
       "id": "vexaloom-labs~fiverr-gig-and-seller-sitemap-directory-scraper",
@@ -37551,82 +37551,6 @@
       "popularity": 102
     },
     {
-      "id": "xyrelith-data~subreddit-audience-overlap",
-      "actorId": "DgyD8lN65PsMqYcM8",
-      "title": "Subreddit Audience Overlap & Lookalike Community Finder",
-      "description": "Map where a subreddit's audience also spends time. Sample recent active authors from seed communities and rank lookalike subreddits by shared authors, overlap and size-adjusted lift. Also discovers communities by prefix or keyword and profiles user lists. No Reddit login, API key, cookie or proxy.",
-      "categories": [
-        "COLLECT_AND_DISTRIBUTE_CONTENT",
-        "BUILD_AI_TRAINING_DATA",
-        "SCRAPE_FORUMS_AND_COMMUNITY_DISCUSSIONS",
-        "SOCIAL_MEDIA",
-        "REDDIT",
-        "PROFILES",
-        "SEARCH_RESULTS",
-        "RUN"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/dbRSGfQc8-fJiBPg8df5Uh6pPuuvrDyXvCefL-6Ls8A/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdG5CVmp0M0NYbWNVckVFM0wtYWN0b3ItRGd5RDhsTjY1UHNNcVljTTgta0V1RUVPb1lKVi1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/xyrelith-data/subreddit-audience-overlap",
-      "stats": {
-        "totalUsers": 2,
-        "totalRuns": 13,
-        "totalUsers7Days": 1,
-        "totalUsers30Days": 1,
-        "totalUsers90Days": 1,
-        "actorReviewRating": 0,
-        "actorReviewCount": 0
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "isPPEPlatformUsagePaidByUser": true
-      },
-      "readmeSummary": "## Subreddit Audience Overlap & Lookalike Community Finder\n\nFind and rank lookalike Reddit communities by sampling where real authors from a seed community post and comment, aggregating their footprints, and identifying communities that share the largest portion of that audience. The Actor maps audience overlap and computes comparative metrics (shared-author counts, percentage overlap among sampled authors, and a lift score that compares audience share to community size), returns community metadata (subscriber counts, creation date, full descriptions, NSFW flag, posting and moderation settings, lifetime posts/comments per day and community age), and can optionally enrich results with recent activity signals (weekly posts/comments, 30-day rates and subscriber growth). Technical sources and methods include author sampling and per-author footprint requests against a public Reddit archive, caching repeated author lookups, aggregating overlaps across seeds or supplied user lists, name-prefix and keyword-based community discovery (including RSS-assisted search), and optional archive time-series requests for activity enrichment.\n\n## Use cases\n\n- Rank lookalike communities for a seed subreddit by shared audience and lift to discover where a community’s members also engage.  \n- Discover communities that match a name prefix or keyword phrase to find candidate subreddits by title or description.  \n- Profile a supplied list of usernames to identify which subreddits that group uses most and measure activity and audience share.  \n- Competitive and audience research: identify small communities with disproportionately high overlap (high lift) for targeting or research.  \n- Compare multiple seed communities in a single run to see distinct or shared audience footprints.  \n- Short exploratory runs (small sample of recent authors) or larger research runs (larger author samples and wider activity windows) to tune precision and recall.",
-      "successRate": null,
-      "popularity": 102
-    },
-    {
       "id": "vexaloom-labs~substack-publication-post-exporter",
       "actorId": "n7xofJAWyJUILJ0N1",
       "title": "Substack Publication Post Exporter",
@@ -38715,7 +38639,7 @@
       "url": "https://apify.com/nimbryxo-studio/tiktok-live-room-status-and-chat-capture-tool",
       "stats": {
         "totalUsers": 2,
-        "totalRuns": 30,
+        "totalRuns": 32,
         "totalUsers7Days": 0,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
@@ -41815,7 +41739,7 @@
       "url": "https://apify.com/xyrelith-data/walmart-stores-sellers-scraper",
       "stats": {
         "totalUsers": 2,
-        "totalRuns": 13,
+        "totalRuns": 23,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
@@ -58638,6 +58562,84 @@
       "popularity": 1
     },
     {
+      "id": "crawlyth-forge~impressum-scraper",
+      "actorId": "Wr3yDeHBKWL7yyyY3",
+      "title": "DACH Impressum Company Record Extractor (DE/AT/CH)",
+      "description": "Extract German, Austrian and Swiss Impressum pages from any website: legal name and form, directors, address, contacts, VAT/tax IDs, register, authority, chamber and responsible person, with confidence.",
+      "categories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "PROFILE_COMPANIES_AND_DUE_DILIGENCE",
+        "ENRICH_COMPANY_PROFILES",
+        "B2B_AND_COMPANY_DATA",
+        "GENERIC_SCRAPERS",
+        "COMPANY_DATA",
+        "CONTACT_DETAILS",
+        "PLACES",
+        "PROFILES",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/eAEdpLdNwLCOhbxOIOklPR_FcJ0DfhB4CJ6i20fZjMY/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vNEJpY0pOZm1rOHVFZTNHdFQtYWN0b3ItV3IzeURlSEJLV0w3eXl5WTMtVGV6QUtDWkUwTi1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/crawlyth-forge/impressum-scraper",
+      "stats": {
+        "totalUsers": 1,
+        "totalRuns": 4,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## DACH Impressum Company Record Extractor (DE/AT/CH)\n\nAn actor that converts lists of domains or direct legal-notice URLs into one structured company record per site by locating and parsing published legal notices (Impressum / Offenlegung / Imprint / Mentions légales / Note legali). Outputs structured legal-entity data including legal name and legal form, managing directors and published roles, parsed postal address components and readable address text, contact channels (emails, phones, fax), tax identifiers with checksum validation for German/Austrian/Swiss VAT formats, company register identifiers and register court/type, and regulated-business fields such as supervisory authority, chamber and the person responsible for published content. The actor uses a local, rule-based parser (no LLM calls) that combines multiple evidence sources: visible legal-notice text with navigation noise removed, labeled-value detection (native-language labels), structural pattern matching (postcodes, street/number, register and VAT formats, email/phone/fax), embedded schema.org Organization JSON-LD fallback, and deobfuscation of common email obfuscations. Discovery and retrieval are language-aware (German/English/French/Italian), scoring anchor text and paths, checking common imprint paths, machine-readable index files, navigation pages and sitemaps, and applying TLS/browser fallbacks as needed. Each record includes metadata about discovery and parsing such as the source URL, detected language and country, a confidence score mapped to high/medium/low, a list of fields found, pages fetched, and optional extracted raw legal-notice text for verification; sites without a usable legal notice produce an explicit status entry with a short reason. The parser scopes multi-entity imprint pages to the primary company block to avoid merging subsidiary records.\n\n## Use cases\n\n- B2B lead enrichment — append the legal entity, managing directors and registry number to a domain list.\n- KYC / KYB triage — collect the published legal identity before a compliance review.\n- Supplier and vendor onboarding — verify who operates a website and where the entity is registered.\n- CRM cleanup — replace free-text company names and addresses with the imprint's own wording.\n- Market research — compare legal forms, register courts and director structures across DACH markets.\n- Dataset joins — use domain, VAT identifier or register number as stable keys for another enrichment step.",
+      "successRate": null,
+      "popularity": 1
+    },
+    {
       "id": "crawlyth-forge~dach-job-boards-scraper",
       "actorId": "ehJbbkCNIK2y8aaSi",
       "title": "DACH Job Boards: Jobware, Stellenanzeigen, meinestadt & AMS",
@@ -66827,6 +66829,81 @@
       "popularity": 1
     },
     {
+      "id": "crawlyth-forge~india-quick-commerce-scraper",
+      "actorId": "eDELY4RkRMi7IP6GK",
+      "title": "India Quick-Commerce Price Tracker: Blinkit, Zepto, Instamart",
+      "description": "Track quick-commerce prices and stock on Blinkit, Zepto and Swiggy Instamart by PIN code or locality. Compare the same item across platforms and get price, MRP, discount, ETA, media and offers.",
+      "categories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_PRODUCTS_AND_PRICES",
+        "BUILD_MARKET_DATASETS",
+        "ECOMMERCE",
+        "PLACES",
+        "PRODUCTS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/5iNil7Lx3MLQE6dhAX1Qx5Kk-ZPZXZY9G6N9hpyLFGY/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vNEJpY0pOZm1rOHVFZTNHdFQtYWN0b3ItZURFTFk0UmtSTWk3SVA2R0stRG0wdm5CelNJTC1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/crawlyth-forge/india-quick-commerce-scraper",
+      "stats": {
+        "totalUsers": 1,
+        "totalRuns": 7,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## India Quick-Commerce Price Tracker\n\nCollects hyper-local grocery pricing, inventory and delivery data from Blinkit, Zepto and Swiggy Instamart to track live selling prices, list prices/MRP, discounts, normalized unit pricing, stock levels and delivery ETA across dark-store quick-commerce assortments. The Actor resolves location text, PIN codes or coordinates to the dark store that serves each point and reads the public product catalogue for that store, producing per-item records tagged with the originating platform, delivery location and coordinates, dark-store identifier and collection timestamp. Records include product identity (name, brand, pack size and platform product IDs), pricing and discount information, normalized unit prices, availability and inventory counts where exposed, delivery-time estimates when shown, ratings, image URLs, active offers/coupons, available taxonomy/category data, paid-placement markers, source query/category and ranking context. It can also generate comparison summaries that identify the cheapest platform, price spreads, savings and per-platform offer details for the same product across platforms. Collection operates by querying each platform’s public catalogue, setting location context for store selection where required, and matching products across platforms using brand, pack size and name signatures.\n\n## Use cases\n\n- Monitor competitor prices and MRP changes across dark stores.  \n- Find stock-outs and delivery-time differences by neighbourhood.  \n- Feed price-comparison apps, dashboards and market-research notebooks.  \n- Audit discounts and sponsored placements for a category.  \n- Build a location-aware grocery price history.",
+      "successRate": null,
+      "popularity": 1
+    },
+    {
       "id": "xyrelith-data~influencer-engagement-audit-benchmark-report",
       "actorId": "0n0goKQGcSLxa8Ei6",
       "title": "Influencer Engagement Audit & Benchmark Report",
@@ -69123,6 +69200,78 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## Mountain Peak Elevation-Band Weather Finder\n\nA scraper that extracts elevation-band weather forecasts for named mountain peaks worldwide from Mountain-Forecast.com public pages. It supports searching peaks by name, browsing every peak listed for a country, traversing mountain ranges and their subranges, or ingesting a direct forecast page URL. For each peak (optionally for every elevation band) it returns peak metadata (coordinates, country, mountain range/region, summit altitude, canonical peak URL) and a rolling six-day outlook with plain-language \"Days 1–3\" and \"Days 4–6\" summaries. Forecast data is structured per day and per period (AM / PM / night) and includes temperature (max/min), feels-like/wind chill, wind speed and direction, cloud base, freezing level, snowfall (cm) and rainfall (mm), plus sunrise/sunset where shown. Capabilities include choosing a 1/3/6-day horizon, keyword filtering on peak names, emitting single summit records or all elevation bands, and automatic traversal of large ranges by following subrange pages.\n\n## Use cases\n\n- Mountaineering and expedition planning: obtain summit-level wind, temperature and snowfall outlooks before climbs\n- Ski resorts and heli-ski operations: track freezing level and fresh snow across candidate peaks\n- Trail and hiking applications: enrich hike databases with per-elevation weather\n- Outdoor gear brands: correlate product demand with mountain conditions\n- Climate and mountain research: build longitudinal datasets of high-altitude conditions\n- Tourism dashboards: power peak-condition widgets for destination sites",
+      "successRate": null,
+      "popularity": 1
+    },
+    {
+      "id": "crawlyth-forge~multi-carrier-container-tracking",
+      "actorId": "KvaO2krf6eGAm6eNc",
+      "title": "Multi-Carrier Container & Bill of Lading Tracker",
+      "description": "Track ocean containers, bills of lading and booking references across MSC, Maersk, ONE and Evergreen. Get normalized routes, vessels, ETAs, delays and the full movement timeline in one dataset.",
+      "categories": [
+        "DEVELOPER_TOOLS",
+        "MONITOR_AND_ALERT_ON_WEBSITE_CHANGES",
+        "PLACES",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/KXUX_UlkwVUdZVSdlBQxu_u8nag05kmakgFtZXO9Ysg/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vNEJpY0pOZm1rOHVFZTNHdFQtYWN0b3ItS3ZhTzJrcmY2ZUdBbTZlTmMta0YwWjZqY0JLMy1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/crawlyth-forge/multi-carrier-container-tracking",
+      "stats": {
+        "totalUsers": 1,
+        "totalRuns": 32,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## Multi-Carrier Container & Bill of Lading Tracker\n\nA container and bill-of-lading tracking Actor that normalizes tracking data across multiple ocean carriers (MSC, Maersk, ONE, Evergreen) into a single per-container dataset: ingest container numbers, master bills or booking references and receive a unified record that includes the route, vessel on each leg, full movement timeline (from empty pickup to empty return), current normalized status, ETA and actual arrival timestamps, computed arrival delay in days, transshipment ports, ports of loading/discharge, inland origin/destination when available, physical attributes (container type/size/ISO code, seals, gross weight when reported), event history entries (date, carrier event code, description, location, vessel/voyage, phase and planned times), and carrier tracking URL. Technical mechanisms: queries each carrier’s public tracking endpoints (parses JSON or scrapes HTML fragments), auto-detects carrier/type from references with manual override for ambiguous cases, rebuilds and normalizes timelines, computes delays when both planned and actual arrivals are present, supports scheduled change-only monitoring that emits only containers whose snapshot changed since a previous run, retries transient errors and space requests with polite per-reference pacing, and omits empty fields rather than inserting nulls.\n\n## Use cases\n\n- Operations dashboard: consolidate multiple carrier portals into one normalized table for forwarders or shippers.  \n- Exception management: filter by status, delays or last movement to find held, rolled or late containers.  \n- Customer updates: provide customers with latest movements and ETA information without manual carrier lookups.  \n- Arrival planning: compare planned versus actual arrivals across carriers and lanes to support planning.  \n- Change monitoring: schedule periodic runs that forward only containers that changed since the last snapshot.",
       "successRate": null,
       "popularity": 1
     },
@@ -74259,6 +74408,82 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## StockAnalysis.com Fundamentals, Financials & Screener Scraper\n\nA web scraper that extracts structured equity and ETF data from StockAnalysis.com public pages and embedded JSON, producing typed records for company profiles, market quotes, valuation and growth metrics, analyst consensus and price targets, executive and headline data, full financial statements (income statement, balance sheet, cash flow and ratios) with annual/quarterly periods and TTM, a broad set of statistics (90+ metrics such as valuation, EV ratios, margins, returns, debt and ownership), consensus forecasts and estimates, dividend summaries and recent payment history, daily OHLCV price history (multi-range), ETF overviews with AUM/expense/allocations and top holdings, IPO deal terms and performance, earnings calendar entries with estimates and session info, and full market screener/search coverage; numeric values are preserved as numbers, percentages as percent numbers, dates as ISO strings, and absolute source URLs are included.\n\n## Use cases\n\n- Build a fundamentals table for a watchlist without opening each page.  \n- Refresh statements, statistics and forecasts on a schedule.  \n- Screen the whole US market by valuation, margin, growth, dividend or ownership.  \n- Feed an ETF exposure model with fund weights and sector/country allocations.  \n- Track IPO deal terms and post-listing performance.  \n- Start a backtest with five years of daily OHLCV.",
+      "successRate": null,
+      "popularity": 1
+    },
+    {
+      "id": "xyrelith-data~subreddit-audience-overlap",
+      "actorId": "DgyD8lN65PsMqYcM8",
+      "title": "Subreddit Audience Overlap & Lookalike Community Finder",
+      "description": "Map where a subreddit's audience also spends time. Sample recent active authors from seed communities and rank lookalike subreddits by shared authors, overlap and size-adjusted lift. Also discovers communities by prefix or keyword and profiles user lists. No Reddit login, API key, cookie or proxy.",
+      "categories": [
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "BUILD_AI_TRAINING_DATA",
+        "SCRAPE_FORUMS_AND_COMMUNITY_DISCUSSIONS",
+        "SOCIAL_MEDIA",
+        "REDDIT",
+        "PROFILES",
+        "SEARCH_RESULTS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/dbRSGfQc8-fJiBPg8df5Uh6pPuuvrDyXvCefL-6Ls8A/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdG5CVmp0M0NYbWNVckVFM0wtYWN0b3ItRGd5RDhsTjY1UHNNcVljTTgta0V1RUVPb1lKVi1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/xyrelith-data/subreddit-audience-overlap",
+      "stats": {
+        "totalUsers": 1,
+        "totalRuns": 13,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## Subreddit Audience Overlap & Lookalike Community Finder\n\nFind and rank lookalike Reddit communities by sampling where real authors from a seed community post and comment, aggregating their footprints, and identifying communities that share the largest portion of that audience. The Actor maps audience overlap and computes comparative metrics (shared-author counts, percentage overlap among sampled authors, and a lift score that compares audience share to community size), returns community metadata (subscriber counts, creation date, full descriptions, NSFW flag, posting and moderation settings, lifetime posts/comments per day and community age), and can optionally enrich results with recent activity signals (weekly posts/comments, 30-day rates and subscriber growth). Technical sources and methods include author sampling and per-author footprint requests against a public Reddit archive, caching repeated author lookups, aggregating overlaps across seeds or supplied user lists, name-prefix and keyword-based community discovery (including RSS-assisted search), and optional archive time-series requests for activity enrichment.\n\n## Use cases\n\n- Rank lookalike communities for a seed subreddit by shared audience and lift to discover where a community’s members also engage.  \n- Discover communities that match a name prefix or keyword phrase to find candidate subreddits by title or description.  \n- Profile a supplied list of usernames to identify which subreddits that group uses most and measure activity and audience share.  \n- Competitive and audience research: identify small communities with disproportionately high overlap (high lift) for targeting or research.  \n- Compare multiple seed communities in a single run to see distinct or shared audience footprints.  \n- Short exploratory runs (small sample of recent authors) or larger research runs (larger author samples and wider activity windows) to tune precision and recall.",
       "successRate": null,
       "popularity": 1
     },
