@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T13:21:46.046Z",
+  "generatedAt": "2026-12-10T19:50:32.527Z",
   "orgCount": 5,
-  "actorCount": 1047,
+  "actorCount": 1048,
   "actors": [
     {
       "id": "vexaloom-labs~linkedin-people-search-by-name-with-company",
@@ -1265,7 +1265,7 @@
       "url": "https://apify.com/dataspryva/b2b-leads-finder",
       "stats": {
         "totalUsers": 3,
-        "totalRuns": 26,
+        "totalRuns": 27,
         "totalUsers7Days": 3,
         "totalUsers30Days": 3,
         "totalUsers90Days": 3,
@@ -6982,6 +6982,84 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## Google Maps Place Data & Popular Times (When Available)\n\nExtracts structured Google Maps place metadata and, when Google's page renders it, hourly Popular Times and live busyness readings; resolves place identifiers from URLs, search queries or canonical place tokens and returns per-place records containing stable identity, name, address, coordinates, local timezone and scrape timestamp, category, contact details, website, rating and review count, Plus Code, weekly opening hours, photo URLs (optional), visible review summary and newest reviews (optional), per-day hourly busyness profiles (0–100) and live vs usual comparisons (including live reading, usual level, ratio/difference and live label), visit-duration text, and multilingual closure-mention detection. Includes run-to-run monitoring summaries that track history, low-activity streaks, status changes, chart changes, review-count deltas and closure signals for scheduled lists; operates across Google Maps coverage worldwide and multiple languages, and reports unresolved or unavailable inputs as explicit outcomes.\n\n## Use cases\n\n- Place enrichment and lead-list augmentation with name, address, category, contact details, ratings and opening hours.  \n- Foot-traffic monitoring and time-series of hourly busyness for restaurants, stores, gyms and attractions.  \n- Closure detection and early warning using closure-mention extraction from recent reviews, sustained low live-to-usual ratios, missing live readings during open hours, chart disappearance and listing-status changes.  \n- Site selection and competitor research by comparing busy hours and usual profiles across locations.  \n- Staffing, shift planning and delivery scheduling based on typical and live busy-hour signals.  \n- Travel and “when to go” recommendations using weekly opening hours, typical visit duration and Popular Times.  \n- Research, dashboards and aggregate analysis by city, category or chain using stable place identifiers and monitored historical readings.",
+      "successRate": null,
+      "popularity": 111
+    },
+    {
+      "id": "nimbryxo-studio~tiktok-profile-mention-scraper",
+      "actorId": "DEEd7YgSb54ZumfKB",
+      "title": "TikTok Verified Mention Tracker",
+      "description": "Find TikTok posts that tag a specific creator or brand handle, with each result checked against TikTok's own mention markup so you can tell a real @mention from a caption that merely contains the name.",
+      "categories": [
+        "BRAND_MONITORING",
+        "MONITOR_HASHTAG_AND_KEYWORD_MENTIONS",
+        "SOCIAL_MEDIA",
+        "TIKTOK",
+        "PLACES",
+        "PROFILES",
+        "SEARCH_RESULTS",
+        "SOCIAL_POSTS",
+        "VIDEOS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/uOiwR_PtIFuKYV2bG5QcteUgjkR0b83X6xZxLOUkebA/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vSVlnQkRpWHRIT2lqQWFVZWwtYWN0b3ItREVFZDdZZ1NiNTRadW1mS0ItekZ0ZUhQaFpkVC1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/nimbryxo-studio/tiktok-profile-mention-scraper",
+      "stats": {
+        "totalUsers": 11,
+        "totalRuns": 87,
+        "totalUsers7Days": 1,
+        "totalUsers30Days": 1,
+        "totalUsers90Days": 3,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## TikTok Verified Mention Tracker\n\nA TikTok mention-tracking Actor that finds and records public TikTok posts that reference one or more tracked accounts, distinguishing real clickable tags from typed @handles and related search results. It labels why each post matched, ties each match to the tracked account by including the account’s identity and verification/follower metadata, and produces one record per post per tracked account containing post-level and profile-level details. Technical features include multi-mode searching (standard vs deep multi-search and related-video traversal), country-specific search perspective, date-window and sort controls, minimum-view filtering, duplicate merging across multiple search passes, optional permanent video download, and extraction of full caption text, hashtags, every tagged account, timestamps, engagement counts (views/likes/comments/shares/saves/reposts) as of collection time, author profile metadata, music/sound metadata, video/slideshow media details, location and country tags, ad/paid-partnership flags, and AI-generated content labels. The Actor runs without a TikTok login and reports per-post reasons for matches to support monitoring, deduplication, and automated workflows.\n\n## Use cases\n\n- Brand and sponsorship monitoring: watch which posts tag a brand handle, flag paid-partnership posts, and keep permanent video proof.  \n- Influencer discovery: find creators who tag a product or account and rank them by views or likes.  \n- Campaign reporting: collect post-level engagement and captions for reporting and dashboards.  \n- Competitor watch: monitor which creators tag competitor accounts and frequency across multiple accounts.  \n- Market research: compare who mentions a handle when searching from different countries and analyze caption language.",
       "successRate": null,
       "popularity": 111
     },
@@ -13220,7 +13298,7 @@
       "url": "https://apify.com/nimbryxo-studio/capterra-software-pricing-and-feature-extractor",
       "stats": {
         "totalUsers": 2,
-        "totalRuns": 18,
+        "totalRuns": 20,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
@@ -15565,7 +15643,7 @@
       "url": "https://apify.com/nimbryxo-studio/dallas-tx-building-permit-records-and-contractor",
       "stats": {
         "totalUsers": 2,
-        "totalRuns": 8,
+        "totalRuns": 10,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
@@ -28973,7 +29051,7 @@
       "url": "https://apify.com/nimbryxo-studio/michelin-guide-star-and-bib-gourmand-restaurant",
       "stats": {
         "totalUsers": 2,
-        "totalRuns": 1,
+        "totalRuns": 3,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
@@ -29026,7 +29104,7 @@
         },
         "isPPEPlatformUsagePaidByUser": true
       },
-      "readmeSummary": "## Michelin Guide Star & Bib Gourmand Restaurant Finder\n\nA web-scraping Actor that extracts structured restaurant data from the Michelin Guide website, harvesting Michelin-starred restaurants, Bib Gourmand selections, and Michelin Selected listings across countries and cities; supports browsing global listings, searching by name or keyword, city-level browsing, and scraping specific restaurant pages, with optional detail-page enrichment to collect contact information, coordinates, opening hours, editorial descriptions, images, chef and district metadata, price range, cuisine labels, online booking availability, and timestamps. The Actor applies country, distinction (1/2/3-star, Bib Gourmand, Michelin Selected) and cuisine filters across browse modes, leverages Michelin listing pages and detail pages to populate records, and emits records containing identification, location, distinction, cuisine, pricing, contact and geolocation data suitable for restaurant datasets, travel planning, competitive benchmarking, and market analysis.\n\n## Use cases\n\n- Restaurant industry research — analyze Michelin-starred restaurants by region, cuisine, or price  \n- Travel planning — find top restaurants for destination planning applications  \n- Food & dining datasets — build databases of fine dining establishments  \n- Market analysis — track restaurant openings, closings, and star promotions  \n- Competitor analysis — benchmark restaurant categories and pricing",
+      "readmeSummary": "## Michelin Guide Star & Bib Gourmand Restaurant Finder\n\nA data-extraction Actor that reads the MICHELIN Guide's public restaurant search catalogue and editorial Green Star article lists to produce structured, keyword-rich restaurant records: identity and canonical URLs, published distinctions (stars, Bib Gourmand, Selected) with proven Green Star attribution and year, address and geo-coordinates, cuisine labels, price band and numeric ranges, contact and booking details, opening hours and structured hours, facilities and special-diet tags, thematic tags, image galleries and credits, inspector notes (text and HTML), associated MICHELIN Guide hotel metadata, language edition, timestamps and publication metadata, optional raw source records, and optional run-to-run change-tracking metadata (first-seen/last-seen, change type, changed fields). Supports whole-catalogue browsing, keyword search, city/region browsing, URL/ID lookup and radius-based nearby search; applies server-side multi-value filters (multi-city and multi-distinction OR lists), distinction and cuisine filtering, price/category filtering, service and open-days filters, resolves thousands of cities/regions, and returns live coverage across 14 language editions. Data is joined from the Guide's search index and editorial lists to enrich distinctions and Green Star proofs; coverage includes tens of thousands of published restaurants across dozens of countries and standardised taxonomies for cuisines, facilities, diets, themes and price bands.\n\n## Use cases\n\n- Enrich travel and hospitality apps with current MICHELIN distinctions, price bands, booking links and inspector notes.  \n- Conduct restaurant market research comparing cuisine, price and distinction mixes across cities or countries.  \n- Build or refresh food and beverage datasets that include Selected restaurants and editorial context.  \n- Generate targeted leads by pulling restaurants by city, cuisine, service and facilities for supplier or partnership outreach.  \n- Perform mapping and geospatial analysis using coordinates, regions and districts for density and catchment studies.  \n- Support editorial and content teams searching by chef, cuisine or theme and exporting inspector notes and image credits.  \n- Schedule ongoing monitoring to detect new, changed or unchanged restaurants between runs with change-tracking metadata.",
       "successRate": null,
       "popularity": 102
     },
@@ -36206,7 +36284,7 @@
       "url": "https://apify.com/nimbryxo-studio/shopify-store-catalog-and-pricing-extractor",
       "stats": {
         "totalUsers": 2,
-        "totalRuns": 46,
+        "totalRuns": 47,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
@@ -38864,7 +38942,7 @@
       "url": "https://apify.com/nimbryxo-studio/tiktok-live-room-status-and-chat-capture-tool",
       "stats": {
         "totalUsers": 2,
-        "totalRuns": 32,
+        "totalRuns": 36,
         "totalUsers7Days": 0,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
@@ -49956,84 +50034,6 @@
       "popularity": 15
     },
     {
-      "id": "nimbryxo-studio~tiktok-profile-mention-scraper",
-      "actorId": "DEEd7YgSb54ZumfKB",
-      "title": "TikTok Verified Mention Tracker",
-      "description": "Find TikTok posts that tag a specific creator or brand handle, with each result checked against TikTok's own mention markup so you can tell a real @mention from a caption that merely contains the name.",
-      "categories": [
-        "BRAND_MONITORING",
-        "MONITOR_HASHTAG_AND_KEYWORD_MENTIONS",
-        "SOCIAL_MEDIA",
-        "TIKTOK",
-        "PLACES",
-        "PROFILES",
-        "SEARCH_RESULTS",
-        "SOCIAL_POSTS",
-        "VIDEOS",
-        "RUN"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/uOiwR_PtIFuKYV2bG5QcteUgjkR0b83X6xZxLOUkebA/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vSVlnQkRpWHRIT2lqQWFVZWwtYWN0b3ItREVFZDdZZ1NiNTRadW1mS0ItekZ0ZUhQaFpkVC1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/nimbryxo-studio/tiktok-profile-mention-scraper",
-      "stats": {
-        "totalUsers": 9,
-        "totalRuns": 83,
-        "totalUsers7Days": 0,
-        "totalUsers30Days": 0,
-        "totalUsers90Days": 2,
-        "actorReviewRating": 0,
-        "actorReviewCount": 0
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "isPPEPlatformUsagePaidByUser": true
-      },
-      "readmeSummary": "## TikTok Verified Mention Tracker\n\nA TikTok mention-tracking Actor that finds and records public TikTok posts that reference one or more tracked accounts, distinguishing real clickable tags from typed @handles and related search results. It labels why each post matched, ties each match to the tracked account by including the account’s identity and verification/follower metadata, and produces one record per post per tracked account containing post-level and profile-level details. Technical features include multi-mode searching (standard vs deep multi-search and related-video traversal), country-specific search perspective, date-window and sort controls, minimum-view filtering, duplicate merging across multiple search passes, optional permanent video download, and extraction of full caption text, hashtags, every tagged account, timestamps, engagement counts (views/likes/comments/shares/saves/reposts) as of collection time, author profile metadata, music/sound metadata, video/slideshow media details, location and country tags, ad/paid-partnership flags, and AI-generated content labels. The Actor runs without a TikTok login and reports per-post reasons for matches to support monitoring, deduplication, and automated workflows.\n\n## Use cases\n\n- Brand and sponsorship monitoring: watch which posts tag a brand handle, flag paid-partnership posts, and keep permanent video proof.  \n- Influencer discovery: find creators who tag a product or account and rank them by views or likes.  \n- Campaign reporting: collect post-level engagement and captions for reporting and dashboards.  \n- Competitor watch: monitor which creators tag competitor accounts and frequency across multiple accounts.  \n- Market research: compare who mentions a handle when searching from different countries and analyze caption language.",
-      "successRate": null,
-      "popularity": 9
-    },
-    {
       "id": "vexaloom-labs~tiktok-comment-and-reply-thread-extractor",
       "actorId": "vHUfV4HYEI8naCh9G",
       "title": "TikTok Comment & Reply Thread Extractor",
@@ -50135,8 +50135,8 @@
       "pictureUrl": "https://images.apifyusercontent.com/uCFqqwJiKh_0EK3uw7sNR7x3WETUmnKvgrVlB9GGD5U/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3ItSXFKQmRVZVNZSGd0SGM3TGItaWFtWm5xaFM2ei1sb2dvLnBuZw.webp",
       "url": "https://apify.com/vexaloom-labs/tiktok-sound-lookup-metadata-and-videos-using-it",
       "stats": {
-        "totalUsers": 5,
-        "totalRuns": 36,
+        "totalUsers": 6,
+        "totalRuns": 37,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -50191,7 +50191,7 @@
       },
       "readmeSummary": "## TikTok Sound Lookup\n\nA TikTok-focused extractor that finds a sound (by page URL, numeric ID, or keyword discovery) and returns structured sound metadata plus the videos that use it. Outputs include comprehensive sound metadata (title, creator/owner identity, credited artist profiles, release and language info, duration and clip limits, cover art, licensing and commercial-use classifications, DSP/streaming partner identifiers and raw partner IDs, tags and matched licensed-track references) and per-video data (author snapshot, caption and language, publish time, location/POI, interaction and ad flags, engagement counters, hashtags and mention metadata, effects and stickers, technical video metadata and signed media URLs, slideshow image arrays). The Actor can discover sounds by keyword or resolve given sounds, paginates public feed reads in batches, deduplicates videos by ID, can collect up to hundreds of videos per sound, applies client-side filters after collection (time window, minimum plays/likes, one-video-per-creator), emits optional machine-readable error rows for failed inputs, and reads public TikTok sound and video data without requiring a TikTok login, cookies, or API key.\n\n## Use cases\n\n- A&R and label teams tracking how a track spreads and which creators drive it  \n- Brand and campaign teams checking a sound's licensing flags, DSP IDs and audience before use  \n- Trend researchers discovering sounds by keyword and pulling defining videos for trends  \n- Rights-management teams auditing reuse of licensed or copyrighted tracks  \n- Creator-discovery platforms finding the highest-performing video per creator for a sound  \n- Music catalogues enriching tracks with TikTok artist, release and streaming-partner identifiers",
       "successRate": null,
-      "popularity": 5
+      "popularity": 6
     },
     {
       "id": "crawlyth-forge~imdb-title-extras-trivia-goofs-quotes",
@@ -51342,6 +51342,85 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## SofaScore Live Scores, Standings & Match Data Scrape\n\nThis Actor scrapes SofaScore to extract structured sports data: live scores, scheduled fixtures, match metadata, detailed match analytics, team and player profiles, league tables and official rankings across ~25 sports. It supports multiple retrieval modes (search by name or URL, live matches, fixtures by date, team/player/tournament profiles, standings and rankings, and specific match details) and can return event-level records with timestamps, status, teams, scores, competition and venue context; team and player profiles with squad, manager, market value and season statistics; standings and tournament summaries; search-hit summaries; and ranking entries. Optional, on-demand match depth includes statistics, player lineups and ratings, incidents (goals/cards/substitutions), pre-match odds and crowd votes, head-to-head tallies, and advanced analytics such as shotmaps, momentum, average positions, best-player lists, win probability, manager data and team streaks. The Actor omits fields that SofaScore does not publish rather than filling placeholders.\n\n## Use cases\n\n- Live scoreboards — poll live matches and push score/status updates to a dashboard or alerting pipeline.  \n- Fixture calendars — build daily or multi-day schedules across several sports.  \n- Betting research — combine odds, votes, head-to-head and match statistics in one row per game.  \n- Team and player scouting — pull squads, market values, contracts and season statistics.  \n- League monitoring — track overall, home and away tables over time.  \n- Ranking trackers — follow FIFA, UEFA, ATP, WTA, UTR, FIP, rugby and UFC standings.",
+      "successRate": null,
+      "popularity": 2
+    },
+    {
+      "id": "crawlyth-forge~taaft-ai-tool-directory-and-leaderboard-scraper",
+      "actorId": "Kd2H1R97GlGgjA80t",
+      "title": "TAAFT AI Tool Directory & Leaderboard Scraper",
+      "description": "Browse There's An AI For That by category, company, deals, leaderboard, timeline or AI characters, or fetch a tool's full profile with pricing, ratings, save/view counts and maker details.",
+      "categories": [
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "BUILD_FEEDS_AND_DIRECTORIES",
+        "AI_AND_ML",
+        "B2B_AND_COMPANY_DATA",
+        "COMPANY_DATA",
+        "PRODUCTS",
+        "PROFILES",
+        "REVIEWS",
+        "SEO_ANALYTICS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/TLycKOMifEv8j1vzsMMW9U9rOxnhj3aMr4HNKH_43TE/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vNEJpY0pOZm1rOHVFZTNHdFQtYWN0b3ItS2QySDFSOTdHbEdnakE4MHQtZU5LQzFHWEFJai1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/crawlyth-forge/taaft-ai-tool-directory-and-leaderboard-scraper",
+      "stats": {
+        "totalUsers": 2,
+        "totalRuns": 11,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## TAAFT AI Tool Directory & Leaderboard Scraper\n\nA web-scraping Actor that extracts structured, keyword-rich data from There's An AI For That (TAAFT): the AI tools directory, community leaderboard, capabilities timeline, user-submitted AI characters, mini-tools, deals, curated lists, company pages and featured paid placements. The Actor supports eighteen browse modes (search, category, most-saved, just-released, popular, trending, featured, agents hub, company, discontinued, deals, list, leaderboard, mini-tools, feature, timeline, characters, and tool-detail), performs keyword search with multiple sort orders, paginates through real result pages where applicable, and assembles per-item records containing identifiers and detail URLs, short and full descriptions, category breadcrumbs, pricing badges and structured pricing summaries, outbound website links, media assets (icons/screenshots), community engagement metrics (views, saves, ratings, reviews, comments), ranking/position and release dates, sponsorship/paid-placement flags and deal badges, verification and discontinuation timestamps, curated list metadata, leaderboard vote counts and version tags, timeline entries pairing tasks with representative tools, character pages with taglines and chat counts, feature/capability tags, company and geographic metadata, SEO metrics (domain authority and estimated traffic), and other capability chips. Records omit empty fields so each output item contains only available attributes.\n\n## Use cases\n\n- Market research: track trending AI tools and category-level adoption\n- Competitive intelligence: monitor pricing, positioning, and paid placements\n- Content curation: build topical “best AI tools for X” roundups with engagement signals\n- Lead generation: discover tool makers and company pages for outreach\n- AI landscape mapping: bulk-export categories and timeline entries to analyze ecosystem structure\n- Directory/aggregator sites: mirror or cross-reference TAAFT listings and mini-tools\n- Risk/churn analysis: identify discontinued tools and their shutdown dates to avoid recommending defunct services",
       "successRate": null,
       "popularity": 2
     },
@@ -57488,7 +57567,7 @@
       "url": "https://apify.com/nimbryxo-studio/classpass-city-studio-directory-scraper",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 0,
+        "totalRuns": 2,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -57541,7 +57620,7 @@
         },
         "isPPEPlatformUsagePaidByUser": true
       },
-      "readmeSummary": "## ClassPass City Studio Directory Scraper\n\nA web-scraping Actor that extracts ClassPass studio directory and profile data for fitness, yoga, pilates, wellness, beauty, and food & drink venues across hundreds of cities worldwide. It supports browsing studios by city and activity as well as full-profile lookups by studio URL or alias, and it scrapes public ClassPass pages without requiring authentication or an API key. Extracted data includes studio identity and aliases, names and descriptions, activity/category tags, ratings and review counts, street-level addresses and inferred distance, images and featured reviews, contact and website information, social links, policies and booking guidance, amenities and service types, neighborhood and geolocation coordinates, availability/trial/booking flags, and upcoming class schedules with class names, start/end times, venue info, and class URLs. The Actor provides global coverage across US, UK, Europe, Australia, and Asia and returns rich, structured studio profiles suitable for directory aggregation, mapping, and market analysis.\n\n## Use cases\n\n- Fitness marketplace research — benchmark studio density, ratings, and pricing signals by city\n- Local SEO / lead generation — build prospect lists of wellness and beauty businesses\n- Competitive intelligence — track amenities, class variety, and review counts across a market\n- Real-estate / retail siting — map fitness/wellness density by neighborhood\n- Class schedule aggregation — pull publicly listed upcoming class times per studio",
+      "readmeSummary": "## ClassPass City Studio Directory Scraper\n\nA scraper for ClassPass that harvests city-level studio directories, full studio profiles, bookable class sessions, ratings and written reviews, and activity-category and market indexes by querying ClassPass's public signed-out API. Supports searching studios by city and activity and listing every studio in a market with pagination that follows the source cursor beyond 50 results, enrichment of listings with full profile data (contact info, amenities, geo, media, visit/booking details), optional attachment of class schedules and class-type catalogs, extraction of class-session rows with teacher, credits and availability, and retrieval of city activity categories and market metadata (currency, timezone, estimated studio counts). Technical behavior includes using public venue and schedule endpoints, following opaque search cursors for deep pagination, attaching optional related-studio and multi-location data, and retry logic with exponential backoff for common HTTP and challenge errors; output consists of structured records representing studios, classes, activity categories and markets including identity, location, contact, ratings, amenities, media, schedules, teachers, credits and availability concepts.\n\n## Use cases\n\n- Fitness and wellness market mapping by city, category and neighbourhood\n- Studio lead lists with websites, phones, public emails, social profiles and amenities\n- Class schedule and credit-price monitoring across a market\n- Review and rating research for competitive analysis\n- Franchise and multi-location brand mapping\n- City coverage checks before launching a wellness product or service",
       "successRate": null,
       "popularity": 1
     },
@@ -63742,6 +63821,85 @@
       "popularity": 1
     },
     {
+      "id": "crawlyth-forge~german-company-register-annual-accounts",
+      "actorId": "T9eogiSwlTXbgKCEd",
+      "title": "German Company Register & Annual Accounts Lookup",
+      "description": "Search German companies in the commercial register by name, register number, court, city or legal form, open profiles with address, purpose, capital, officers and history, and list Bundesanzeiger annual-account filings with fiscal years and dates.",
+      "categories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "PROFILE_COMPANIES_AND_DUE_DILIGENCE",
+        "GET_COMPANY_REGISTRIES_AND_FILINGS",
+        "B2B_AND_COMPANY_DATA",
+        "FINANCE_AND_CRYPTO",
+        "GOVERNMENT_AND_PUBLIC_DATA",
+        "COMPANY_DATA",
+        "CONTACT_DETAILS",
+        "PLACES",
+        "PROFILES",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/W5hW3r0bpD5KJTI1_ZT1eaCPzM10R6zeT5EyJHKiiYg/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vNEJpY0pOZm1rOHVFZTNHdFQtYWN0b3ItVDllb2dpU3dsVFhiZ0tDRWQtN1pFYmE0bjJQUi1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/crawlyth-forge/german-company-register-annual-accounts",
+      "stats": {
+        "totalUsers": 1,
+        "totalRuns": 55,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## German Company Register & Annual Accounts Lookup\n\nA scraper for German corporate registers and the Federal Gazette that locates company register entries, opens structured company profiles, and enumerates filings and annual-account publications; it reads official register XML when available, falls back to PDF printouts or register summaries, extracts register metadata (registered name, legal form, register court and number, EUID, registered seat and federal state, status, former names, last update), profile details (business address, registered business purpose, share capital, general representation rules, and listed corporate officers with roles and representation powers), and filing metadata (publication title, date, publication area and language, fiscal year, document-type indicators, official document links, subsidiaries disclosed in group filings and related group companies). Technical capabilities include server-rendered search scraping of the joint register/Bundesanzeiger platform, parsing XJustiz XML structured content, PDF fallback parsing, extraction of publication metadata and fiscal-year inference for accounting entries, optional extraction of officers, former names and related-group networks, and conditional parsing of financial figures when figures appear in freely readable publication text.\n\n## Use cases\n\n- Qualify B2B leads and research competitors by retrieving register entries and company profiles.  \n- Verify a German company's register number, register court, registered seat and EUID for supplier or customer onboarding.  \n- Collect managing directors, Prokura holders and other registered officers for KYC/KYB, sanctions screening or sales prospecting.  \n- Monitor new annual-account filings, publication metadata and group-exemption disclosures for a portfolio of German companies.  \n- Build datasets of companies by city, legal form or federal state for market and regulatory research.  \n- Resolve a register number to the current legal name after renames or mergers.",
+      "successRate": null,
+      "popularity": 1
+    },
+    {
       "id": "crawlyth-forge~get-on-board-scraper",
       "actorId": "SjURjO40BR2RRi8C9",
       "title": "Get on Board LATAM Tech Job & Salary Explorer",
@@ -65461,7 +65619,7 @@
       "url": "https://apify.com/crawlyth-forge/google-my-maps-exporter",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 12,
+        "totalRuns": 14,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -65692,7 +65850,7 @@
       "url": "https://apify.com/crawlyth-forge/google-store-ratings",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 23,
+        "totalRuns": 75,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -70495,7 +70653,7 @@
       "url": "https://apify.com/nimbryxo-studio/nfl-teams-rosters-and-standings-lookup",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 0,
+        "totalRuns": 2,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -70548,7 +70706,7 @@
         },
         "isPPEPlatformUsagePaidByUser": true
       },
-      "readmeSummary": "## NFL Teams, Rosters & Standings Lookup\n\nA tool that extracts structured NFL reference data—franchise profiles, team rosters, individual player profiles, full-season game schedules, and league standings—from public sources. Operates in selectable operation modes to produce lists of all franchises with stadium, division and branding details; return team rosters or single-player lookups by name or identifier; deliver season schedules with matchups, scores, dates, times, venues, game status and media links; and return season standings with team records (games played, wins, losses, draws, points) and recent form when available. Records are returned as structured items and omit fields that are not present instead of supplying empty values. Output concepts include team identity and classification, founding year and stadium information (location and capacity), team history/overview text, branding imagery and colors, player biographical background and physical statistics, roster roles and status, schedule and game-state details, and season-level standings or per-team season records.\n\n## Use cases\n\n- Fantasy football prep — pull roster and player background ahead of a draft.\n- Sports content — source accurate team and player facts for write-ups.\n- Historical research — retrieve any past season's schedule and results.\n- Team comparison — compare stadiums, founding years and divisions across franchises.\n- League tracking — check standings for a season when available.",
+      "readmeSummary": "## NFL Teams, Rosters & Standings Lookup\n\nAn Apify Actor that retrieves structured NFL data in multiple modes: franchise directory and club profiles (including historical seasons), current and historical rosters, athlete lookups, season schedules and game results, league standings and seed/clinch status, injury reports, depth charts, player season stat categories, league news, and roster transactions. The Actor assembles outputs from ESPN's public NFL JSON endpoints and the nflverse roster CSV release (historical rosters), enriches venue capacity from a verified stadium map, and emits one record per entity or stat category with metadata and source provenance while removing empty fields. Output records convey team identity and branding, venue and season performance, roster composition grouped by units (offense/defense/special teams/injured/suspended/practice), player profile and background (draft, college, awards, season stat highlights), game matchup and kickoff/broadcast/betting context, standings table entries with splits and seeds, injury report entries with status and comments, depth-chart slots and ranks, per-category player season statistics, news headlines and metadata, and roster-move descriptions.\n\n## Use cases\n\n- Fetch all NFL franchises with branding, venue info, season records and next game.\n- Retrieve a single club profile, including historical-season venue and record.\n- Extract a current club roster grouped by offense, defense, special teams, injured reserve, suspended and practice squad.\n- Obtain historical rosters from nflverse (season coverage 1920–2026).\n- Lookup athlete profiles by name or identifier, including draft, college, awards and season stat highlights.\n- Pull season schedules with scores, venue, broadcast and posted betting odds.\n- Generate league standings with records, splits, streaks, seeds and clinch information.\n- Collect injury reports with status, timestamps and report comments.\n- Export depth charts as one row per slot with position, rank and athlete.\n- Retrieve player season stat categories and detailed stat rows for a season.\n- Gather league news items (headlines, descriptions, timestamps, byline and categories).\n- List roster transactions and free-text roster move descriptions for a season.",
       "successRate": null,
       "popularity": 1
     },
@@ -75771,85 +75929,6 @@
       "popularity": 1
     },
     {
-      "id": "crawlyth-forge~taaft-ai-tool-directory-and-leaderboard-scraper",
-      "actorId": "Kd2H1R97GlGgjA80t",
-      "title": "TAAFT AI Tool Directory & Leaderboard Scraper",
-      "description": "Browse There's An AI For That by category, company, deals, leaderboard, timeline or AI characters, or fetch a tool's full profile with pricing, ratings, save/view counts and maker details.",
-      "categories": [
-        "COLLECT_AND_DISTRIBUTE_CONTENT",
-        "RESEARCH_MARKETS_AND_COMPETITORS",
-        "BUILD_FEEDS_AND_DIRECTORIES",
-        "AI_AND_ML",
-        "B2B_AND_COMPANY_DATA",
-        "COMPANY_DATA",
-        "PRODUCTS",
-        "PROFILES",
-        "REVIEWS",
-        "SEO_ANALYTICS",
-        "RUN"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/TLycKOMifEv8j1vzsMMW9U9rOxnhj3aMr4HNKH_43TE/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vNEJpY0pOZm1rOHVFZTNHdFQtYWN0b3ItS2QySDFSOTdHbEdnakE4MHQtZU5LQzFHWEFJai1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/crawlyth-forge/taaft-ai-tool-directory-and-leaderboard-scraper",
-      "stats": {
-        "totalUsers": 1,
-        "totalRuns": 10,
-        "totalUsers7Days": 0,
-        "totalUsers30Days": 0,
-        "totalUsers90Days": 0,
-        "actorReviewRating": 0,
-        "actorReviewCount": 0
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "isPPEPlatformUsagePaidByUser": true
-      },
-      "readmeSummary": "## TAAFT AI Tool Directory & Leaderboard Scraper\n\nA web-scraping Actor that extracts structured, keyword-rich data from There's An AI For That (TAAFT): the AI tools directory, community leaderboard, capabilities timeline, user-submitted AI characters, mini-tools, deals, curated lists, company pages and featured paid placements. The Actor supports eighteen browse modes (search, category, most-saved, just-released, popular, trending, featured, agents hub, company, discontinued, deals, list, leaderboard, mini-tools, feature, timeline, characters, and tool-detail), performs keyword search with multiple sort orders, paginates through real result pages where applicable, and assembles per-item records containing identifiers and detail URLs, short and full descriptions, category breadcrumbs, pricing badges and structured pricing summaries, outbound website links, media assets (icons/screenshots), community engagement metrics (views, saves, ratings, reviews, comments), ranking/position and release dates, sponsorship/paid-placement flags and deal badges, verification and discontinuation timestamps, curated list metadata, leaderboard vote counts and version tags, timeline entries pairing tasks with representative tools, character pages with taglines and chat counts, feature/capability tags, company and geographic metadata, SEO metrics (domain authority and estimated traffic), and other capability chips. Records omit empty fields so each output item contains only available attributes.\n\n## Use cases\n\n- Market research: track trending AI tools and category-level adoption\n- Competitive intelligence: monitor pricing, positioning, and paid placements\n- Content curation: build topical “best AI tools for X” roundups with engagement signals\n- Lead generation: discover tool makers and company pages for outreach\n- AI landscape mapping: bulk-export categories and timeline entries to analyze ecosystem structure\n- Directory/aggregator sites: mirror or cross-reference TAAFT listings and mini-tools\n- Risk/churn analysis: identify discontinued tools and their shutdown dates to avoid recommending defunct services",
-      "successRate": null,
-      "popularity": 1
-    },
-    {
       "id": "vexaloom-labs~takealot-south-africa-price-and-stock-tracker",
       "actorId": "3CdkHnZJc5lxlqKVV",
       "title": "Takealot South Africa Price & Stock Tracker",
@@ -78430,7 +78509,7 @@
       "url": "https://apify.com/nimbryxo-studio/vivid-seats-ticket-marketplace-scraper",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 0,
+        "totalRuns": 2,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -78483,7 +78562,7 @@
         },
         "isPPEPlatformUsagePaidByUser": true
       },
-      "readmeSummary": "## Vivid Seats Ticket Marketplace Scraper\n\nA web scraper that extracts structured event and ticket marketplace data from the public Vivid Seats website for upcoming concerts, sports, and theater shows. It supports browsing by category (concerts / sports / theater / all), free-text search for performers/teams/venues via the site’s search, and city/region browsing for US locations, with optional date-range filtering. The Actor computes live pricing metrics from active resale listings (minimum, maximum, average, median prices in USD) and captures inventory metrics (active listing and ticket counts). Output is event-oriented metadata: unique event identifiers, titles, local and UTC start times with date/time TBD indicators, on-sale and presale dates when published, billed performers/teams/artists, category and subcategory labels, venue details (name, address, city/state/country, geographic coordinates, seating capacity when available, and venue page URL), event page URL, pricing statistics, inventory counts, and a scraping timestamp. Records only include fields that were available on the source page.\n\n## Use cases\n\n- Ticket price tracking for an artist, team, or venue to monitor live resale price changes  \n- Building event calendars and local events feeds for a city or region  \n- Market research comparing listing counts and price ranges across venues or categories  \n- Fan tools and alerts for new upcoming shows for a favorite performer or team  \n- Venue analytics to track upcoming event volume and schedule trends",
+      "readmeSummary": "## Vivid Seats Ticket Marketplace Scraper\n\nA web-scraping Actor that harvests upcoming Vivid Seats events and live resale inventory, resolving performer, team, show, venue, league, category and city queries into structured event records and optional per-listing data. The Actor parses Vivid Seats pages and first-party JSON endpoints via an anonymous session to produce event metadata (dates, times, timezone, status), venue details (address, geo, capacity), performer lineups, marketplace price snapshots (before-fee and all-in min/max/average/median), listing and ticket counts, and — when listing extraction is enabled — individual ticket listings with section/row/seat ranges, quantities, per-ticket pricing and fees, markup metrics, deal scores, delivery methods, badges/perks/tags/notes and zone-level resale summaries. Inputs can include natural-language queries, site links and event identifiers; the Actor resolves links to page types, supports category/genre and league browsing, location-based radius searches and date windows, deduplicates events across mixed inputs, and offers both per-event records with nested listings and one-row-per-listing output modes.\n\n## Use cases\n\n- Search by performer, team, show or venue name to retrieve upcoming schedules and event-level price summaries.\n- Resolve arbitrary Vivid Seats links (performer, venue, event, search, category, league, genre, geo or custom list) into structured event data.\n- Fetch a specific event by its event identifier regardless of date or filter windows.\n- Browse events by category, genre or league (concerts, sports, theater; genres and leagues such as pop, rock, country, MLB, NFL, NBA, NHL, NCAA, PGA, WWE).\n- Filter events by city/region with a configurable search radius and inclusive date range.\n- Snapshot resale marketplace prices: seller-listed (before-fee) and marketplace all-in price ranges and aggregated statistics (min/max/average/median).\n- Capture live ticket inventory with per-listing details: section, row, seat ranges, sellable quantities, quantity constraints, per-ticket price and fee-inclusive price, markup/above-face metrics, deal score, delivery method, badges/perks/tags and notes.\n- Produce zone-level resale supply summaries for venue sections (listing and ticket counts, min/max prices).\n- Mix names, links and event identifiers in one run with event-level deduplication across inputs.\n- Choose output shape: one record per event with nested ticket and zone summaries, or one record per individual ticket listing.\n- Enumerate site directories: extract ranked performer and venue directories with counts and ranking metadata.",
       "successRate": null,
       "popularity": 1
     },
