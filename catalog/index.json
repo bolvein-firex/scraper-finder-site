@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T12:50:30.512Z",
+  "generatedAt": "2026-12-11T15:50:34.679Z",
   "orgCount": 5,
-  "actorCount": 1069,
+  "actorCount": 1072,
   "actors": [
     {
       "id": "vexaloom-labs~tiktok-keyword-search-and-discovery-scraper",
@@ -16410,7 +16410,7 @@
       "url": "https://apify.com/nimbryxo-studio/doordash-store-menu-and-faq-data-finder",
       "stats": {
         "totalUsers": 2,
-        "totalRuns": 16,
+        "totalRuns": 17,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
@@ -19468,7 +19468,7 @@
       "url": "https://apify.com/nimbryxo-studio/github-marketplace-app-and-action-listings",
       "stats": {
         "totalUsers": 2,
-        "totalRuns": 15,
+        "totalRuns": 16,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
@@ -19618,7 +19618,7 @@
       "url": "https://apify.com/nimbryxo-studio/github-repository-metadata-and-readme-extractor",
       "stats": {
         "totalUsers": 2,
-        "totalRuns": 15,
+        "totalRuns": 16,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
@@ -57158,6 +57158,78 @@
       "popularity": 1
     },
     {
+      "id": "nimbryxo-studio~census-reporter-acs-table-and-geography-data",
+      "actorId": "rR00ZeJyCpVEFfGBY",
+      "title": "Census Reporter ACS Table & Geography Data Scraper",
+      "description": "Get American Community Survey table estimates for any US geography, search geographies by name, or look up Census table metadata through Census Reporter, with no API key needed.",
+      "categories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "GOVERNMENT_AND_PUBLIC_DATA",
+        "PLACES",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/BTK7Dm-XhzyxenVk-Jn95MVFs9ni5uPD5H0uiPrhwfo/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vSVlnQkRpWHRIT2lqQWFVZWwtYWN0b3ItclIwMFplSnlDcFZFRmZHQlktaDRCeDN1SUpMOS1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/nimbryxo-studio/census-reporter-acs-table-and-geography-data",
+      "stats": {
+        "totalUsers": 1,
+        "totalRuns": 0,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## Census Reporter ACS Table & Geography Data Scraper\n\nAn Apify Actor that queries Census Reporter's public API to retrieve American Community Survey (ACS) data and metadata for U.S. geographies. It extracts ACS table estimates and their margins of error at the column level for one or more geographies and tables in a single operation, returns release attribution (multiple ACS releases supported, including pooled multi-year and single-year releases), looks up geography identifiers and summary-level codes by place/county/state name, and fetches table metadata (titles, universe, subject area, topic tags, column listings, and denominator column for percentage calculations). The Actor supports batched requests across multiple tables and geographies, includes a shortlist of commonly used ACS tables for quick selection, retries individual tables when combined requests partially fail, emits structured error records for failed table/geography combinations, and omits empty fields from results.\n\n## Use cases\n\n- Demographic research: pull population, age, race and income breakdowns for any U.S. geography  \n- Real estate analysis: compare median home value and gross rent across counties or metro areas  \n- Grant writing and policy analysis: cite ACS estimates with margins of error for a specific district or county  \n- Urban planning: look up geography IDs for places by name, then pull full demographic profiles  \n- Data journalism: build state-by-state or county-by-county comparisons for a story in one run",
+      "successRate": null,
+      "popularity": 1
+    },
+    {
       "id": "nimbryxo-studio~centris-ca-quebec-property-listings-by-region",
       "actorId": "ZaYTJb8aAfJNY4FJ3",
       "title": "Centris.ca Quebec Property Listings by Region Scraper",
@@ -58412,7 +58484,7 @@
       "url": "https://apify.com/dataspryva/company-intelligence-finder",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 9,
+        "totalRuns": 10,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -67813,6 +67885,86 @@
       "popularity": 1
     },
     {
+      "id": "xyrelith-data~ifood-restaurants-menus-prices",
+      "actorId": "usOEDtJZQYW9N2sGv",
+      "title": "iFood Restaurants, Menus & Prices Scraper",
+      "description": "Scrape iFood restaurants, menus, prices and reviews by location or merchant URL. Get CNPJ, hours, delivery data, option groups and item media across Brazil.",
+      "categories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_PRODUCTS_AND_PRICES",
+        "COLLECT_AND_ANALYZE_CUSTOMER_REVIEWS",
+        "ECOMMERCE",
+        "MAPS_AND_LOCAL_BUSINESSES",
+        "COMPANY_DATA",
+        "CONTACT_DETAILS",
+        "PLACES",
+        "PRODUCTS",
+        "PROFILES",
+        "REVIEWS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/M8PFlnBa-81wcn-lo8jvJZQ5Yoe5n1uBRl3ZCNl55LI/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdG5CVmp0M0NYbWNVckVFM0wtYWN0b3ItdXNPRUR0SlpRWVc5TjJzR3YtNGx0ZWhveHdnaS1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/xyrelith-data/ifood-restaurants-menus-prices",
+      "stats": {
+        "totalUsers": 1,
+        "totalRuns": 52,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## iFood Restaurants, Menus & Prices Scraper\n\nA scraper for iFood public delivery pages that collects Brazil-specific delivery-zone data for a given address or coordinates: enumerates restaurants and grocery stores serving a location, extracts full merchant profiles (ratings, tax identifier, contact and chain info, opening hours, badges, categories), scrapes menu catalogues with section grouping, item prices (including promotional and original prices), availability, images and option flags, captures delivery metadata (fees, delivery time windows, distance), and harvests recent customer reviews with ratings and comments. The Actor resolves locations from address or postal code, opens iFood public pages in a real browser session, reads delivery-zone JSON used by the site, preserves delivery-zone context per request, cleans rows (omitting empty values), rotates sessions when challenged, and outputs one JSON record per merchant, menu item, or review. Supports location-based listings, merchant-level crawling, menu-only and review-only extraction, keyword narrowing (dish/cuisine/store), optional enrichment with payment methods and review batches, and can return up to several hundred rows per run.\n\n## Use cases\n\n- Enumerate restaurants and grocery stores that deliver to a specific Brazilian delivery point (address, postal code, or coordinates).\n- Build merchant profiles with ratings, delivery fees, delivery windows, distance, categories, opening hours, tax identifier, and contact/chain information.\n- Extract full menu catalogs: sections, item names, descriptions, prices, promotional/original pricing, availability, images, and option indicators.\n- Collect recent customer reviews with ratings, comments and order references for sentiment or quality analysis.\n- Perform keyword searches across delivery listings to find dishes, cuisines or specific store names within a delivery zone.\n- Compare menu prices and promotions across multiple merchants for price monitoring and competitive analysis.\n- Enrich merchant data with payment methods and batched review collection for deeper profiling.",
+      "successRate": null,
+      "popularity": 1
+    },
+    {
       "id": "xyrelith-data~ikea-store-stock-scraper",
       "actorId": "FWWOgIFx6WlWgV37S",
       "title": "IKEA Store Locator & Shelf Stock Tracker",
@@ -73382,7 +73534,7 @@
       "url": "https://apify.com/dataspryva/opentable-and-resy-restaurant-search",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 0,
+        "totalRuns": 1,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -73435,7 +73587,7 @@
         },
         "isPPEPlatformUsagePaidByUser": true
       },
-      "readmeSummary": "## OpenTable & Resy Restaurant Search & Availability Query\n\nSearch and scrape restaurant directory data from OpenTable and Resy: perform broad city-and-cuisine searches, city- or cuisine-scoped discovery, or direct lookups by restaurant page URL; optionally append live Resy reservation availability for a specified date and party size. The Actor extracts unified restaurant metadata (cross-platform identifier, name, URL, primary cuisine, neighborhood, price label), location data (address, coordinates), ratings and review counts, descriptive content (descriptions, images, cover image), contact and hours information, pricing and features, recent review text and review summaries when detail pages are fetched, and Resy availability details (slot counts and times) when requested. Search can be scoped by country, price range, and minimum rating; outputs are structured per-venue records suitable for joining OpenTable and Resy results via a shared entity ID. The Actor reads public, unauthenticated directory data and can enrich hits by fetching venue detail pages to obtain reviews, hours, contact details and other rich metadata.\n\n## Use cases\n\n- Reservation apps — show restaurant details and real-time Resy availability for a chosen date.  \n- Dining guides and blogs — pull ratings, cuisine and neighborhood data to build city guides.  \n- Competitive research — compare price bands and ratings across restaurants in a market.  \n- Hospitality lead generation — identify restaurants by cuisine and city for outreach.  \n- Review aggregation — pull OpenTable review text and rating counts for a set of venues.",
+      "readmeSummary": "## OpenTable & Resy Restaurant Search & Availability\n\nA unified restaurant discovery and availability Actor that searches and aggregates public venue data from OpenTable and Resy into a normalized, keyword-rich dataset. It performs multi-mode lookups (market search, city/cuisine scans, direct venue resolution by URL/slug/id), walks paginated result sets to discover large numbers of venues, and can enrich search hits by fetching full venue detail pages. The Actor extracts structured venue metadata (names, addresses, neighborhoods, geo coordinates), editorial copy and descriptions, contact details and websites, ratings and review summaries, price bands and average spend, images and cover photos, hours and menus, external place identifiers (Google/Foursquare), social links and tags; when enabled for Resy it also extracts live reservation availability for a specified date and party size as structured slots and slot counts. Discovery can operate per-platform or combined with interleaved results, resolves slugs to profile pages via public endpoints, and emits only fields actually published by each source.\n\n## Use cases\n\n- Reservation monitoring — track Resy slots for a shortlist of venues and a chosen date.  \n- Dining guides — build city/cuisine guides from ratings, price bands, neighborhoods and editorial copy.  \n- Competitive pricing — compare price bands and average spend across a market.  \n- Restaurant lead lists — collect venues, contacts and websites by cuisine and city.  \n- Review intelligence — pull OpenTable review summaries and recent review text for a set of venues.",
       "successRate": null,
       "popularity": 1
     },
@@ -73531,7 +73683,7 @@
       "url": "https://apify.com/dataspryva/openverse-creative-commons-media-finder",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 0,
+        "totalRuns": 1,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -73584,7 +73736,7 @@
         },
         "isPPEPlatformUsagePaidByUser": true
       },
-      "readmeSummary": "## Openverse Creative Commons Media Finder\n\nSearches Openverse’s aggregated index of openly-licensed and public-domain images (sourced from Flickr, Wikimedia Commons, museum and cultural archives, and other open providers) to locate images by keyword and return structured, license-aware metadata. The Actor supports filtering by image category (photograph, illustration, digitized artwork), Creative Commons license variants (e.g., CC0, BY, BY-SA, PDM and other CC permutations) and source provider, and produces per-image metadata including a unique identifier, title/description, direct image and thumbnail links, the original hosting page, credited creator and creator profile link when available, license name/version and license URL, hosting platform and underlying collection, image dimensions, descriptive tags, category/classification, and a ready-to-use attribution string when provided. Outputs are optimized for tasks requiring license attribution, image provenance, and labeled image metadata.\n\n## Use cases\n\n- Content creators and bloggers finding images with clear reusable licensing for articles and media.  \n- Dataset builders assembling labeled image sets with embedded attribution and license metadata.  \n- Educators and researchers sourcing museum and archive imagery for presentations and papers.  \n- App and web developers populating placeholder or stock imagery while accounting for licensing.  \n- Design teams browsing illustrations and digitized artwork by category for mood boards.",
+      "readmeSummary": "## Openverse Creative Commons Media Finder\n\nA media discovery and extraction Actor that queries the Openverse public index to find openly licensed and public-domain images and audio (photographs, illustrations, digitized artwork, music, sound effects, podcasts, etc.). It performs keyword and field-restricted search, mixed image/audio search, exact-item lookup by UUID or link, related-media discovery, and source-catalog listing. Technical capabilities include multi-criteria filtering (licence/usage-rights, source, category, image size, aspect ratio, audio length, file format, mature-content), support for fetching metadata-rich records per item (creator, licence and plain-language licence label, attribution, direct media and page links, dimensions, file type/size, audio duration/bitrate/sample rate, thumbnails, genres and optional waveform peaks), and request-splitting across source/license/category slices with duplicate removal to extend retrieval beyond single-page depth. Outputs are item-level metadata rows for images, audio, related items, and source entries, with empty/absent values omitted and derived commercial-use and modification flags included.\n\n## Use cases\n\n- Build image or audio datasets with licences and attribution already attached.  \n- Find commercial-use or modification-friendly media without opening each source site.  \n- Collect museum and archive artwork for research, teaching, or presentations.  \n- Gather royalty-free music and sound effects for video or app prototypes.  \n- Audit which Openverse sources cover a topic and estimate catalogue sizes.",
       "successRate": null,
       "popularity": 1
     },
@@ -74138,7 +74290,7 @@
       "url": "https://apify.com/dataspryva/petco-pet-product-price-and-availability-tracker",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 0,
+        "totalRuns": 1,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -74191,7 +74343,7 @@
         },
         "isPPEPlatformUsagePaidByUser": true
       },
-      "readmeSummary": "## Petco Pet Product Price & Availability Tracker\n\nScrapes structured product data from Petco.com to support keyword-driven catalog search, browsing of 14 predefined pet categories, or enrichment of specific product page URLs. The Actor assembles detailed product records by parsing search/category listings and product detail pages: each record contains a product identifier and title, product page URL and main image, regular and sale pricing in USD, brand and Petco catalog taxonomy, average customer rating and review counts, stock/availability status, parsed size/weight and flavor attributes when present, product description, and capture metadata. Search and browse operations support pet-type filters and multiple sorting options and handle pagination to produce large result sets. Keywords: Petco, product scraping, price monitoring, availability tracking, catalog enrichment, category browsing, keyword search, product URL enrichment, pricing, sale price, brand, taxonomy, ratings, review counts, stock status, size parsing, flavor extraction, product description, image extraction, web scraping.\n\n## Use cases\n\n- Price monitoring: track price and sale-price changes for pet products over time.  \n- Competitor benchmarking: compare Petco catalog pricing against other pet retailers.  \n- Market research: analyze rating and review-count distribution by brand or category.  \n- Inventory checks: bulk-verify stock status for lists of products.  \n- Catalog enrichment: pull full product detail for product URLs collected elsewhere.",
+      "readmeSummary": "## Petco Pet Product Price & Availability Tracker\n\nA catalog scraping and enrichment Actor that extracts structured product rows from Petco.com for keyword search, category browsing, or resolving product URLs/IDs. It reads Petco's public product-discovery endpoint for fast listing, search and category data and can optionally launch a browser session to enrich rows with full product-page details and the first page of customer reviews. Output is per-product records containing product identifiers and related catalog IDs, product and brand names, canonical product URL and primary image, pricing details (regular/list, sale, current offer, subscription/repeat-delivery price, discount percentage, currency), average rating and review totals, online inventory and stock/availability status, fulfillment flags (repeat/subscribe, same-day, pickup, shipping, in-store), nested variant data (size/flavor variants with their own identifiers, price and image), taxonomy and category paths, product attributes (flavor, size, weight, intended pet types), collections/deal groups, descriptive text and record metadata. Optional detail enrichment adds variant SKUs and UPCs, ingredient lists and guaranteed analysis, feeding/usage directions, specification tables and highlights, physical dimensions and package type, warranty/warnings/consumer notices, online inventory quantities when exposed, availability breakdowns and diet/attribute flags. Optional review enrichment captures the first page of customer reviews with ratings, titles, text, author/date, photos and pros/cons, plus customer Q&A and the total review count. The Actor supports server-side filtering (pet type, brand, price range, rating, fulfillment) and multiple sort orders (best match, popularity, top rated, price, newest, alphabetical) to tailor queries and results.\n\n## Use cases\n\n- Price monitoring and automated diffing of current, sale and subscription/repeat-delivery prices  \n- Brand shelf tracking by filtering catalog rows by brand, category and availability to monitor SKUs  \n- Catalog enrichment by resolving product URLs/IDs and pulling variants, ingredients, specifications and dimensions  \n- Review and Q&A research by collecting recent customer reviews with ratings, photos and answer content  \n- Market research and assortment analysis comparing ratings, review volume, pricing and product mix across categories",
       "successRate": null,
       "popularity": 1
     },
@@ -74211,7 +74363,7 @@
       "url": "https://apify.com/dataspryva/petsmart-catalog-search-and-price-tracker",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 0,
+        "totalRuns": 1,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -74264,7 +74416,7 @@
         },
         "isPPEPlatformUsagePaidByUser": true
       },
-      "readmeSummary": "## PetSmart Catalog Search & Price Tracker\n\nAn actor that extracts structured product metadata from PetSmart.com for catalog search and price tracking: it performs keyword searches across the PetSmart catalog, browses category paths, and enriches specific product page URLs to produce per-product records containing retailer identifiers, product title and page link, product images, brand, current price in USD and pre-discount price when applicable, catalog category and category identifier, short product description, average customer rating and review count, variant attributes (such as size or flavor when present), resolved pet-type taxonomy (dog, cat, fish, bird, reptile, small-pet, farm-animal), availability/purchasability status, and subscription/auto-ship eligibility, along with a scrape timestamp and record type tag. The Actor parses listing and product pages to build normalized product profiles suitable for downstream analysis, tracking price/discount changes, and catalog enrichment; fields that are not present on a listing are omitted from that product's record.\n\n## Use cases\n\n- Price monitoring across categories to track price and discount changes over time  \n- Competitor benchmarking and pricing comparison versus other pet retailers  \n- Market research on ratings and review-count patterns by brand or pet type  \n- Catalog enrichment by pulling full product detail for lists of product URLs  \n- Inventory checks and bulk verification of stock status for product watchlists",
+      "readmeSummary": "## PetSmart Catalog Search & Price Tracker\n\nTurn PetSmart.com into a structured product feed: perform keyword search, browse categories by path or URL, or enrich from product page URLs/ids; apply filters for pet type (dog, cat, fish, bird, reptile, small-pet, farm-animal, horse), brands, price range, minimum rating and sale-only results, and sort by relevance, best-sellers, top-rated, newest or price. Extracts structured product data including product identifiers (IDs, SKUs, UPCs/GTINs), catalog metadata (names, brands, categories, image galleries, product URLs), pricing data (current and regular prices, discounts, per-size/variant price ladders, price ranges, currency), variant-level pricing and availability, content and ratings (descriptions, ingredients, guaranteed analysis/nutritional information, feeding guidelines, ratings and review counts, promotional text with validity), and fulfillment/availability metadata (online availability, in-store availability and store counts, pickup flags, subscription eligibility) along with timestamps and record metadata. Outputs clean JSON-style product records optimized for price tracking, catalog enrichment, competitive benchmarking and merchandising analysis.\n\n## Use cases\n\n- Price monitoring and tracking current vs regular prices and per-size pricing over time\n- Competitive benchmarking of PetSmart prices, ratings and promotions against other retailers\n- Catalog enrichment by adding identifiers, descriptions, ingredients and images to an internal catalog\n- Merchandising research to analyze brand share, rating patterns and promotion cadence by category\n- Bulk availability checks for online, in-store and pickup fulfillment status",
       "successRate": null,
       "popularity": 1
     },
@@ -74587,7 +74739,7 @@
       "url": "https://apify.com/dataspryva/preply-tutor-directory-and-rate-comparison",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 0,
+        "totalRuns": 1,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -74640,7 +74792,7 @@
         },
         "isPPEPlatformUsagePaidByUser": true
       },
-      "readmeSummary": "## Preply Tutor Directory & Rate Comparison\n\nSearch and fetch Preply tutor profiles to compare hourly rates, ratings, reviews and teaching experience across language tutors. The Actor provides two modes: a search mode that discovers tutors for a chosen language with filterable criteria (price range, minimum rating, native-speaker and professional status) and sort options (popularity, rating, review count, price), and a direct-fetch mode that retrieves individual tutor profiles by URL or ID. It scrapes live tutor directory and profile pages, retries blocked requests using a headless browser, and returns structured tutor profile data including identifiers, display names, bios/headlines, country, languages taught and languages spoken with proficiency where available, hourly rate and currency, average rating and review counts, lesson totals and active student counts, years of experience when present, profile and avatar/video links, professional/certified status, and scrape timestamp. The Actor is oriented toward large-scale retrieval and comparison workflows and can return thousands of tutor profiles in a single run.\n\n## Use cases\n\n- Price comparison — benchmark hourly rates for a language across many tutors  \n- Tutor discovery — shortlist tutors by rating, native-speaker status and other filters before booking  \n- Market research — analyze supply and pricing for tutors by language or subject  \n- Lead generation — build a dataset of tutors for outreach and partnership efforts  \n- Platform analysis — track changes in ratings, review counts and other profile metrics over time",
+      "readmeSummary": "## Preply Tutor Directory & Rate Comparison\n\nA data-extraction Actor that searches Preply's public tutor directory and fetches individual tutor profiles to enable rate comparison, tutor shortlisting and profile enrichment. It queries Preply’s JSON search endpoint to page directory results beyond HTML limits, supports replaying saved Preply search links, sorts and filters tutor listings by price, rating, popularity, reviews, native language, verified credentials, Super Tutor status, country of birth, availability windows, teaching styles and subject specialties, and can open profiles to collect enriched data. Output is per-tutor records containing directory-level data (hourly and trial rates, ratings and review counts, lessons taught, country and languages, badges and activity signals, headline/bio) and optional profile-level details (education, certificates, work history, availability and response time, rating breakdowns, student reviews and tutor replies, AI summaries and other profile metadata) suitable for pricing analysis, credential verification and review analysis. The Actor operates without Preply authentication by using public endpoints, handles paging via the JSON API to exceed typical listing limits, and automatically manages IP challenges.\n\n## Use cases\n\n- Rate benchmarking: compare lesson and trial prices for a subject, country or rating band.  \n- Tutor shortlisting: filter and shortlist tutors by native speaker status, credentials, availability and rating.  \n- Market research: track tutor supply, demand signals and pricing across subjects and regions.  \n- Credential checks: read verified education entries, certificates and work history from tutor profiles.  \n- Review analysis: extract student review text and tutor replies for quality, sentiment and trend analysis.",
       "successRate": null,
       "popularity": 1
     },
@@ -79567,6 +79719,87 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## Universal Job Index: 78 ATS & Job Board Monitor\n\nA job-aggregation and monitoring Actor that builds a single searchable index of public vacancies by detecting and reading career platforms and job boards without logins, cookies, or API keys; it normalizes postings into a unified schema, groups identical roles across sources, fingerprints content to detect changes, and maintains a persistent index and append-only change log. Technical capabilities include broad platform detection (78 platform fingerprints), native structured-feed parsing for verified platforms, URL-mode extraction via schema.org JSON-LD and embedded application state, per-source fetch summaries with status/attempts/errors, conservative deduplication across sources with links to alternate listings, and configurable output views for all open records, new records, changed records, or closed records. The Actor emits unified job records containing identity and role metadata, location and workplace/employment terms, salary and date information, descriptive text/HTML when present, application and source links, deduplication grouping and alternate-source references, plus per-source diagnostics and a change history.\n\n## Use cases\n\n- Build a single, searchable job index that aggregates postings from multiple ATS and job-board sources.\n- Monitor and track new, changed, or closed job postings across scheduled runs with change fingerprinting and timestamps.\n- Aggregate and deduplicate the same role posted on multiple sources while preserving alternate source links.\n- Extract structured job metadata (title/company/department, locations, workplace type, employment type, seniority, salary ranges, posting/updated dates, descriptions, apply links) for analytics or downstream processing.\n- Scan company career pages, tenant ATS boards, and job-board engines via direct URLs or platform/board identifiers.\n- Parse native structured feeds where available and fall back to schema.org JSON-LD or embedded application state for platforms without public feeds.\n- Filter and target results by keyword, company/domain, location text, remote/hybrid/on-site, employment type, department/team, posting age, and presence of salary information.\n- Obtain per-source diagnostics and summaries (fetch status, counts of found/new/changed/closed jobs, attempt counts, and fetch errors) for source-level monitoring and troubleshooting.\n- Verify coverage for specific ATS/job-board platforms, including native structured-feed support for a set of verified platforms.",
+      "successRate": null,
+      "popularity": 1
+    },
+    {
+      "id": "vexaloom-labs~untappd-beer-style-and-brewery-rating-lookup",
+      "actorId": "oDLV2ohxH1czb5Urr",
+      "title": "Untappd Beer Style & Brewery Rating Lookup",
+      "description": "Search Untappd beers or breweries, browse the top-rated beer chart by style and country, or look up full beer or brewery detail by ID: style, ABV, IBU, rating, and location.",
+      "categories": [
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "BUILD_FEEDS_AND_DIRECTORIES",
+        "MAPS_AND_LOCAL_BUSINESSES",
+        "REVIEW_SITES",
+        "SOCIAL_MEDIA",
+        "COMPANY_DATA",
+        "CONTACT_DETAILS",
+        "PLACES",
+        "PRODUCTS",
+        "PROFILES",
+        "REVIEWS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/n9eE1W3uJdIsXLwNyhdIHfu0Kpx-tp3hCvTkcEx7BMo/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3Itb0RMVjJvaHhIMWN6YjVVcnItbmZiQWpZOWQ4aS1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/vexaloom-labs/untappd-beer-style-and-brewery-rating-lookup",
+      "stats": {
+        "totalUsers": 1,
+        "totalRuns": 0,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## Untappd Beer Style & Brewery Rating Lookup\n\nThis Actor reads Untappd's public catalog to extract beer and brewery data for search, chart browsing, and direct lookups. It performs name/keyword search, browses style- and country-scoped top-rated beer charts, and resolves individual beers or breweries by numeric ID, vanity slug, or URL. It supports result filtering by minimum aggregate rating, ABV range, and style-name substring, and it omits any fields the source did not publish. Output is structured, keyword-rich records: beer records include identifiers and names, brewery metadata, Untappd style taxonomy, textual descriptions, ABV and IBU values, aggregate rating (0–5) and underlying rating counts, label image links, sample review metadata (author, text, rating, date) for detailed lookups, source page links, record type, and scrape timestamps; brewery records include identifiers and names, brewery type and country, address and location details, descriptive text, website and social links, parent-company info, aggregate rating, check-in and visitor activity counters, logo links, record type, and scrape timestamps.\n\n## Use cases\n\n- Beer-discovery apps powering \"find a beer\" search with community ratings  \n- Craft-beer market researchers tracking top-ranked styles and ABV ranges by country  \n- Brewery directory sites populating listings with location, type, and social links  \n- Bars and bottle shops enriching tap or shelf lists with ratings and descriptions  \n- Recommendation tools feeding style, rating, and ABV into beer-matching algorithms",
       "successRate": null,
       "popularity": 1
     },
