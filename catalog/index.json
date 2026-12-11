@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T19:50:32.527Z",
+  "generatedAt": "2026-12-11T02:50:30.316Z",
   "orgCount": 5,
-  "actorCount": 1048,
+  "actorCount": 1052,
   "actors": [
     {
       "id": "vexaloom-labs~linkedin-people-search-by-name-with-company",
@@ -1651,8 +1651,8 @@
       "pictureUrl": "https://images.apifyusercontent.com/Z9AR88kWgIcJLbA8Xvj078DPLOrcdCsrkG_t22fAW70/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20venE4bEticEx6VGpHRGF5UEMtYWN0b3ItZm5IQkxxTWtHYWQ1VXVzclktWmxiM09HUTZudS1sb2dvLnBuZw.webp",
       "url": "https://apify.com/dataspryva/twitter-x-media-downloader",
       "stats": {
-        "totalUsers": 34,
-        "totalRuns": 81,
+        "totalUsers": 36,
+        "totalRuns": 82,
         "totalUsers7Days": 0,
         "totalUsers30Days": 2,
         "totalUsers90Days": 3,
@@ -1707,7 +1707,7 @@
       },
       "readmeSummary": "## Twitter (X) Media Downloader\n\nA media scraper and downloader for Twitter/X that collects public post media without an account, cookies, or a browser. The Actor accepts post links or profile identifiers and returns downloadable media files and rich post/profile metadata: videos (multiple available MP4 quality variants including best/2160p/1080p/720p/480p), photos (original/large/medium/small), animated GIFs (MP4), audio tracks extracted from video (M4A or MP3), and poster/thumbnail images. It operates in single-post and profile-scan modes with de-duplication across modes, can include media from quoted posts, applies profile-level filters (minimum likes, minimum reposts, verified-only), and attaches author and post context such as timestamps, engagement counts, hashtags, mentions and links. Technically, the Actor merges data from X public endpoints and an FxTwitter mirror, falls back to X status pages and oEmbed when needed, prefers X CDN direct media URLs with a yt-dlp fallback for difficult files, streams and validates files, reports download status per item, and exposes quality and format variants alongside metadata for each collected media item.\n\n## Use cases\n\n- Download media from one or more specific Tweet/X post links, obtaining video/photo/GIF files and poster thumbnails.\n- Bulk-scan a profile’s media timeline page-by-page to collect media across many posts.\n- Retrieve all available video quality variants or target a specific video quality (e.g., 1080p, 720p, 2160p).\n- Extract audio tracks from videos as M4A or MP3 audio-only files.\n- Include media contained in quoted posts and mark quoted-post media separately.\n- Filter profile scans by minimum likes, minimum reposts, and verified authors only.\n- Save poster/thumbnail images and attach image descriptions (alt text) when present.\n- Produce explicit status entries for deleted, protected, media-less, or rate-limited targets to aid auditing and error handling.",
       "successRate": null,
-      "popularity": 234
+      "popularity": 236
     },
     {
       "id": "vexaloom-labs~fiverr-gig-and-seller-sitemap-directory-scraper",
@@ -2994,6 +2994,82 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## Google Maps Related Place & Competitor Finder\n\nFinds and enumerates places that Google Maps treats as related to a source place (or that share the same category near the source coordinates). The Actor reads Google's related-place carousel when present and supplements or replaces it with same-category nearby searches anchored at the source coordinates; it applies filtering (rating, review count, distance, category), deduplication of identities, and sorting (recommended order, rating, reviews, distance). It resolves canonical and legacy place identities and can optionally enrich each related place by looking up its own Google place page to attach additional identity fields, contact details, categories, plus codes, photo counts, images, and coordinates. The output is a structured set of related-place records that include provenance (whether the place came from Google’s carousel or from a same-category nearby search), ranking and ordering, identity and contact information, straight-line distance from the source, visible carousel attributes (price, description, badge distance, images) when present, and source context for each related place. Core keywords: Google Maps, related-place carousel, same-category nearby search, category fallback, place identity resolution, canonical Place ID, legacy feature ID, CID, KG MID, enrichment, filtering, sorting, deduplication, distance meters, coordinates, images, rating, reviews, photo count, plus code.\n\n## Use cases\n\n- Local SEO and competitive analysis — compare places Google associates with a listing or competitors around a pin.  \n- Market and category research — expand seed businesses into a wider set of nearby places in the same category.  \n- Lead and partner discovery — collect contacts, websites, ratings, and locations for businesses around a target area.  \n- Data enrichment — attach canonical place identities, categories, coordinates, and other metadata to an existing list of businesses.  \n- Recommendation feeds — build \"places like this\" lists using Google’s related-place signal plus a transparent same-category fallback.",
+      "successRate": null,
+      "popularity": 203
+    },
+    {
+      "id": "vexaloom-labs~google-maps-route-and-distance-matrix-scraper",
+      "actorId": "nsNiNL5MalNOLsSyK",
+      "title": "Google Maps Route & Distance Matrix Scraper",
+      "description": "Get driving, walking, bicycling or transit routes between two locations - distance, duration, traffic and turn-by-turn steps - or build a travel-time matrix across many origins and destinations in one run.",
+      "categories": [
+        "DEVELOPER_TOOLS",
+        "TRANSFORM_AND_PROCESS_DATA",
+        "VALIDATE_AND_RESOLVE_IDENTIFIERS",
+        "MAPS_AND_LOCAL_BUSINESSES",
+        "GOOGLE",
+        "GOOGLE_MAPS",
+        "PLACES",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/AmjQznOh1z8t8bH3TjCiSs1zYaplF0M4CfiL4FDozOk/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3ItbnNOaU5MNU1hbE5PTHNTeUstTW5CbFUzbHBqTS1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/vexaloom-labs/google-maps-route-and-distance-matrix-scraper",
+      "stats": {
+        "totalUsers": 3,
+        "totalRuns": 30,
+        "totalUsers7Days": 2,
+        "totalUsers30Days": 2,
+        "totalUsers90Days": 2,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## Google Maps Route & Distance Matrix Scraper\n\nA scraper that extracts structured Google Maps directions and travel-time matrices as rich route data: route alternatives, multi-stop trips with waypoints, turn-by-turn steps and route geometry, live and typical traffic metrics, transit lines and fares, Street View pano previews, and full origin×destination travel-time matrices. Operates in route, matrix and directions-URL modes (including short share links) and supports driving, walking, bicycling and public transit; it reads the same public directions data Google Maps serves to a browser without requiring an API key, login or cookie. Technical capabilities include resolving place names/addresses/coordinates and place identifiers, returning per-route metadata (distance and multiple duration metrics, traffic ranges and levels), providing per-step instructions, maneuvers and coordinates, assembling route geometry and legs for multi-stop trips, extracting transit segments (line, vehicle, headsign, stops, times, agency and published fares), handling future departure-time planning using the origin’s local time, applying avoidances (tolls/highways/ferries) when possible, localizing instructions and units, and producing one record per route alternative or one row per origin–destination pair for matrices.\n\n## Use cases\n\n- Fleet dispatch and delivery-route planning  \n- Commute and relocation travel-time comparisons across modes (driving, walking, cycling, transit)  \n- Travel-time matrices for store, warehouse or service-area analysis  \n- Itinerary planning for multi-stop road trips with waypoint-aware routing  \n- Transit schedule, segment and fare research",
       "successRate": null,
       "popularity": 203
     },
@@ -6607,7 +6683,7 @@
       "url": "https://apify.com/dataspryva/snapchat-highlight-and-story-media-downloader",
       "stats": {
         "totalUsers": 2,
-        "totalRuns": 28,
+        "totalRuns": 32,
         "totalUsers7Days": 2,
         "totalUsers30Days": 2,
         "totalUsers90Days": 2,
@@ -21854,82 +21930,6 @@
       "popularity": 102
     },
     {
-      "id": "vexaloom-labs~google-maps-route-and-distance-matrix-scraper",
-      "actorId": "nsNiNL5MalNOLsSyK",
-      "title": "Google Maps Route & Distance Matrix Scraper",
-      "description": "Get driving, walking, bicycling or transit routes between two locations - distance, duration, traffic and turn-by-turn steps - or build a travel-time matrix across many origins and destinations in one run.",
-      "categories": [
-        "DEVELOPER_TOOLS",
-        "TRANSFORM_AND_PROCESS_DATA",
-        "VALIDATE_AND_RESOLVE_IDENTIFIERS",
-        "MAPS_AND_LOCAL_BUSINESSES",
-        "GOOGLE",
-        "GOOGLE_MAPS",
-        "PLACES",
-        "RUN"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/AmjQznOh1z8t8bH3TjCiSs1zYaplF0M4CfiL4FDozOk/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3ItbnNOaU5MNU1hbE5PTHNTeUstTW5CbFUzbHBqTS1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/vexaloom-labs/google-maps-route-and-distance-matrix-scraper",
-      "stats": {
-        "totalUsers": 2,
-        "totalRuns": 22,
-        "totalUsers7Days": 1,
-        "totalUsers30Days": 1,
-        "totalUsers90Days": 1,
-        "actorReviewRating": 0,
-        "actorReviewCount": 0
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "isPPEPlatformUsagePaidByUser": true
-      },
-      "readmeSummary": "## Google Maps Route & Distance Matrix Scraper\n\nA scraper that extracts structured Google Maps directions and travel-time matrices as rich route data: route alternatives, multi-stop trips with waypoints, turn-by-turn steps and route geometry, live and typical traffic metrics, transit lines and fares, Street View pano previews, and full origin×destination travel-time matrices. Operates in route, matrix and directions-URL modes (including short share links) and supports driving, walking, bicycling and public transit; it reads the same public directions data Google Maps serves to a browser without requiring an API key, login or cookie. Technical capabilities include resolving place names/addresses/coordinates and place identifiers, returning per-route metadata (distance and multiple duration metrics, traffic ranges and levels), providing per-step instructions, maneuvers and coordinates, assembling route geometry and legs for multi-stop trips, extracting transit segments (line, vehicle, headsign, stops, times, agency and published fares), handling future departure-time planning using the origin’s local time, applying avoidances (tolls/highways/ferries) when possible, localizing instructions and units, and producing one record per route alternative or one row per origin–destination pair for matrices.\n\n## Use cases\n\n- Fleet dispatch and delivery-route planning  \n- Commute and relocation travel-time comparisons across modes (driving, walking, cycling, transit)  \n- Travel-time matrices for store, warehouse or service-area analysis  \n- Itinerary planning for multi-stop road trips with waypoint-aware routing  \n- Transit schedule, segment and fare research",
-      "successRate": null,
-      "popularity": 102
-    },
-    {
       "id": "crawlyth-forge~google-maps-sponsored-listings",
       "actorId": "wfa27Zu9uWKI5CDhV",
       "title": "Google Maps Sponsored Listings & Local Ads Tracker",
@@ -30096,6 +30096,79 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## NCAA Stats & Scores\n\nAn Apify Actor that scrapes public NCAA.com statistics, rankings, standings, school directory, schedules, game details, brackets, and championship history for 14 college sports and multiple divisions; it ingests NCAA.com pages and the official scoreboard/championship feeds (including the NCAA.com bracket GraphQL route) and returns structured records containing team and player identification, every stat column the source publishes, leaderboard ranks, poll columns and points, conference and overall records, schedule and score metadata, bracket rounds/regions/seeds/scores, game-level details (venue, linescores, box-score blocks, play-by-play events when published), and metadata about source pages and timestamps. Technical capabilities include multi-mode extraction for team and individual leaderboards, polls, standings, school listings, schedules (single-day windows and full team season scans), official championship brackets, per-game detail with optional box score and play-by-play blocks, optional enrichment of schedule rows with venue/linescore/availability flags, per-run filters for team/player/rank range/minimum games/conference/final-only, automatic capture of every column shown on the source page with numeric parsing, omission of empty fields, and a built-in catalog of valid sport/division/category/poll/conference options.\n\n## Use cases\n\n- Sports media and content sites — auto-publish weekly leaderboard, poll, and standings roundups\n- Fantasy sports and betting research — track team and player statistical trends over time\n- Recruiting and scouting — search player leaderboards by name, team, class year, or position\n- Sports analytics — build historical datasets from leaderboards, polls, and championship results\n- Fan dashboards — power live score, schedule, and conference-standings widgets\n- Academic research — compare competitive trends across NCAA divisions and sports",
+      "successRate": null,
+      "popularity": 102
+    },
+    {
+      "id": "dataspryva~new-balance-footwear-and-apparel-catalog-extractor",
+      "actorId": "RkxwbckHnNFsuOSu6",
+      "title": "New Balance Footwear & Apparel Catalog Extractor",
+      "description": "Search, browse, or fetch New Balance footwear and apparel products with price, available colors and sizes, stock status, images, and category breadcrumb.",
+      "categories": [
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "TRACK_PRODUCTS_AND_PRICES",
+        "ECOMMERCE",
+        "PRODUCTS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/MO3gCXtIwM_9kiEndAZpASFOT9Lj54uvmpu8njDREzo/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20venE4bEticEx6VGpHRGF5UEMtYWN0b3ItUmt4d2Jja0huTkZzdU9TdTYtRE9HV0dIb2dZaS1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/dataspryva/new-balance-footwear-and-apparel-catalog-extractor",
+      "stats": {
+        "totalUsers": 2,
+        "totalRuns": 3,
+        "totalUsers7Days": 1,
+        "totalUsers30Days": 1,
+        "totalUsers90Days": 1,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## New Balance Footwear & Apparel Catalog Extractor\n\nA catalog extraction Actor that pulls structured product data from New Balance's US storefront: it can search by keywords or style number, browse department categories or the entire catalog, and resolve exact products from URLs, master IDs, or style codes. The Actor queries the storefront search index and the product QuickView fragment (cookieless) to collect stable identifiers, merchandising metadata, taxonomy/breadcrumbs, descriptive text, technical attributes (materials, closure, cushioning, heel-to-toe drop, cleat type, silhouette/series), colourway listings and images, width options, size listings and per-size availability (for the default width), and pricing details including current, retail/list, sale pricing and discount percentages. It supports filters for gender, product class, activity, price range, markdown threshold, sale/stock status and release date, can emit one row per model or per colourway, fetch live QuickView overrides for price and availability, partition large result sets, retry on rate limits and fall back to a datacenter proxy when needed.\n\n## Use cases\n\n- Price and promotion monitoring — detect markdowns, retail price changes and sale status over time  \n- Size-restock alerts — monitor which sizes are in stock or out of stock for specific styles  \n- Catalog feeds — extract the full storefront catalog with stable IDs, category hierarchy, images and pricing  \n- Assortment research — compare colourway counts, width options, materials and activity classifications across departments  \n- New-release tracking — identify recently released styles and surface newest inventory  \n- Store checks — validate availability and buyability for a list of product URLs",
       "successRate": null,
       "popularity": 102
     },
@@ -47481,6 +47554,87 @@
       "popularity": 102
     },
     {
+      "id": "crawlyth-forge~amazon-live-scraper",
+      "actorId": "rtiEnefryPwa4i8op",
+      "title": "Amazon Live Shoppable Stream & Creator Tracker",
+      "description": "Track Amazon Live shoppable livestreams and their creators across supported marketplaces. Collect live, upcoming and replay streams with timing, thumbnails, creator profiles, categories and every featured product: ASIN, title, price, list price, deal badge, rating and review count.",
+      "categories": [
+        "GENERATE_LEADS",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_PRODUCTS_AND_PRICES",
+        "INFLUENCER_AND_CREATOR_OUTREACH",
+        "TRACK_COMPETITORS",
+        "DISCOVER_AND_PROFILE_CREATORS",
+        "ECOMMERCE",
+        "AMAZON",
+        "PRODUCTS",
+        "PROFILES",
+        "REVIEWS",
+        "VIDEOS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/xPI3kzue0KOgarsLixSQbnaqfzM483eAvWQ6DzeyV6Q/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vNEJpY0pOZm1rOHVFZTNHdFQtYWN0b3ItcnRpRW5lZnJ5UHdhNGk4b3AtaEVuOEU0RjZIai1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/crawlyth-forge/amazon-live-scraper",
+      "stats": {
+        "totalUsers": 1,
+        "totalRuns": 11,
+        "totalUsers7Days": 1,
+        "totalUsers30Days": 1,
+        "totalUsers90Days": 1,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## Amazon Live Shoppable Stream & Creator Tracker\n\nA scraping and extraction Actor for Amazon Live shoppable livestreams that collects stream metadata, creator profiles and featured product data into an analysis-ready dataset. It discovers and resolves live, upcoming and replay broadcasts from the main feed, category channels, creator pages or exact stream links; extracts stream-level metadata (broadcast ID and canonical URL, title, status, category and marketplace, schedule timestamps, finished duration or live elapsed time, thumbnails, playback and caption URLs, live viewer counts when shown); captures creator intelligence (channel identifier, profile URL, avatar, creator type such as brand or influencer, recent stream count and latest stream info); and harvests shoppable product carousels with product identifiers (ASIN), titles, images, pricing and list prices, deal badges and timing, ratings and review counts, product URLs and carousel order, including product timing events when published. Operates across multiple Amazon marketplaces with configurable discovery modes (feed browsing, creator discovery, creator stream listing, exact stream resolution), supports optional product enrichment from public product pages, and provides filters for status, date window, creator type, minimum duration and title keywords. The Actor reads Amazon Live public pages using an anonymous session without requiring authentication, and returns structured, per-stream, per-product and per-creator records suitable for influencer research, live-commerce monitoring and product tracking.\n\n## Use cases\n\n- Influencer and creator teams: discover creators producing Amazon Live content, review recent stream history and featured products.  \n- Brand and agency analytics: monitor live and replay shows in a category, track competitors’ sponsored streams and compare featured-product mixes.  \n- Live-commerce benchmarking: measure stream frequency, duration and product cadence across brands and influencers.  \n- Affiliate and retail media research: collect ASINs, deals and prices from shoppable streams for campaign and assortment analysis.  \n- Product trend tracking: identify products demoed during events (e.g., Prime Day, Black Friday).  \n- Creator CRM enrichment: attach channel profiles, avatars and latest stream details to an existing creator database.",
+      "successRate": null,
+      "popularity": 101
+    },
+    {
       "id": "dataspryva~apartments-com-rental-listing-and-floor-plan",
       "actorId": "uECeNxejUQFA2OJXF",
       "title": "Apartments.com Rental Listing & Floor Plan Scraper",
@@ -53028,87 +53182,6 @@
       "popularity": 1
     },
     {
-      "id": "crawlyth-forge~amazon-live-scraper",
-      "actorId": "rtiEnefryPwa4i8op",
-      "title": "Amazon Live Shoppable Stream & Creator Tracker",
-      "description": "Track Amazon Live shoppable livestreams and their creators across supported marketplaces. Collect live, upcoming and replay streams with timing, thumbnails, creator profiles, categories and every featured product: ASIN, title, price, list price, deal badge, rating and review count.",
-      "categories": [
-        "GENERATE_LEADS",
-        "RESEARCH_MARKETS_AND_COMPETITORS",
-        "TRACK_PRODUCTS_AND_PRICES",
-        "INFLUENCER_AND_CREATOR_OUTREACH",
-        "TRACK_COMPETITORS",
-        "DISCOVER_AND_PROFILE_CREATORS",
-        "ECOMMERCE",
-        "AMAZON",
-        "PRODUCTS",
-        "PROFILES",
-        "REVIEWS",
-        "VIDEOS",
-        "RUN"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/xPI3kzue0KOgarsLixSQbnaqfzM483eAvWQ6DzeyV6Q/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vNEJpY0pOZm1rOHVFZTNHdFQtYWN0b3ItcnRpRW5lZnJ5UHdhNGk4b3AtaEVuOEU0RjZIai1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/crawlyth-forge/amazon-live-scraper",
-      "stats": {
-        "totalUsers": 1,
-        "totalRuns": 10,
-        "totalUsers7Days": 0,
-        "totalUsers30Days": 0,
-        "totalUsers90Days": 0,
-        "actorReviewRating": 0,
-        "actorReviewCount": 0
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "isPPEPlatformUsagePaidByUser": true
-      },
-      "readmeSummary": "## Amazon Live Shoppable Stream & Creator Tracker\n\nA scraping and extraction Actor for Amazon Live shoppable livestreams that collects stream metadata, creator profiles and featured product data into an analysis-ready dataset. It discovers and resolves live, upcoming and replay broadcasts from the main feed, category channels, creator pages or exact stream links; extracts stream-level metadata (broadcast ID and canonical URL, title, status, category and marketplace, schedule timestamps, finished duration or live elapsed time, thumbnails, playback and caption URLs, live viewer counts when shown); captures creator intelligence (channel identifier, profile URL, avatar, creator type such as brand or influencer, recent stream count and latest stream info); and harvests shoppable product carousels with product identifiers (ASIN), titles, images, pricing and list prices, deal badges and timing, ratings and review counts, product URLs and carousel order, including product timing events when published. Operates across multiple Amazon marketplaces with configurable discovery modes (feed browsing, creator discovery, creator stream listing, exact stream resolution), supports optional product enrichment from public product pages, and provides filters for status, date window, creator type, minimum duration and title keywords. The Actor reads Amazon Live public pages using an anonymous session without requiring authentication, and returns structured, per-stream, per-product and per-creator records suitable for influencer research, live-commerce monitoring and product tracking.\n\n## Use cases\n\n- Influencer and creator teams: discover creators producing Amazon Live content, review recent stream history and featured products.  \n- Brand and agency analytics: monitor live and replay shows in a category, track competitors’ sponsored streams and compare featured-product mixes.  \n- Live-commerce benchmarking: measure stream frequency, duration and product cadence across brands and influencers.  \n- Affiliate and retail media research: collect ASINs, deals and prices from shoppable streams for campaign and assortment analysis.  \n- Product trend tracking: identify products demoed during events (e.g., Prime Day, Black Friday).  \n- Creator CRM enrichment: attach channel profiles, avatars and latest stream details to an existing creator database.",
-      "successRate": null,
-      "popularity": 1
-    },
-    {
       "id": "xyrelith-data~amazon-service-provider-directory",
       "actorId": "eANsKwxdheV4SMVa4",
       "title": "Amazon Service Provider & Ads Partner Directory — Agency Leads",
@@ -58634,7 +58707,7 @@
       "url": "https://apify.com/vexaloom-labs/crates-io-rust-package-explorer-deps-owners",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 0,
+        "totalRuns": 1,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -58687,7 +58760,7 @@
         },
         "isPPEPlatformUsagePaidByUser": true
       },
-      "readmeSummary": "## crates.io Rust Package Explorer\n\nSearches and browses the crates.io registry to extract crate metadata and ecosystem relationships for dependency analysis and research. The Actor performs free-text and exact-name lookups, category- and tag-based browsing, user-package listing, and reverse-dependency enumeration; it supports sorting (relevance, alphabetical, recent updates, recent downloads, total downloads, newest) and range/subset filtering (download ranges, version-count ranges, recency, and substring filters). For each crate it returns rich metadata: identity and description, project links (homepage, docs, repository), download metrics (all-time and recent/90-day), version pointers and counts, yanked status, categories and keyword tags, badges and upstream sub-resource links, timestamps, and optional expanded data. Optional per-version history includes license and artifact metadata, publish timestamps, Rust toolchain indicators, checksums, binaries/features and publisher info, and download URLs. Optional owner data includes users and teams. In reverse-dependency mode the Actor emits records describing consumer crates that depend on a given source crate, including the consumer version’s metadata and dependency requirement details. Empty/absent fields are omitted rather than written as null.\n\n## Use cases\n\n- Dependency research: audit every crate that depends on a library before changing its public API.  \n- Ecosystem surveys: identify top crates in a category (e.g., wasm, database, cryptography) by download activity.  \n- Maintainer tracking: list all crates published by a specific crates.io user.  \n- Supply-chain review: fetch owners/maintainers and version history for crates under consideration as dependencies.  \n- Trend watching: surface actively growing crates by recent downloads or recent updates.",
+      "readmeSummary": "## crates.io Rust Package Explorer: Deps, Owners & Versions\n\nA data-extraction Actor that reads the crates.io public API and converts the Rust crate registry into structured rows for analysis: crate metadata, version history, direct and reverse dependency edges, owner teams and user profiles, and trailing-90-day download trends including daily series. Operates in multiple modes for free-text registry search, exact crate lookup, category and keyword enumeration, per-user crate listings and profiles, direct-dependency and reverse-dependency enumeration, and stateful version watching to emit newly published versions since a prior run. Technical capabilities include cursor-based pagination, paced requests with rate-limit retry handling, omission of empty values, optional per-crate expansion (version lists, ownership data, category/keyword/taxonomy, per-version metadata), per-version metadata extraction (downloads, yanked status, license, package size, publish date, minimum Rust version, edition, checksums, library/binary names, features, publisher and download URL), flat dependency-edge emission with requirement/kind/optional/default-feature/feature/target details, enrichment of reverse-dependency rows with consumer version metadata and download counts, and persistent keyed state for scheduled version-watch workflows.\n\n## Use cases\n\n- Dependency audits — see what a version requires and what depends on it before an upgrade.\n- Ecosystem surveys — rank crates by downloads in a category, or watch 90-day trends.\n- Supply-chain review — pull owners, MSRV, edition, licence and full version history.\n- Maintainer tracking — list a user's crates and profile in one run.\n- Discovery — browse the whole registry by newest, most downloaded or recently updated.",
       "successRate": null,
       "popularity": 1
     },
@@ -58800,7 +58873,7 @@
       "url": "https://apify.com/vexaloom-labs/crt-sh-certificate-log-subdomain-and-identity",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 0,
+        "totalRuns": 1,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -58853,7 +58926,7 @@
         },
         "isPPEPlatformUsagePaidByUser": true
       },
-      "readmeSummary": "## crt.sh Certificate Log Subdomain & Identity Finder\n\nThis Actor queries crt.sh's Certificate Transparency logs to discover and extract SSL/TLS certificate data and hostnames for security, monitoring, and intelligence tasks. It performs domain-focused certificate inventory (collecting certificate metadata such as issuer, validity window, serial numbers, common name and Subject Alternative Names, and CT log timestamps), subdomain enumeration by extracting and normalizing unique hostnames from certificate CN/SAN entries (wildcards stripped, deduped, sorted), and identity-based searches that locate certificates matching organization names or email addresses. The Actor talks to crt.sh over HTTPS, parses CT log entries, omits empty fields, timestamps each record, and emits structured certificate metadata and distilled subdomain records useful for attack-surface mapping, certificate inventory, expiry auditing, brand/phishing monitoring, asset discovery, and threat intelligence.\n\n## Use cases\n\n- Enumerate an organization's subdomains from Certificate Transparency logs for security assessments and bug-bounty reconnaissance\n- Build a certificate inventory and monitor all certificates ever issued for a domain to detect rogue or forgotten certificates\n- Audit certificate expiry dates across an estate to identify certificates approaching expiration\n- Monitor brand or phishing risks by searching for look-alike certificates issued for a brand (organization name or email)\n- Feed discovered hosts into asset discovery or vulnerability-scanning workflows\n- Correlate issuers, serial numbers, and SAN patterns for threat intelligence and incident investigation",
+      "readmeSummary": "## crt.sh Certificate Log Subdomain & Identity Finder\n\nQueries Certificate Transparency logs via crt.sh to build certificate inventories, enumerate subdomains, and find certificates matching organization names or e-mail identities. Operates in three modes (domain-based certificate enumeration, identity-based certificate search, and subdomain-only aggregation) and supports batch queries of multiple targets. Produces certificate-level records (CT log entry identifiers and URLs, issuer distinguished names and parsed issuer organization/country, serial numbers, Common Name and deduplicated SAN lists, SAN counts, validity windows and issuance/expiry timestamps, and certificate lifecycle metadata), and aggregated host records (unique host names with first/last-seen timestamps, certificate counts, issuer organization aggregates, wildcard coverage signals, and latest certificate expiry). Technical features include deduplication of (pre)certificate pairs, sorting and expiry-window filtering, optional PEM retrieval with cryptographic fingerprints computed from DER (SHA-256 and SHA-1), and timestamped, typed output suitable for inventory, reconnaissance, and correlation workflows.\n\n## Use cases\n\n- Attack-surface mapping — enumerate an organization's subdomains from CT logs for security assessments and bug-bounty recon.\n- Certificate inventory and monitoring — track issuance history, spot rogue or forgotten certificates, and audit expiry dates.\n- Brand and phishing monitoring — search by identity to find look-alike certificates issued for an organization or e-mail domain.\n- Asset discovery — discover hosts for follow-up in DNS, vulnerability scanning, or configuration management databases.\n- Threat intelligence — correlate issuers, serial numbers, SAN patterns, and certificate fingerprints across targets.",
       "successRate": null,
       "popularity": 1
     },
@@ -59030,7 +59103,7 @@
       "url": "https://apify.com/vexaloom-labs/cryptocompare-coin-rankings-ohlcv-and-exchange",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 0,
+        "totalRuns": 1,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -59083,7 +59156,7 @@
         },
         "isPPEPlatformUsagePaidByUser": true
       },
-      "readmeSummary": "## CryptoCompare Coin Rankings, OHLCV & Exchange Grades\n\nThis Actor extracts market, price, historical and exchange-quality data from CryptoCompare to produce coin rankings, time-series OHLCV candles, graded exchange listings, and live price lookups. It can return ranked lists of coins by market capitalization or 24‑hour trading volume with associated price, volume, market cap, supply metrics, consensus algorithm, launch date and last-trade venue metadata; fetch up to 2,000 daily OHLCV candles per coin (open/high/low/close and volume); list exchanges with CryptoCompare’s letter-grade and numerical score; and provide live prices for specified coin symbols. Quote currencies supported include USD, EUR, GBP, BTC and ETH. Output consists of structured records for coin metadata and rankings, daily candle time-series, exchange grade/score entries, and live price records with quote currency and timestamps; data is read from CryptoCompare’s public data feeds.\n\n## Use cases\n\n- Market screening — rank coins by market cap or 24h volume to spot movers.  \n- Portfolio backtesting — pull daily OHLCV history for holdings over a custom window.  \n- Exchange due diligence — compare exchanges by CryptoCompare’s grade and score before choosing where to trade.  \n- Price dashboards — refresh live prices for a fixed watchlist of coins in a preferred quote currency.",
+      "readmeSummary": "## CryptoCompare Coin Rankings, OHLCV & Exchange Trust Scores\n\nThis Actor collects cryptocurrency market and metadata from public, keyless sources to provide coin rankings, historical OHLCV candles, exchange trust and adjusted-volume rankings, exchange trading-pair listings, full coin profiles and global market statistics quoted in 20+ currencies. It produces ranked coin lists (up to 2,000 coins) based on market-cap, volume or price-change metrics; retrieves daily, 4-hour and hourly OHLCV candles from public exchange APIs (Binance, Coinbase, Bybit, Gate, KuCoin, MEXC, Bitstamp) with multi-year history availability; compiles exchange-level metrics including adjusted volumes, confidence/trust signals, market counts and fiat/currency coverage; enumerates trading pairs per exchange with price, volume, trust scoring and outlier flags; and aggregates comprehensive coin metadata (tags, team, descriptions, launch/consensus details, whitepapers, website/social/explorer links and follower/subscriber counts). Primary data sources are CoinPaprika public API with CoinGecko as fallback and direct exchange APIs for candles. Outputs are structured records representing coins, candles, exchanges, exchange markets and global market snapshots, with fields included only when present in source data.\n\n## Use cases\n\n- Market screening: rank coins by cap, volume or momentum.\n- Backtesting: export daily or hourly OHLCV for a watchlist.\n- Exchange due diligence: compare adjusted volume, confidence score and market counts.\n- Research: collect coin tags, descriptions, team, links and social stats.\n- Dashboards: pair live rankings with global market stats.",
       "successRate": null,
       "popularity": 1
     },
@@ -59182,7 +59255,7 @@
       "url": "https://apify.com/vexaloom-labs/currys-uk-product-pricing-and-spec-sheet-scraper",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 0,
+        "totalRuns": 1,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -59235,7 +59308,7 @@
         },
         "isPPEPlatformUsagePaidByUser": true
       },
-      "readmeSummary": "## Currys UK Product Pricing & Spec Sheet Scraper\n\nScrapes Currys.co.uk product pages to extract live product-level data for pricing, promotions and technical specifications. Operates by keyword search, category browsing (including an offers/deals page) or by fetching a list of product/category URLs; it can apply filters such as brand, price range, minimum rating and free-text matching and deduplicates URLs. Produces structured product records containing current price, previous/was price and promotion window, displayed savings and monthly payment options, customer rating and review counts (Feefo), product descriptions, key feature bullets, full technical-specification tables, product identifiers (SKU/GTIN/EAN/MPN), availability status across delivery and Click & Collect channels, category and breadcrumb context, product image URLs and canonical product links. Extracts live page content at run time and omits fields that are not present on the source page.\n\n## Use cases\n\n- Price monitoring — track Currys prices and promotion windows over time  \n- Competitor price intelligence — compare Currys pricing against other UK retailers  \n- Product catalogue enrichment — bulk-build product databases with specs, product codes and images  \n- Deal alerts — watch the offers page for discounted electronics  \n- Retail analytics — analyse ratings, review counts and brand mix per category",
+      "readmeSummary": "## Currys UK Product Pricing & Spec Sheet Scraper\n\nActor that crawls Currys UK and Ireland product pages via keyword search, category browse, or explicit URLs to produce structured product records for pricing and specification intelligence. Outputs include live prices and historical price observations, promotional/was-price windows and discount amounts, finance offers and care-plan details, promotional text and bundle offers, availability channels and stock status, ratings and customer review content (from Feefo), full technical specification tables, key features, descriptions, energy ratings, images and gallery links, and product identifiers for cross-referencing. The Actor uses Currys’ native sorting and price filters, applies brand/price/rating/stock/keyword filters to results, supports a tile-only fast overview mode or a detail mode that extracts full spec sheets and galleries, reads on-page data layers for promotions and finance terms, deduplicates records across queries/URLs, and returns a consistent record shape across the UK (GBP) and Ireland (EUR) sites.\n\n## Use cases\n\n- Price monitoring and historical price tracking for products and deals  \n- Competitor price intelligence and cross-retailer comparisons using product identifiers  \n- Product catalog enrichment with technical specifications, images, energy ratings, and product codes  \n- Deal alerts by monitoring offers, was-prices and discount percentages  \n- Review monitoring and sentiment analysis using collected customer review text and ratings",
       "successRate": null,
       "popularity": 1
     },
@@ -59417,7 +59490,7 @@
       "url": "https://apify.com/vexaloom-labs/das-telefonbuch-german-business-finder-by-trade",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 0,
+        "totalRuns": 1,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -59470,7 +59543,7 @@
         },
         "isPPEPlatformUsagePaidByUser": true
       },
-      "readmeSummary": "## Das Telefonbuch German Business Finder\n\nA scraper for DasTelefonbuch.de that finds German local business listings by trade/category and city/postcode, returning structured business records for search and profiling tasks. It supports query-mode searches across curated and custom trade categories and a detail-mode that fetches specific profile URLs; results include business identity and contact details, postal address components, star-rating metrics and review counts, current open/closed status, geographic coordinates (from profile pages), structured per-day opening hours plus a human-readable schedule, full category/tag lists and advertised services, decoded email addresses (when published), website and logo links, paid/premium listing markers, the source listing URL, and a scrape timestamp. The Actor handles German character encoding (umlauts and ß), can sort results by relevance/rating/name, and can filter results by current open status, presence of reviews, or minimum rating; it reads publicly viewable search-result and profile pages without requiring a login or API key.\n\n## Use cases\n\n- Tradesperson sourcing: compile every plumber, electrician, locksmith, etc., in a city for quote requests  \n- Local SEO audits: compare a client’s listing to competitors on the same search results page  \n- Service coverage mapping: identify towns with multiple providers for a given trade  \n- Outreach list building: create contactable prospect lists with phone and website information  \n- Appointment-availability screening: find providers currently open and reachable right now",
+      "readmeSummary": "## Das Telefonbuch German Business Finder\n\nA scraper for dastelefonbuch.de that converts public German directory pages into structured records: trade-and-place search, reverse phone lookup, or crawling supplied result/profile URLs. The Actor performs paginated searches (single trade in a town or many trades across many cities, nationwide sweeps), optional profile fetching for full contact and profile details, and produces clean structured outputs including names and addresses, postal details, phone/fax/mobile numbers and additional phones, emails and websites, social links, categories and cuisine, per-source ratings with review counts and recent review texts, weekly opening hours (including closed days and open-now status), geographic coordinates, logos and profile descriptions, founding year, services and search keywords, source URLs and timestamps. It works from publicly visible pages without requiring login, cookies, or API keys, applies site-level filters and sorting (relevance, rating, name, open-now, rated/minimum-star), and supports incremental monitoring to emit new, changed, unchanged, or disappeared listings versus a saved baseline.\n\n## Use cases\n\n- Build trade-and-city prospect lists for outreach with phone, email, and website contact data.  \n- Compare a client's listing with nearby competitors on rating and review volume.  \n- Map service coverage by town for trades (e.g., plumbers, dentists, lawyers).  \n- Verify or enrich CRM records with current directory address and contact information.  \n- Identify unknown callers via reverse phone lookup.  \n- Research local markets with structured opening hours, services, categories, and per-source review breakdowns.",
       "successRate": null,
       "popularity": 1
     },
@@ -66596,6 +66669,83 @@
       "popularity": 1
     },
     {
+      "id": "crawlyth-forge~headhunter-vacancies-employers-resumes",
+      "actorId": "gVoSNN9en2tPlnrUx",
+      "title": "HeadHunter (hh.ru) Vacancies, Employers & Resume Search",
+      "description": "HeadHunter (hh.ru) vacancy search with salary, experience, schedule and region filters, full vacancy pages, employer profiles with ratings and jobs, and public resume catalogues across Russia and the CIS. No account or proxy needed.",
+      "categories": [
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "BUILD_MARKET_DATASETS",
+        "B2B_AND_COMPANY_DATA",
+        "JOB_PLATFORMS",
+        "COMPANY_DATA",
+        "JOB_LISTINGS",
+        "PROFILES",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/zY4Trxc9ah14KBcmdRqXMMnfpCRN9ixXNPfmPfcuuzM/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vNEJpY0pOZm1rOHVFZTNHdFQtYWN0b3ItZ1ZvU05OOWVuMnRQbG5yVXgtV0dCSTZYSEJNWS1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/crawlyth-forge/headhunter-vacancies-employers-resumes",
+      "stats": {
+        "totalUsers": 1,
+        "totalRuns": 44,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## HeadHunter (hh.ru) Vacancies, Employers & Resume Search\n\nAn Apify Actor that scrapes public HeadHunter network pages (hh.ru and regional domains) to produce structured datasets of vacancy search rows, full vacancy pages, employer profiles with live open-job lists, and public resume catalogue entries; it reads embedded page JSON and JSON-LD, works without login/cookies/API keys, supports multi-market searches across Russia and CIS markets, fetches metadata such as vacancy identifiers and URLs, titles, employer metadata, salary ranges, geographic data and coordinates, metro stations, experience and employment attributes, work formats and schedules, key skills and full descriptions, timestamps and response counts, employer industry/rating/open-vacancy summaries, and resume metadata including age, gender, experience, salary expectations, skills, education, languages, relocation and work preferences, while omitting personal contact details; the Actor handles paginated results, can split large queries by sub-areas or partitions to extend coverage, deduplicates repeated records, treats absent source fields as omitted, and retries/falls back across market domains on transient HTTP errors.\n\n## Use cases\n\n- Vacancy keyword searches with filters (location, experience, salary, employment form, work format, schedule) to collect search rows at scale.  \n- Fetch full vacancy detail pages to obtain descriptions and key skills.  \n- Scrape employer profiles to capture industry, description, rating, review counts and current open-vacancy summaries.  \n- Harvest public resume catalogue entries by role or catalogue slug with filters for age, gender, experience, education, salary and work preferences.  \n- Multi-market searches across Russia, Belarus, Kazakhstan, Uzbekistan, Azerbaijan, Kyrgyzstan and Georgia with domain fallback.  \n- Monitor new vacancies over time by comparing vacancy identifiers or publication timestamps.  \n- Partition large queries by sub-areas or demographic/experience partitions to increase coverage and avoid single-query ceilings.",
+      "successRate": null,
+      "popularity": 1
+    },
+    {
       "id": "dataspryva~hiring-signals-finder",
       "actorId": "x4cgUDzyyajvZXcsy",
       "title": "Hiring Signals Finder: Companies Hiring Now & Open Roles",
@@ -67738,6 +67888,82 @@
       "popularity": 1
     },
     {
+      "id": "crawlyth-forge~india-tech-jobs-scraper",
+      "actorId": "Gs81qIYkfyUCuQqeV",
+      "title": "India Tech Jobs: Cutshort, Hirist & Instahyre Scraper",
+      "description": "Search India's startup and tech job market across Cutshort, Hirist and Instahyre. Collect titles, companies, salaries, experience ranges, skills, descriptions, recruiters and company profiles in one deduplicated dataset.",
+      "categories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "BUILD_MARKET_DATASETS",
+        "B2B_AND_COMPANY_DATA",
+        "JOB_PLATFORMS",
+        "COMPANY_DATA",
+        "JOB_LISTINGS",
+        "PROFILES",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/4ju0y2k_jp4RzzzTLuDJKrPANkriqGz1he6O2865kII/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vNEJpY0pOZm1rOHVFZTNHdFQtYWN0b3ItR3M4MXFJWWtmeVVDdVFxZVYtem5tU3VvSVFxci1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/crawlyth-forge/india-tech-jobs-scraper",
+      "stats": {
+        "totalUsers": 1,
+        "totalRuns": 7,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## India Tech Jobs Scraper — Cutshort, Hirist & Instahyre\n\nAggregated India tech and startup job scraping tool that reads public listings and detail endpoints from Cutshort, Hirist.tech and Instahyre, normalizes vacancy and employer data into a unified schema, applies cross-board filters (city, remote, experience, salary, posting date, company size, funding stage, employment type and job function), deduplicates identical role/company/city occurrences across boards, paginates and enriches results with recruiter metadata, skills, experience ranges, salary ranges (with hidden-state flag), full descriptions (text and HTML), location coordinates, posting timestamps and employer profiles including company facts and open jobs. The Actor handles request pacing, retries with backoff and can switch to a proxy automatically when a board rate-limits, and supports running targeted searches, single-job detail fetches by URL, and company profile lookups or attachments to search runs.\n\n## Use cases\n\n- Run multi-board keyword and skill searches across Cutshort, Hirist.tech and Instahyre for India-wide or city-specific hiring market scans.  \n- Apply cross-board filters for location, remote/hybrid, experience range, salary range, posting date window, company headcount buckets, funding stage and employment type to narrow results.  \n- Deduplicate the same vacancy across multiple job boards to compare listings for the same role and company in one dataset.  \n- Fetch full job details for specific job URLs from Cutshort, Hirist or Instahyre.  \n- Lookup company profiles by name or URL and collect employer metadata plus the company's current open positions.  \n- Enrich job search runs by attaching employer profiles for combined vacancy and company records.",
+      "successRate": null,
+      "popularity": 1
+    },
+    {
       "id": "xyrelith-data~influencer-engagement-audit-benchmark-report",
       "actorId": "0n0goKQGcSLxa8Ei6",
       "title": "Influencer Engagement Audit & Benchmark Report",
@@ -68054,6 +68280,161 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## Ja.is Iceland Yellow & White Pages Directory Scraper\n\nA scraper for Ja.is that extracts complete directory listings from Iceland's yellow- and white-pages: keyword search, exact trade/category exports, town-wide exports, and direct listing/search-URL scraping. The Actor pages through the source result set to return businesses and people with full contact details (every published phone number and email, website, and social profiles), address data (street, city, postal code, GPS coordinates), branding (logos, banners, brand color), listing content (slogan, description, description images/videos), branch/sibling locations, normalized weekly opening hours and current open/closed status, and national ID numbers (kennitala). It can optionally enrich business listings with Icelandic company-registry data from the public registry—legal name, registration date, legal form, municipality and ISAT industry code, VAT registration info, board members, and the five most recent annual-account filings. Supports filters for open-now, postal-code/city, exact category, people-only or business-only scopes, presence of phone/website, and accent-insensitive keyword matching; exact-category exports are complete and broad searches page via the site’s map endpoint for full coverage.\n\n## Use cases\n\n- Lead generation: export every business in a trade or postal code with phone numbers, emails, and websites  \n- Market research: compare trade density across Icelandic towns and postal codes  \n- Data enrichment: resolve a company or person to every published phone, email, address, and kennitala  \n- Compliance and finance: add legal form, ISAT industry code, VAT registration, board members, and recent filings  \n- Directory migration: bulk-export a category or town for CRM or directory import",
+      "successRate": null,
+      "popularity": 1
+    },
+    {
+      "id": "crawlyth-forge~japan-restaurant-guide-scraper",
+      "actorId": "P9EwHebo7TpUY4EE4",
+      "title": "Japan Restaurant Guide: Tabelog & Hot Pepper Scraper",
+      "description": "Search Tabelog and Hot Pepper Gourmet by prefecture, area, station, cuisine or keyword. Export ratings, budgets, stations, hours, seats, smoking, payments, awards, coupons, photos and reviews.",
+      "categories": [
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "COLLECT_AND_ANALYZE_CUSTOMER_REVIEWS",
+        "MAP_BUSINESSES_BY_TYPE_AND_LOCATION",
+        "MAPS_AND_LOCAL_BUSINESSES",
+        "REVIEW_SITES",
+        "CONTACT_DETAILS",
+        "PLACES",
+        "PROFILES",
+        "REVIEWS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/sqli8Q9cVAq9DhNwJ0f72e35jnjFAvD_NR3UmqD7Kw8/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vNEJpY0pOZm1rOHVFZTNHdFQtYWN0b3ItUDlFd0hlYm83VHBVWTRFRTQtRHFRclVrRHptTy1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/crawlyth-forge/japan-restaurant-guide-scraper",
+      "stats": {
+        "totalUsers": 1,
+        "totalRuns": 8,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## Japan Restaurant Guide: Tabelog & Hot Pepper Scraper\n\nA web-scraping Actor that collects and consolidates restaurant records and review data from two Japanese dining directories (Tabelog and Hot Pepper Gourmet). It runs in multiple modes (combined keyword search and area/cuisine browse, pure browse/listing, detail-page fetch, or review-only fetch), walks listing pages and detail/review pages with polite concurrency and pagination, applies configurable filters and sorting, and produces structured restaurant-level and review-level records. Output focuses on identity and classification (names, genres, area/prefecture), scores and counts (ratings, review counts), pricing and budget bands, place and contact details (addresses, phones, coordinates, nearest station and walk metrics), visit and facility information (opening hours, seating, private rooms, smoking policy, parking, wifi, payment methods), booking and offers (reservation availability, booking links, coupons), editorial metadata (awards, ranks, website, opening date), media (photo URLs), reviewer metadata and full review text where available, plus provenance and scrape timestamps. The Actor crawls Tabelog’s English pages and Hot Pepper’s Japanese pages, combines results across sources with optional deduplication, and enforces caps on the number of restaurant rows, reviews per restaurant, pages walked, and photos retained.\n\n## Use cases\n\n- Collect restaurant records across Japan from Tabelog and Hot Pepper in a single run for market research or directory aggregation.\n- Keyword-driven searches on Tabelog combined with Hot Pepper area/cuisine browsing to build focused lists (e.g., ramen in Tokyo with izakaya area browse).\n- Browse listings by prefecture, neighbourhood/area, station and cuisine to generate regional menus or locality-specific datasets.\n- Filter and sort restaurant lists by rating thresholds, price/budget bounds, reservation availability, award tier, private-room availability, all-you-can-drink plans, coupon presence, or smoking policy.\n- Fetch full detail pages to extract contact info, coordinates, opening hours, seat counts, payment methods, photos and editorial metadata (awards, rank).\n- Fetch review rows (optionally including full review text and reviewer metadata) for sentiment analysis, reviewer profiling, or trend detection.\n- Produce focused datasets such as award winners under a price ceiling, venues with private rooms and coupons in a specific station area, or review-only exports for specific restaurant URLs.",
+      "successRate": null,
+      "popularity": 1
+    },
+    {
+      "id": "crawlyth-forge~jd-scraper",
+      "actorId": "kTVsgsC99TOfCznd4",
+      "title": "JD.com Product, SKU Variant & Shop Catalogue Scraper",
+      "description": "Scrape JD.com products by SKU or URL, browse shop catalogues and search. Get SKU variants, specifications, stock, images and review summaries; signed-out prices and review text are not published.",
+      "categories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_PRODUCTS_AND_PRICES",
+        "ECOMMERCE",
+        "PRODUCTS",
+        "PROFILES",
+        "REVIEWS",
+        "SEARCH_RESULTS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/jpAfHoI8ROQJavWpowM9G2H5YeoZFfihu8zvkBe-byI/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vNEJpY0pOZm1rOHVFZTNHdFQtYWN0b3Ita1RWc2dzQzk5VE9mQ3puZDQtZ2NZalp6TXBlTi1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/crawlyth-forge/jd-scraper",
+      "stats": {
+        "totalUsers": 1,
+        "totalRuns": 3,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## JD.com Product, Price, SKU Variant, Shop and Review Scraper\n\nA web-scraping Actor that converts JD.com (京东 / Jingdong) public pages and APIs into structured JSON rows for product research, price monitoring, SKU and variant extraction, shop catalogue collection and review analytics. It supports mode-based scraping: product mode (one row per SKU with product metadata, variant and specification data, images, identifiers, dimensions and stock/delivery info), shop mode (page-by-page shop catalogue extraction with SKU listings and shop metadata), search mode (mobile search feed scraping for keyword results) and reviews mode (public review rows plus aggregated review metrics and tags). Technical mechanisms include parsing JD mobile product HTML, calling JD shop catalogue APIs, walking shop pages, consuming the mobile search feed, querying JD's public price and specification endpoints, and optional currency conversion using public FX rates. Outputs are clean, itemized product and review records containing pricing (including masked/displayed values and converted amounts), shop identifiers and flags, stock/delivery indicators, images, variant structures, specification attributes, ranking and review summary metrics.\n\n## Use cases\n\n- Product research and catalog enrichment (titles, brands, models, UPCs, specs, images, weights, dimensions)\n- Price monitoring and price history comparison, including currency conversion\n- SKU and variant extraction (color/size/spec variants and images)\n- Shop catalogue harvesting and inventory auditing (page-by-page shop listings)\n- Keyword monitoring via JD mobile search for competitive intelligence\n- Review collection and review-sentiment inputs: review rows, review counts, good-rate and review tags\n- Extracting shop metadata and flags (shop identity, self-operated indicators)",
       "successRate": null,
       "popularity": 1
     },
@@ -70411,79 +70792,6 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## NBA Roster, Schedule & Standings Lookup\n\nPulls NBA team metadata, team profiles, rosters, season schedules, game event records, conference standings, or player search results from a public sports data source into flat, structured basketball records. Operates by querying a community-maintained free sports data source and returning one data type per run (team lists or profiles, rosters, season schedules/events, standings rows, or player search results). Team records contain metadata such as arena, founding year, colors, logos, website and historical overview; player records include roster affiliation, position, jersey number, nationality and birth details, height/weight, college, status, biography text and image assets; game/event records include participating teams, scores, date/time, venue, status and media links; standings rows include played/wins/losses/points and recent form for a season. Fields that are absent in the source are omitted rather than populated with placeholders, and each record includes a timestamp indicating when it was collected. No account or API key is required to read the underlying public data source.\n\n## Use cases\n\n- Fantasy basketball preparation: pull rosters, positions and physical stats for draft prep  \n- Schedule and results tracking: retrieve published game records for a season, optionally scoped to a specific team  \n- Sports content and media: reference team history, arenas, founding years, logos and colors for articles  \n- Analytics prototyping: obtain clean, flat team/player/game/standings records as input datasets",
-      "successRate": null,
-      "popularity": 1
-    },
-    {
-      "id": "dataspryva~new-balance-footwear-and-apparel-catalog-extractor",
-      "actorId": "RkxwbckHnNFsuOSu6",
-      "title": "New Balance Footwear & Apparel Catalog Extractor",
-      "description": "Search, browse, or fetch New Balance footwear and apparel products with price, available colors and sizes, stock status, images, and category breadcrumb.",
-      "categories": [
-        "COLLECT_AND_DISTRIBUTE_CONTENT",
-        "TRACK_PRODUCTS_AND_PRICES",
-        "ECOMMERCE",
-        "PRODUCTS",
-        "RUN"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/MO3gCXtIwM_9kiEndAZpASFOT9Lj54uvmpu8njDREzo/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20venE4bEticEx6VGpHRGF5UEMtYWN0b3ItUmt4d2Jja0huTkZzdU9TdTYtRE9HV0dIb2dZaS1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/dataspryva/new-balance-footwear-and-apparel-catalog-extractor",
-      "stats": {
-        "totalUsers": 1,
-        "totalRuns": 1,
-        "totalUsers7Days": 0,
-        "totalUsers30Days": 0,
-        "totalUsers90Days": 0,
-        "actorReviewRating": 0,
-        "actorReviewCount": 0
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "isPPEPlatformUsagePaidByUser": true
-      },
-      "readmeSummary": "## New Balance Footwear & Apparel Catalog Extractor\n\nA catalog extraction Actor that pulls structured product data from New Balance's US storefront: it can search by keywords or style number, browse department categories or the entire catalog, and resolve exact products from URLs, master IDs, or style codes. The Actor queries the storefront search index and the product QuickView fragment (cookieless) to collect stable identifiers, merchandising metadata, taxonomy/breadcrumbs, descriptive text, technical attributes (materials, closure, cushioning, heel-to-toe drop, cleat type, silhouette/series), colourway listings and images, width options, size listings and per-size availability (for the default width), and pricing details including current, retail/list, sale pricing and discount percentages. It supports filters for gender, product class, activity, price range, markdown threshold, sale/stock status and release date, can emit one row per model or per colourway, fetch live QuickView overrides for price and availability, partition large result sets, retry on rate limits and fall back to a datacenter proxy when needed.\n\n## Use cases\n\n- Price and promotion monitoring — detect markdowns, retail price changes and sale status over time  \n- Size-restock alerts — monitor which sizes are in stock or out of stock for specific styles  \n- Catalog feeds — extract the full storefront catalog with stable IDs, category hierarchy, images and pricing  \n- Assortment research — compare colourway counts, width options, materials and activity classifications across departments  \n- New-release tracking — identify recently released styles and surface newest inventory  \n- Store checks — validate availability and buyability for a list of product URLs",
       "successRate": null,
       "popularity": 1
     },
@@ -76019,7 +76327,7 @@
       "url": "https://apify.com/xyrelith-data/taobao-scraper",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 8,
+        "totalRuns": 9,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
