@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T06:10:37.301Z",
+  "generatedAt": "2026-12-14T22:50:28.351Z",
   "orgCount": 5,
-  "actorCount": 1072,
+  "actorCount": 1075,
   "actors": [
     {
       "id": "vexaloom-labs~tiktok-keyword-search-and-discovery-scraper",
@@ -28,11 +28,11 @@
       "pictureUrl": "https://images.apifyusercontent.com/6Ef1xwfHfE0k7pisGs89OjPqypg-07TSpQM54C7RSUM/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3ItODJPTTZqb0l5RTVjTFNvaGwteGtHYkFjcUs4ei1sb2dvLnBuZw.webp",
       "url": "https://apify.com/vexaloom-labs/tiktok-keyword-search-and-discovery-scraper",
       "stats": {
-        "totalUsers": 35,
-        "totalRuns": 142,
-        "totalUsers7Days": 2,
-        "totalUsers30Days": 15,
-        "totalUsers90Days": 24,
+        "totalUsers": 38,
+        "totalRuns": 145,
+        "totalUsers7Days": 5,
+        "totalUsers30Days": 18,
+        "totalUsers90Days": 27,
         "actorReviewRating": 0,
         "actorReviewCount": 0
       },
@@ -84,7 +84,7 @@
       },
       "readmeSummary": "## TikTok Keyword Discovery — Videos, Photos, Hashtags & Creators\n\nA keyword-focused TikTok search and discovery Actor that scrapes public TikTok search results for videos, photo/slideshow posts, and hashtag metadata to produce structured records for each discovered item. It performs deep pagination over TikTok's search result pool and can expand discovery via related searches, top hashtags and frequently reused sounds; it applies client-side sorting and filtering and deduplicates expansion results. Outputs are structured per-post and per-hashtag records containing post identity and stable URL, post type (video or slideshow), caption text and language, creation timestamp, originating search query and rank, discovery provenance, engagement metrics (views/plays, likes, comments, shares, saves, reposts), author profile snapshot (identifiers, username/display name, bio, verification and account flags, follower/following counts and aggregate stats), music/sound metadata (title, author, duration, preview/cover URLs and licensing flags), video technical metadata (dimensions, duration, aspect ratio, bitrate/codec/format, quality tags, cover images and subtitles), slideshow image URLs, extracted hashtags/mentions/location tags, ad/AIGC/private markers, and media URL expiry timestamps. The Actor operates against TikTok’s public web search (no user credentials required) and returns only present fields (omitting absent fields rather than populating placeholders).\n\n## Use cases\n\n- Content research: identify which videos and slideshows rank for a topic and analyze newest or most-liked results  \n- Creator discovery: shortlist creators by collapsing to one post per creator and reviewing follower/engagement snapshots  \n- Brand and campaign monitoring: track keyword mentions, hashtags and sounds across markets and campaigns  \n- Trend exploration: expand a seed keyword through TikTok-related searches, top tags and common sounds to surface related content  \n- Dataset building: assemble structured post, engagement, creator, sound and media metadata for analysis",
       "successRate": null,
-      "popularity": 1535
+      "popularity": 1838
     },
     {
       "id": "dataspryva~instagram-downloader-api-reels-video-and-photo",
@@ -103,11 +103,11 @@
       "pictureUrl": "https://images.apifyusercontent.com/3jkQ65sBZb-DjmVdQWYP00LHr5IFHaY8sFWMvWvzmJg/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20venE4bEticEx6VGpHRGF5UEMtYWN0b3ItUW1CWlg5cVNmTFhnYWZ4dXUtcmJJRUJoSm9PSi1pbnN0YWdyYW0uanBn.webp",
       "url": "https://apify.com/dataspryva/instagram-downloader-api-reels-video-and-photo",
       "stats": {
-        "totalUsers": 17,
-        "totalRuns": 168,
-        "totalUsers7Days": 7,
-        "totalUsers30Days": 12,
-        "totalUsers90Days": 12,
+        "totalUsers": 18,
+        "totalRuns": 170,
+        "totalUsers7Days": 8,
+        "totalUsers30Days": 13,
+        "totalUsers90Days": 13,
         "actorReviewRating": 0,
         "actorReviewCount": 0
       },
@@ -198,7 +198,7 @@
       },
       "readmeSummary": "## Instagram Downloader API\n\nA tool to download Instagram media (photos, videos, Reels, IGTV and carousel items) from post links and from profile usernames, producing a per-file record and saved media files for cataloguing and analysis. The Actor fetches posts live from Instagram, resolves multi-item carousel posts into separate image/video files, deduplicates duplicate links, and can harvest recent posts from listed profiles (profile-level batch harvesting). For each downloaded file it extracts technical metadata such as pixel dimensions, aspect ratio, file extension and size, and for video files also duration, frame rate, codec identifier and overall bitrate; it also records the source post and post owner. Public content is downloadable without signing in; the Actor can optionally use user-provided Instagram authentication cookies to access age-restricted posts and private accounts that the account can view. The Actor emits a compact record per file and emits a short record with a reason code when a post could not be retrieved.\n\n## Use cases\n\n- Social media managers: offline backup of brand posts and Reels before editing or deletion  \n- Content and creative teams: collect user-generated photos and clips from campaigns for review and rights clearance  \n- Digital archivists and librarians: preserve public cultural, news or institutional accounts with file-level metadata  \n- Academics and journalists: build media samples from named public accounts for research or analysis  \n- Video editors and agencies: pull reference footage and measure resolution, duration and bitrate before planning edits  \n- Competitive analysts: review visual style and format mix (photo, carousel, Reel) of rival accounts",
       "successRate": null,
-      "popularity": 1217
+      "popularity": 1318
     },
     {
       "id": "vexaloom-labs~facebook-page-and-profile-finder-by-keyword-or-url",
@@ -224,7 +224,7 @@
       "url": "https://apify.com/vexaloom-labs/facebook-page-and-profile-finder-by-keyword-or-url",
       "stats": {
         "totalUsers": 22,
-        "totalRuns": 520,
+        "totalRuns": 522,
         "totalUsers7Days": 2,
         "totalUsers30Days": 6,
         "totalUsers90Days": 10,
@@ -356,6 +356,87 @@
       "readmeSummary": "## Amazon Review Aggregates & Extended History Scraper\n\nCollects and merges Amazon customer reviews and per-product rating aggregates by crawling product pages (desktop and mobile), Amazon's public extended review feed, and optionally additional Amazon marketplaces; deduplicates reviews across sources using review identifiers and content fingerprints and emits cleaned review records plus one rating summary per product containing product title, average rating, total ratings count, a full star-percentage histogram with derived per-star counts, and Amazon's AI \"Customers say\" summary with per-aspect sentiment. Technical capabilities include multi-source merging (product-page sample + extended feed + cross-marketplace pages), deep review harvesting from the public extended feed (hundreds of reviews by walking star/sort buckets), configurable filters (star ranges including positive/critical, verified-purchase filtering, keyword matching, date windows, media-only), media extraction (reviewer-uploaded images and videos), optional inclusion of reviewer identity fields, derived signals (sentiment label, media counts, review length, helpful-vote counts, stable content fingerprint), source attribution (which pipeline and storefront produced each row), per-run status reporting for blocked or undiscoverable products, and connection resilience via retries across sessions and desktop/mobile paths with automatic escalation to residential connections for blocked requests.\n\n## Use cases\n\n- Voice-of-customer analysis — pull hundreds of review texts per product line for sentiment, topic, or keyword analysis.\n- Competitive benchmarking — compare average ratings, star breakdowns, and Amazon \"Customers say\" summaries across competing ASINs.\n- Review monitoring — schedule runs on a watch list to track new reviews, ratings, and helpful-vote counts over time.\n- Trust and quality signals — surface verified/Vine flags and reviewer-uploaded media for product-quality dashboards.\n- Localization research — merge reviews for the same product across marketplaces to compare region-specific feedback.\n- Critical-review triage — filter to critical reviews with media to jump straight to problems customers photograph.",
       "successRate": null,
       "popularity": 618
+    },
+    {
+      "id": "dataspryva~snapchat-snap-map-place-and-live-snap-extractor",
+      "actorId": "OnjT5Guhg9dgP9PKv",
+      "title": "Snapchat Snap Map Place & Live Snap Extractor",
+      "description": "Search Snapchat's Snap Map by place name or landmark and get each place's coordinates, category, favorite and snap counts, plus the media link for its most recent public snap.",
+      "categories": [
+        "BRAND_MONITORING",
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "MAP_BUSINESSES_BY_TYPE_AND_LOCATION",
+        "TRACK_ONLINE_CONVERSATIONS_AND_ENGAGEMENT",
+        "MAPS_AND_LOCAL_BUSINESSES",
+        "SOCIAL_MEDIA",
+        "SNAPCHAT",
+        "PLACES",
+        "PROFILES",
+        "SEARCH_RESULTS",
+        "SOCIAL_POSTS",
+        "VIDEOS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/PckEQsdGYKpx-w7batwUrCpfzCcY15HY5i-Eg3N1ikc/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20venE4bEticEx6VGpHRGF5UEMtYWN0b3ItT25qVDVHdWhnOWRnUDlQS3YtZFJNWTFiMnpDMS1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/dataspryva/snapchat-snap-map-place-and-live-snap-extractor",
+      "stats": {
+        "totalUsers": 11,
+        "totalRuns": 38,
+        "totalUsers7Days": 3,
+        "totalUsers30Days": 6,
+        "totalUsers90Days": 6,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## Snapchat Snap Map Place & Live Snap Extractor\n\nThis Actor scrapes Snapchat public web pages to extract Snap Map place listings, full place profiles and samples of public snaps (both Map posts and Spotlight shares). It produces structured, searchable records for places and related Explore items, including geographic coordinates and bounding boxes, formatted address and contact links, category and rating summaries, opening hours and open-now indicators, public reviews, a 168-value weekly hourly popularity heatmap with peak hour/day metadata, nearby-place relationships, and samples of public media with media URLs, thumbnails, media type, creator identifiers, and timestamps. The Actor supports keyword-based discovery, place-detail lookup by place link/UUID, and city/category browsing; it can emit aggregated place-level records or flattened per-snap records, and it can filter snap samples by recency and cap result volumes.\n\n## Use cases\n\n- Keyword search for Snap Map places and related Explore groups (places, Spotlight videos, creators, profiles, publishers, episodes, lenses).\n- Retrieve full public place profiles from place links or UUIDs (geometry, address, contact links, category, ratings, reviews, opening hours).\n- Collect samples of public snaps posted at or about places, including media URLs, creator info and timestamps.\n- Extract per-place 7×24 hourly popularity series (168-value heatmap) and peak hour/day signals for activity analysis.\n- Browse US city hubs and category pages (e.g., bars, restaurants, historic landmarks) to discover places and map local activity.\n- Produce snap-level datasets with one row per live snap for media cataloging or creator analysis.\n- Filter snap samples by maximum age to obtain fresher feeds or focus on recent activity.",
+      "successRate": null,
+      "popularity": 611
     },
     {
       "id": "dataspryva~reddit-subreddit-profile-rules-and-post-filter",
@@ -511,87 +592,6 @@
       "popularity": 607
     },
     {
-      "id": "dataspryva~snapchat-snap-map-place-and-live-snap-extractor",
-      "actorId": "OnjT5Guhg9dgP9PKv",
-      "title": "Snapchat Snap Map Place & Live Snap Extractor",
-      "description": "Search Snapchat's Snap Map by place name or landmark and get each place's coordinates, category, favorite and snap counts, plus the media link for its most recent public snap.",
-      "categories": [
-        "BRAND_MONITORING",
-        "COLLECT_AND_DISTRIBUTE_CONTENT",
-        "MAP_BUSINESSES_BY_TYPE_AND_LOCATION",
-        "TRACK_ONLINE_CONVERSATIONS_AND_ENGAGEMENT",
-        "MAPS_AND_LOCAL_BUSINESSES",
-        "SOCIAL_MEDIA",
-        "SNAPCHAT",
-        "PLACES",
-        "PROFILES",
-        "SEARCH_RESULTS",
-        "SOCIAL_POSTS",
-        "VIDEOS",
-        "RUN"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/PckEQsdGYKpx-w7batwUrCpfzCcY15HY5i-Eg3N1ikc/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20venE4bEticEx6VGpHRGF5UEMtYWN0b3ItT25qVDVHdWhnOWRnUDlQS3YtZFJNWTFiMnpDMS1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/dataspryva/snapchat-snap-map-place-and-live-snap-extractor",
-      "stats": {
-        "totalUsers": 9,
-        "totalRuns": 37,
-        "totalUsers7Days": 2,
-        "totalUsers30Days": 5,
-        "totalUsers90Days": 5,
-        "actorReviewRating": 0,
-        "actorReviewCount": 0
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "isPPEPlatformUsagePaidByUser": true
-      },
-      "readmeSummary": "## Snapchat Snap Map Place & Live Snap Extractor\n\nThis Actor scrapes Snapchat public web pages to extract Snap Map place listings, full place profiles and samples of public snaps (both Map posts and Spotlight shares). It produces structured, searchable records for places and related Explore items, including geographic coordinates and bounding boxes, formatted address and contact links, category and rating summaries, opening hours and open-now indicators, public reviews, a 168-value weekly hourly popularity heatmap with peak hour/day metadata, nearby-place relationships, and samples of public media with media URLs, thumbnails, media type, creator identifiers, and timestamps. The Actor supports keyword-based discovery, place-detail lookup by place link/UUID, and city/category browsing; it can emit aggregated place-level records or flattened per-snap records, and it can filter snap samples by recency and cap result volumes.\n\n## Use cases\n\n- Keyword search for Snap Map places and related Explore groups (places, Spotlight videos, creators, profiles, publishers, episodes, lenses).\n- Retrieve full public place profiles from place links or UUIDs (geometry, address, contact links, category, ratings, reviews, opening hours).\n- Collect samples of public snaps posted at or about places, including media URLs, creator info and timestamps.\n- Extract per-place 7×24 hourly popularity series (168-value heatmap) and peak hour/day signals for activity analysis.\n- Browse US city hubs and category pages (e.g., bars, restaurants, historic landmarks) to discover places and map local activity.\n- Produce snap-level datasets with one row per live snap for media cataloging or creator analysis.\n- Filter snap samples by maximum age to obtain fresher feeds or focus on recent activity.",
-      "successRate": null,
-      "popularity": 509
-    },
-    {
       "id": "dataspryva~instagram-posts-and-reels-data-scraper",
       "actorId": "oo9fCmPb42ZdR6g0A",
       "title": "Instagram Posts & Reels Data Scraper",
@@ -743,6 +743,84 @@
       "readmeSummary": "## LinkedIn University Alumni Insights & Profiles\n\nExtracts public LinkedIn university alumni data and public alumni profiles as a signed-out visitor: produces school-level alumni insights (public alumni counts, top employers, top job functions, top fields of study, and LinkedIn’s displayed share percentages), supports a single-facet drill-down on school insights, and produces verified individual alumni profile records by discovering public profiles via a web search index and opening signed-out LinkedIn profile pages to confirm the school in each profile’s education history. Outputs include aggregated insight metrics and ranked top-lists for employers/functions/fields, per-school overview metadata (website, founding year, size, specialties, public employee count), and per-person profile metadata (name, profile URL, location, current employer, public photo, about text, education entries and dates). Degree and field values are collected on a best-effort basis when publicly visible and are provenance-tagged; graduation year is read from public education dates. Supports filtering by degree, field of study, graduation year range, employer, function, and location, configurable limits on number of schools and number of alumni per school, and preserves source provenance and scrape timestamps for each record.\n\n## Use cases\n\n- University recruiting: identify public profiles of graduates from target schools and programs  \n- Alumni relations and tracer studies: analyze employers, functions, and fields reported by alumni  \n- Talent-market research: compare alumni outcomes across universities and fields of study  \n- Sales and partnerships: compile school-filtered lists of public professional profiles  \n- Academic research: study publicly stated degree, field, and graduation-year patterns",
       "successRate": null,
       "popularity": 412
+    },
+    {
+      "id": "vexaloom-labs~indie-hackers-startup-revenue-and-interview",
+      "actorId": "I4vgGUChyzGHjWHXn",
+      "title": "Indie Hackers Startup Revenue & Interview Scraper",
+      "description": "Browse Indie Hackers products by self-reported revenue, launch date or followers, list founder interviews and community groups, or resolve specific product, interview and group URLs.",
+      "categories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "DISCOVER_STARTUPS_AND_NEW_LAUNCHES",
+        "B2B_AND_COMPANY_DATA",
+        "DEVELOPER_AND_TECH",
+        "NEWS_AND_ARTICLES",
+        "SOCIAL_MEDIA",
+        "COMPANY_DATA",
+        "PRODUCTS",
+        "PROFILES",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/tNYEV5lzvVCLn77cw3ywb3_tAYi_5WCMNEEFna6jfOM/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3ItSTR2Z0dVQ2h5ekdIaldIWG4tcE83QXZ2N2l4Ry1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/vexaloom-labs/indie-hackers-startup-revenue-and-interview",
+      "stats": {
+        "totalUsers": 4,
+        "totalRuns": 35,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 4,
+        "totalUsers90Days": 4,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## Indie Hackers Revenue, Products & Founder Stories Scraper\n\nA web-scraping Actor that extracts structured product and founder-case-study data from the Indie Hackers public site by parsing cookieless HTML with a browser-compatible TLS profile. It produces product records and founder story records that include product identity and metadata, website/profile links and logos, reported monthly revenue with Stripe verification markers, month-by-month revenue series when published (sourced from embedded Stripe charts), launch date, directory categories and business-model/audience tags, platform and revenue-model indicators, social profiles, founder lists and biographies, screenshots with capture metadata, detected \"built with\" technologies, related/similar products, and optional full article text, author, summary and images for interviews. The Actor supports focused extraction workflows for the product directory, the founder case-study database, and direct resolution of exact product or post URLs; it supports filtering, sorting and result paging, and operates without account credentials, cookies, API keys or proxy configuration while returning only fields present on the public pages.\n\n## Use cases\n\n- Collect top products by reported monthly revenue and include month-by-month revenue history for trend analysis.\n- Gather high-revenue SaaS founder case studies filtered by industry and business model for research or curation.\n- Resolve and extract complete metadata from exact product or post URLs (product profiles and story pages).\n- Build a dataset of founders, founder bios, company sizes and locations from the case-study database.\n- Extract product screenshots and capture timestamps for visual archives or UI comparison.\n- Detect and list technologies and tools used on product websites (\"built with\" stacks).\n- Filter product listings by category, business model, audience, revenue range and revenue verification status to target specific market segments.\n- Page through sorted and filtered results for large-scale discovery and sampling of Indie Hackers listings.",
+      "successRate": null,
+      "popularity": 404
     },
     {
       "id": "vexaloom-labs~linkedin-people-search-by-name-with-company",
@@ -1556,84 +1634,6 @@
       "popularity": 303
     },
     {
-      "id": "vexaloom-labs~indie-hackers-startup-revenue-and-interview",
-      "actorId": "I4vgGUChyzGHjWHXn",
-      "title": "Indie Hackers Startup Revenue & Interview Scraper",
-      "description": "Browse Indie Hackers products by self-reported revenue, launch date or followers, list founder interviews and community groups, or resolve specific product, interview and group URLs.",
-      "categories": [
-        "RESEARCH_MARKETS_AND_COMPETITORS",
-        "DISCOVER_STARTUPS_AND_NEW_LAUNCHES",
-        "B2B_AND_COMPANY_DATA",
-        "DEVELOPER_AND_TECH",
-        "NEWS_AND_ARTICLES",
-        "SOCIAL_MEDIA",
-        "COMPANY_DATA",
-        "PRODUCTS",
-        "PROFILES",
-        "RUN"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/tNYEV5lzvVCLn77cw3ywb3_tAYi_5WCMNEEFna6jfOM/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3ItSTR2Z0dVQ2h5ekdIaldIWG4tcE83QXZ2N2l4Ry1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/vexaloom-labs/indie-hackers-startup-revenue-and-interview",
-      "stats": {
-        "totalUsers": 3,
-        "totalRuns": 33,
-        "totalUsers7Days": 2,
-        "totalUsers30Days": 3,
-        "totalUsers90Days": 3,
-        "actorReviewRating": 0,
-        "actorReviewCount": 0
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "isPPEPlatformUsagePaidByUser": true
-      },
-      "readmeSummary": "## Indie Hackers Revenue, Products & Founder Stories Scraper\n\nA web-scraping Actor that extracts structured product and founder-case-study data from the Indie Hackers public site by parsing cookieless HTML with a browser-compatible TLS profile. It produces product records and founder story records that include product identity and metadata, website/profile links and logos, reported monthly revenue with Stripe verification markers, month-by-month revenue series when published (sourced from embedded Stripe charts), launch date, directory categories and business-model/audience tags, platform and revenue-model indicators, social profiles, founder lists and biographies, screenshots with capture metadata, detected \"built with\" technologies, related/similar products, and optional full article text, author, summary and images for interviews. The Actor supports focused extraction workflows for the product directory, the founder case-study database, and direct resolution of exact product or post URLs; it supports filtering, sorting and result paging, and operates without account credentials, cookies, API keys or proxy configuration while returning only fields present on the public pages.\n\n## Use cases\n\n- Collect top products by reported monthly revenue and include month-by-month revenue history for trend analysis.\n- Gather high-revenue SaaS founder case studies filtered by industry and business model for research or curation.\n- Resolve and extract complete metadata from exact product or post URLs (product profiles and story pages).\n- Build a dataset of founders, founder bios, company sizes and locations from the case-study database.\n- Extract product screenshots and capture timestamps for visual archives or UI comparison.\n- Detect and list technologies and tools used on product websites (\"built with\" stacks).\n- Filter product listings by category, business model, audience, revenue range and revenue verification status to target specific market segments.\n- Page through sorted and filtered results for large-scale discovery and sampling of Indie Hackers listings.",
-      "successRate": null,
-      "popularity": 303
-    },
-    {
       "id": "vexaloom-labs~snapchat-spotlight-hashtag-video-extractor",
       "actorId": "PRHVlSkm14JTKundY",
       "title": "Snapchat Spotlight Hashtag Video Extractor",
@@ -1864,6 +1864,82 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## Fiverr Gig & Seller Sitemap Directory Scraper\n\nA scraper for Fiverr public pages and sitemaps that extracts structured gig, seller and taxonomy data for search, analysis and cataloging. The Actor can run live site searches with Fiverr-native filters and sort options, crawl individual gig pages to capture full listings (package tiers, pricing, delivery times, paid extras, FAQs, ratings breakdown, latest reviews, gallery and seller card metadata), harvest seller profiles (level, response time, ratings, skills, certifications, education, languages, portfolio and notable clients, plus the seller’s gig list and recent reviews), and enumerate Fiverr’s sitemap directory to produce URL-level catalogs for gigs, sellers, categories, tags and Logo Maker ideas (including sitemap shard counts and category identifiers). Outputs are structured records covering search result listings, detailed gig records, seller profile records and sitemap entries, with pricing and currency data, availability and delivery metadata, package and extras details, rating and review summaries, taxonomy and tagging vocabulary, media assets and market-summary statistics. The Actor preserves existing discovery-mode compatibility and omits empty fields from records.\n\n## Use cases\n\n- Market research — size a Fiverr niche by gig and seller counts, price bands and seller-level mix\n- Pricing intelligence — compare package tiers, delivery times, revisions and paid extras\n- Seller lead lists — build shortlists by level, country, language, response time and rating\n- Competitor tracking — schedule the same search or seller list and compare prices and reviews over time\n- SEO and keyword research — mine Fiverr's own search-tag vocabulary and category tree\n- Catalog integrations — sync the full public gig and seller directory into a database or CRM",
+      "successRate": null,
+      "popularity": 208
+    },
+    {
+      "id": "dataspryva~google-maps-restaurant-menu-and-popular-dish",
+      "actorId": "tXaH53j6e7DJ08To5",
+      "title": "Google Maps Restaurant Menu & Popular Dish Extractor",
+      "description": "Extract a restaurant's menu items from its Google Maps place page - dish name, photo, Popular badge, menu section, and an external menu link when the business has one.",
+      "categories": [
+        "TRACK_PRODUCTS_AND_PRICES",
+        "SCRAPE_GROCERY_PRICES_AND_FOOD_DELIVERY_MENUS",
+        "MAPS_AND_LOCAL_BUSINESSES",
+        "GOOGLE",
+        "GOOGLE_MAPS",
+        "PLACES",
+        "PRODUCTS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/2mPScUJS1ht1JRkKQYcDHjGMrhrj2UO5FtYpFMjQUGY/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20venE4bEticEx6VGpHRGF5UEMtYWN0b3ItdFhhSDUzajZlN0RKMDhUbzUtWTlIdjh4T0hadi1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/dataspryva/google-maps-restaurant-menu-and-popular-dish",
+      "stats": {
+        "totalUsers": 8,
+        "totalRuns": 41,
+        "totalUsers7Days": 1,
+        "totalUsers30Days": 2,
+        "totalUsers90Days": 4,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## Google Maps Restaurant Menu & Price Scraper\n\nA scraper that collects restaurant menu and price data from Google Maps place entries and from restaurants' public menu pages, producing dish-level records that include menu section, item name, item description, published price text, parsed numeric price and currency when unambiguous, dish photos, detected menu sections and menu URL, menu provenance and provider label, and full place context such as address, rating, review count, price level, categories, website and geographic coordinates. The Actor supports lookup by place identifiers/URLs or by search queries (cuisine + city), processes batches of restaurants with a per-place item cap, detects Google's inline menus and provider-supplied menus, optionally captures popularity badges, emits a single summary row when no readable menu is present, and omits empty/unavailable fields instead of returning explicit nulls.\n\n## Use cases\n\n- Menu intelligence: track dish names, sections and prices across a city or chain  \n- Delivery and food-tech catalogues: seed dish catalogs with names, descriptions, photos and price text  \n- Restaurant lead enrichment: attach menu coverage, website, rating and place context to place lists  \n- Market research: compare cuisine pricing and menu depth across neighbourhoods  \n- Hospitality monitoring: detect menu changes, new sections and removed dishes over time",
       "successRate": null,
       "popularity": 208
     },
@@ -2166,6 +2242,162 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## AhrefsTop\n\nScrapes AhrefsTop public website profile pages to extract SEO and competitive metrics for domains and rankings. The Actor fetches Ahrefs' public site pages and parses Domain Rating, counts of linking/referring websites with month-over-month deltas, site title and description, global/country/category ranks and their changes, estimated organic traffic and monthly change, estimated traffic value in USD and change, organic keyword counts and top keywords (volume, estimated traffic, position and changes), top traffic countries (visits and share), top competitors and similarly ranked sites, and monthly historical series for traffic, traffic value and linking-website history. It supports multiple operational modes to return full profiles, authority/link summaries, backlink histories, traffic/rank/keyword data, one-row-per-competitor cards, and ranked/trending top-website lists (global, country, category, combined scopes). Technical behaviors include trying www/non-www host forms, deduplicating domains, capping total returned rows, and omitting empty fields; per-request records indicate the resolved host, source page URL, scrape timestamp, and whether the source page was missing or produced a short fetch error.\n\n## Use cases\n\n- SEO audits: retrieve Domain Rating, traffic, traffic value, keyword counts and rank movement in one request  \n- Link-building prospecting: compare linking-website counts and trends across candidate lists  \n- Competitor benchmarking: export multiple competitor cards per domain with traffic, traffic value, pages and authority metrics  \n- Market research: download global top-1000 or country/category top-100 rankings for lead scoring and segmentation  \n- Portfolio monitoring: track monthly search traffic, traffic value and referring-site history over time  \n- Content and keyword research: view a site’s top keywords with search volume, traffic contribution, positions and monthly changes",
+      "successRate": null,
+      "popularity": 203
+    },
+    {
+      "id": "xyrelith-data~amazon-ad-library",
+      "actorId": "7RSZNHchQbsOVYB4R",
+      "title": "Amazon EU Ad Repository Scraper — DSA Ads, Creatives & Reach",
+      "description": "Query Amazon's EU Digital Services Act ad repository across nine storefronts: keyword or ad-id lookup, restricted-ad browse, advertiser and payer filters, per-country reach bands and creatives saved to storage.",
+      "categories": [
+        "GENERATE_LEADS",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_COMPETITORS",
+        "B2B_AND_COMPANY_DATA",
+        "ECOMMERCE",
+        "AMAZON",
+        "COMPANY_DATA",
+        "CONTACT_DETAILS",
+        "VIDEOS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/ynq-fdVSy5Yimu95T0gqYUAzS6G-yN957AYFQFJiq4M/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdG5CVmp0M0NYbWNVckVFM0wtYWN0b3ItN1JTWk5IY2hRYnNPVllCNFItUXdmaWpiRzlZbS1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/xyrelith-data/amazon-ad-library",
+      "stats": {
+        "totalUsers": 3,
+        "totalRuns": 20,
+        "totalUsers7Days": 2,
+        "totalUsers30Days": 2,
+        "totalUsers90Days": 2,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## Amazon EU Ad Repository Scraper\n\nA scraper for Amazon's EU public ad repository (published under the Digital Services Act) that converts the ad-library JSON into structured, keyword-rich records for sponsored ads and affiliate/influencer content across nine EU storefronts (Germany, France, Italy, Spain, Netherlands, Poland, Sweden, Belgium, Ireland). Supports three retrieval modes: keyword/browse search, exact ad ID/URL lookup, and fetching the removed/compliance catalogue. Extracts advertiser and payer identity, advertisement text and purposes, first and last delivery dates and delivery duration, targeting methods with plain-language descriptions, per-country and per-store reach/impression bands, landing pages and derived ASIN/product/store links, creatives (image, video, audio) with media metadata and optional download/preservation to run storage and stable media links, moderation and restriction categories and automated detection flags, and provenance fields for traceability. The Actor queries Amazon’s public ad-library endpoints, parses ad records into row-oriented outputs, omits empty fields, and reports media presence and types when files are not preserved.\n\n## Use cases\n\n- Competitive intelligence — follow a brand's sponsored products and affiliate creators across EU stores.  \n- Retail-media research — measure how many ads a seller runs and the reach band per country.  \n- Creative monitoring — keep a dated archive of ad images and videos before source links expire.  \n- Compliance and DSA studies — export removed ads with restriction categories and detection flags.  \n- Lead generation — find active advertisers and the legal entities paying for their ads.  \n- Marketplace analytics — join ad activity with product/ASIN data for category-level insight.",
+      "successRate": null,
+      "popularity": 203
+    },
+    {
+      "id": "dataspryva~amazon-search-category-and-seller-listings",
+      "actorId": "jLafkpWTCRAFfUa54",
+      "title": "Amazon Search, Category & Seller Listings Extractor",
+      "description": "Get Amazon products from search results, categories, seller storefronts, or ASIN lookups across 20+ marketplaces, with price, rating, badges, deals, and delivery details.",
+      "categories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_PRODUCTS_AND_PRICES",
+        "ECOMMERCE",
+        "AMAZON",
+        "PRODUCTS",
+        "PROFILES",
+        "REVIEWS",
+        "SEARCH_RESULTS",
+        "SEO_ANALYTICS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/LHreb2oHfgtNoTy23gsKejJllV94mZhfH7wn8lQcJIU/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20venE4bEticEx6VGpHRGF5UEMtYWN0b3ItakxhZmtwV1RDUkFGZlVhNTQtNlIzSzVDN2RkOS1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/dataspryva/amazon-search-category-and-seller-listings",
+      "stats": {
+        "totalUsers": 3,
+        "totalRuns": 26,
+        "totalUsers7Days": 2,
+        "totalUsers30Days": 2,
+        "totalUsers90Days": 2,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## Amazon Search, Category & Seller Listings Extractor\n\nExtracts Amazon product listings and optionally enriches product-detail pages across searches, category pages, seller storefronts, ASINs, and exact product URLs across multiple marketplaces. Combines multiple input sources in a single run with ASIN-level deduplication and pagination; captures listing-card metadata such as price (current, list/typical, discount), brand, star rating and review count, badges and deal evidence, images and gallery thumbnails, delivery/shipping hints, organic vs sponsored placement and position, variant counts, offer counts and lowest offers, category placement, facets and related searches. Optional detail-page enrichment visits product pages to capture full specifications, gallery images, rating histogram/breakdown, reviews link/answered-questions, seller identity, variant attributes and ASINs, bestseller ranks, breadcrumbs, description/features, delivery/return/support details and stock hints. Technical approach uses a Playwright browser-based scraper with session warm-up, human-like pacing and jitter, automatic non-residential proxy selection in the marketplace country, and retry/classification for interstitials, rate limits and challenges; outputs are product-level records with empty fields omitted and support for sorting and filtering (price ranges, rating thresholds, sponsored/deal/Prime filters) and multi-marketplace comparisons.\n\n## Use cases\n\n- Competitor price tracking — monitor current price, list/typical price, and visible deal evidence.  \n- Category and keyword research — collect top products with brand, rating, and organic rank.  \n- Sponsored-placement analysis — compare organic position with sponsored placements.  \n- Seller storefront audits — enumerate a seller’s listed products across storefronts.  \n- Product research — retrieve full specifications, image gallery, variants, and bestseller ranks for a shortlist.  \n- Multi-marketplace checks — compare the same ASIN or keyword across multiple Amazon storefronts.",
       "successRate": null,
       "popularity": 203
     },
@@ -2849,6 +3081,87 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## Freelancermap Projects & Freelancer Profiles Scrape\n\nScrapes live IT project listings and freelancer profiles from freelancermap.com to produce structured project and freelancer records for search, enrichment and analysis. Supports targeted and broad searches by keyword, skill, category, country, city, contract type and workplace setup, or direct project/profile URLs; provides four operational modes: project search, freelancer search, project detail and freelancer profile detail. Outputs comprehensive project data (titles and descriptions, required skills, industry, contract and remote share, budget amounts and currency, start and duration details, workload and status flags, posting and expiry dates, reference/company/poster information, locations) and comprehensive freelancer data (published rate and currency, experience and seniority signals, skills and skills counts, spoken languages with proficiency levels, availability and availability percentage, travel preferences, certifications, project history, portfolio items, public recommendations, attachment file names, membership/freshness signals and avatar). Technically, the Actor fetches public JSON endpoints and pages over HTTP without credentials, slices queries across site facets (sort orders, contract/workplace buckets, categories, countries, industries, posting dates, languages, rate and availability thresholds), merges and de-duplicates facet slices to expand coverage beyond the anonymous first page, supports multiple queries per run and optional detail-page enrichment, and omits empty fields instead of emitting nulls.\n\n## Use cases\n\n- Recruiters and staffing agencies monitoring fresh freelance IT demand.  \n- Sourcing shortlists of available freelancers by skill, language and rate.  \n- Rate and skill benchmarking across European IT markets.  \n- Lead generation from projects that disclose the hiring company and poster.",
+      "successRate": null,
+      "popularity": 203
+    },
+    {
+      "id": "nimbryxo-studio~goldenpages-ie-business-finder-by-county",
+      "actorId": "KXorsB6UBBJ2pLjCz",
+      "title": "GoldenPages.ie Business Finder by County & Category",
+      "description": "Search Ireland's GoldenPages.ie directory by category and county or town, or fetch full profile data for specific businesses, including hours, ratings, and contact details.",
+      "categories": [
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "GENERATE_LEADS",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "MAP_BUSINESSES_BY_TYPE_AND_LOCATION",
+        "B2B_AND_COMPANY_DATA",
+        "MAPS_AND_LOCAL_BUSINESSES",
+        "YELLOW_PAGES",
+        "COMPANY_DATA",
+        "CONTACT_DETAILS",
+        "PLACES",
+        "PROFILES",
+        "REVIEWS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/yLnmZpsT2A5wEngYCaEat6Wofxj92snbsHjW2Yhcwf0/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vSVlnQkRpWHRIT2lqQWFVZWwtYWN0b3ItS1hvcnNCNlVCQkoycExqQ3otWlR0aGtZYlg3Sy1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/nimbryxo-studio/goldenpages-ie-business-finder-by-county",
+      "stats": {
+        "totalUsers": 3,
+        "totalRuns": 9,
+        "totalUsers7Days": 2,
+        "totalUsers30Days": 2,
+        "totalUsers90Days": 2,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## GoldenPages.ie Business Finder by County & Category\n\nA web-scraping Actor that converts GoldenPages.ie business listings into a structured lead and research dataset for Ireland: it performs category- or keyword-based and location-based searches (county, city, town or nationwide), runs multiple category × location pairs with deduplication, and extracts contact, address components (including Eircode when published), coordinates, business type, ratings, review metadata, opening hours, payment methods, social profiles, images and summary/full descriptions. Technical approach: reads public search and profile pages and extracts embedded JSON-LD from search results to populate listing fields without an extra request, opens profile pages on demand to collect emails, FAQs, full descriptions, gallery images and published review text, computes geospatial distances from a supplied centre using published coordinates for radius filtering, normalises payment and business-type values, parses structured opening-hours entries and review author/date/rating/text, and can copy selected images into run storage to produce stable public image URLs. Extraction pipeline uses a cookieless HTML mirror over HTTP (Chrome user agent) with a headless-browser + regional proxy fallback for pages that require rendering.\n\n## Use cases\n\n- Search businesses by category or free-text keyword across one or many Irish counties, cities or towns, or nationwide.  \n- Run multiple categories and multiple locations in a single batch and remove duplicate business listings.  \n- Filter results before export by verified badge, minimum rating, and presence of contact data (phone, website, published email), opening hours or coordinates.  \n- Perform proximity searches around a latitude/longitude centre with a kilometre radius and computed distances based on published coordinates.  \n- Fetch full business profiles to extract published emails, FAQ items, full descriptions, photo galleries and published review text.  \n- Ingest lists of GoldenPages URLs (profile pages, advanced-search or category browse pages) and paginate listing URLs.  \n- Preserve Irish name diacritics when building search URLs and retain them in outputs.  \n- Normalise payment methods, map schema.org business types, parse structured opening hours and aggregate social profile links and images for lead-generation and market research.",
       "successRate": null,
       "popularity": 203
     },
@@ -3926,6 +4239,80 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## Lowe's Price, Stock & Specification Scraper\n\nA scraper that discovers Lowe's product pages by keyword search, department/category URL, item number, or product URL and reads live product data from Lowe's product pages. Discovery uses a public web index to locate candidate product pages and category browsing falls back to keyword-derived discovery when necessary. For each product found the Actor extracts store-aware pricing and promotion details (current price, sale/was price, discounts, currency, sale end), fulfilment and stock information by method (online, pickup, in-store), availability quantities and delivery/lead dates, product identity and merchandising context (model, brand, title, images, videos, category and merchandising placement), aggregate ratings and review counts, detailed specification data (spec sheets, key specs, UPC/barcodes, dimensions, weight, manuals/guides, warranty), variant groups and selected options when exposed, and merchandising flags (badges, sponsored/marketplace/special-order indicators). The Actor deduplicates across queries and pages, omits empty fields, reads live product state at run time, and manages request routing and retries automatically.\n\n## Use cases\n\n- Track price and sale/was price changes for a product list or an entire department.  \n- Build a store-level stock and fulfilment tracker for items you restock.  \n- Compare specifications, dimensions, manuals, and ratings across competing products.  \n- Feed Lowe's product data into price-comparison, estimating, or catalog systems.  \n- Find current Lowe's product pages for a keyword without maintaining a manual link list.",
+      "successRate": null,
+      "popularity": 203
+    },
+    {
+      "id": "dataspryva~mercadolibre-mexico-marketplace-price-scraper",
+      "actorId": "ivQSE0xqPyobEakbk",
+      "title": "MercadoLibre Mexico Marketplace Price Scraper",
+      "description": "Search MercadoLibre Mexico by keyword or category URL and get price, discount, condition, seller, brand and rating for each matching product, filterable by condition and price range.",
+      "categories": [
+        "TRACK_PRODUCTS_AND_PRICES",
+        "ECOMMERCE",
+        "PRODUCTS",
+        "REVIEWS",
+        "SEARCH_RESULTS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/nRMDrClonUrW36wFiXPhmNICxsYpkKwSZ5cRYQm-_LI/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20venE4bEticEx6VGpHRGF5UEMtYWN0b3ItaXZRU0UweHFQeW9iRWFrYmsteWdOYzJlQTJIZy1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/dataspryva/mercadolibre-mexico-marketplace-price-scraper",
+      "stats": {
+        "totalUsers": 3,
+        "totalRuns": 18,
+        "totalUsers7Days": 2,
+        "totalUsers30Days": 2,
+        "totalUsers90Days": 2,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## MercadoLibre Mexico Marketplace Price Scraper\n\nA web-scraping Actor that extracts product and listing data from the MercadoLibre Mexico marketplace (mercadolibre.com.mx) for price tracking, discount detection, seller comparison and catalog enrichment. It reads public listing pages and individual product pages without credentials, cookies, or API keys; supports searches by keyword, listing URL or category with paginated listing traversal, and full product-page extraction by URL or item identifier. The Actor can apply filters for condition, price range, sort order and free-shipping, optionally open each product page to enrich listing-card results, and emits structured product and listing records containing identifiers, titles and URLs, pricing (current and pre-discount), discount percentage, condition, availability and sold counts, seller and rating information, shipping badges, images and image counts, specifications and variations, category and promotion metadata, and scrape timestamps. Pagination is performed in fixed-size pages until a defined record limit or source exhaustion; the Actor includes request retry and session rotation behavior to mitigate transient access issues.\n\n## Use cases\n\n- Price monitoring to track how listed prices change over time  \n- Competitive research to compare sellers, shipping options and ratings for search queries  \n- Secondary-market analysis by filtering for used or refurbished items  \n- Discount tracking to detect newly discounted listings via percentage-off data  \n- Catalog enrichment by pulling product specs, images, stock and variation details",
       "successRate": null,
       "popularity": 203
     },
@@ -5012,82 +5399,6 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## startup.jobs Category & Keyword Job Scraper\n\nA web-scraping Actor that harvests live job listings from startup.jobs by category, role taxonomy, keyword, company and location, and by filters for workplace type (remote/hybrid/on-site), employment type, experience band and published salary ranges; it extracts structured metadata (posting date, company name and website, company logo), structured location parts (city/state/country/country code), workplace and employment classifications, experience level bands, published salary ranges with currency and pay-interval, USD-converted salary bounds, role/skill/seniority tags, and the full plain-text job description and job page URL. The Actor validates each candidate against the live source and skips closed or unavailable listings, can surface up to 500 matches per query slice, and requires no login, cookies or API key.\n\n## Use cases\n\n- Recruiting and sourcing: build fresh pipelines of startup openings by role, location and pay  \n- Job-board aggregation: ingest startup-specific listings for search products or newsletters  \n- Compensation research: compare published salary ranges across roles, companies and markets  \n- Remote-work tracking: monitor remote, hybrid or on-site startup hiring trends  \n- Market intelligence: track which roles, skills and seniority levels startups are hiring for right now",
-      "successRate": null,
-      "popularity": 203
-    },
-    {
-      "id": "vexaloom-labs~threads-public-post-reply-and-profile-data",
-      "actorId": "NDX2IJDj7DrmBJF2J",
-      "title": "Threads Public Post, Reply & Profile Data Extractor",
-      "description": "Pull posts, replies, media, reposts, keyword search, hashtag search, or a post's reply thread from Threads, with real engagement counts, captions, media, and profile bios.",
-      "categories": [
-        "BRAND_MONITORING",
-        "TRACK_ONLINE_CONVERSATIONS_AND_ENGAGEMENT",
-        "SOCIAL_MEDIA",
-        "THREADS",
-        "COMMENTS",
-        "PROFILES",
-        "SOCIAL_POSTS",
-        "RUN"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/so4vjkRaf5jPztJUFVdsm6rY3PFcc9dkXjMYe6hqfmA/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3ItTkRYMklKRGo3RHJtQkpGMkotangwOURNR1doSS1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/vexaloom-labs/threads-public-post-reply-and-profile-data",
-      "stats": {
-        "totalUsers": 3,
-        "totalRuns": 42,
-        "totalUsers7Days": 2,
-        "totalUsers30Days": 2,
-        "totalUsers90Days": 2,
-        "actorReviewRating": 0,
-        "actorReviewCount": 0
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "isPPEPlatformUsagePaidByUser": true
-      },
-      "readmeSummary": "## Threads Public Post, Reply & Profile Data Extractor\n\nExtracts public data from Threads: collects profile posts, replies, media, reposts, keyword and hashtag search results, discovered profiles, or a single post with its full reply thread. Operates in multiple modes (profile feeds, profile replies, profile media, profile reposts, keyword search, hashtag/topic search, profile discovery by keyword, and post+reply-thread capture). Uses deep pagination for profile feeds and reply threads to retrieve large volumes of items, and supports date-window filtering (ISO dates or relative windows). Returns structured, timestamped records that include post text and timestamps, public engagement metrics (likes, replies/comments, reposts, quote counts, reshares), thread context (reply relationships and thread position), extracted entities (hashtags, mentions, outbound URLs, link-card metadata), and full media metadata (photo, video, carousel links and dimensions). Media rehosting is supported: photos and videos are copied to durable storage while preserving the original signed link and its expiry. Emits profile metadata alongside posts or via profile discovery runs, including bio text, follower and thread counts, verification status, profile pictures, bio links, topical labels, account visibility flags, public view counts, and connected profile links. Empty fields are omitted; all timestamps use ISO 8601 UTC. The Actor reads only publicly visible content and does not require authentication or manual proxy configuration.\n\n## Use cases\n\n- Social listening: follow keywords or hashtags and monitor new posts for dashboards and alerts.  \n- Competitor tracking: compare engagement and export post histories for trend analysis.  \n- Influencer research: collect follower counts, bios, topical labels, and recent performance for partnership assessment.  \n- Community analysis: export full reply threads and analyze conversation development and dynamics.  \n- Content planning: study formats and topics that generate likes, replies, and reposts in a niche.  \n- Academic research: archive public conversations with stable, structured metadata for later analysis.",
       "successRate": null,
       "popularity": 203
     },
@@ -7303,82 +7614,6 @@
       "popularity": 106
     },
     {
-      "id": "dataspryva~google-maps-restaurant-menu-and-popular-dish",
-      "actorId": "tXaH53j6e7DJ08To5",
-      "title": "Google Maps Restaurant Menu & Popular Dish Extractor",
-      "description": "Extract a restaurant's menu items from its Google Maps place page - dish name, photo, Popular badge, menu section, and an external menu link when the business has one.",
-      "categories": [
-        "TRACK_PRODUCTS_AND_PRICES",
-        "SCRAPE_GROCERY_PRICES_AND_FOOD_DELIVERY_MENUS",
-        "MAPS_AND_LOCAL_BUSINESSES",
-        "GOOGLE",
-        "GOOGLE_MAPS",
-        "PLACES",
-        "PRODUCTS",
-        "RUN"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/2mPScUJS1ht1JRkKQYcDHjGMrhrj2UO5FtYpFMjQUGY/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20venE4bEticEx6VGpHRGF5UEMtYWN0b3ItdFhhSDUzajZlN0RKMDhUbzUtWTlIdjh4T0hadi1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/dataspryva/google-maps-restaurant-menu-and-popular-dish",
-      "stats": {
-        "totalUsers": 6,
-        "totalRuns": 39,
-        "totalUsers7Days": 0,
-        "totalUsers30Days": 1,
-        "totalUsers90Days": 3,
-        "actorReviewRating": 0,
-        "actorReviewCount": 0
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "isPPEPlatformUsagePaidByUser": true
-      },
-      "readmeSummary": "## Google Maps Restaurant Menu & Price Scraper\n\nA scraper that collects restaurant menu and price data from Google Maps place entries and from restaurants' public menu pages, producing dish-level records that include menu section, item name, item description, published price text, parsed numeric price and currency when unambiguous, dish photos, detected menu sections and menu URL, menu provenance and provider label, and full place context such as address, rating, review count, price level, categories, website and geographic coordinates. The Actor supports lookup by place identifiers/URLs or by search queries (cuisine + city), processes batches of restaurants with a per-place item cap, detects Google's inline menus and provider-supplied menus, optionally captures popularity badges, emits a single summary row when no readable menu is present, and omits empty/unavailable fields instead of returning explicit nulls.\n\n## Use cases\n\n- Menu intelligence: track dish names, sections and prices across a city or chain  \n- Delivery and food-tech catalogues: seed dish catalogs with names, descriptions, photos and price text  \n- Restaurant lead enrichment: attach menu coverage, website, rating and place context to place lists  \n- Market research: compare cuisine pricing and menu depth across neighbourhoods  \n- Hospitality monitoring: detect menu changes, new sections and removed dishes over time",
-      "successRate": null,
-      "popularity": 106
-    },
-    {
       "id": "dataspryva~youtube-live-stream-and-replay-chat-extractor",
       "actorId": "KuR4Wj8bAkeGAly61",
       "title": "YouTube Live Stream & Replay Chat Extractor",
@@ -7604,6 +7839,84 @@
       "readmeSummary": "## Naver Shopping Price & Review Scraper\n\nCollects product-level search results from Naver Shopping's anonymous mobile search page for a list of keywords (Korean or English). The Actor fetches the embedded mobile shopping state per keyword, flattens product cards (marketplace, catalog and sponsored), de-duplicates by product identifier across keywords, strips HTML highlight tags, and emits rich card-level metadata (30+ fields) including pricing and discount data, price range and currency, rating and review counts, competing seller counts, delivery fee/labels and fast-delivery flags, variant/purchase options, category ID hierarchy, image and product links, store badges and seller identifiers, sponsored/organic flag and card type, search rank and run-level timestamp. It supports including or excluding sponsored cards, local KRW price filtering and local sorting of the fetched set (relevance / price / reviews), and returns up to 90 product cards per keyword as presented on Naver's mobile page.\n\n## Use cases\n\n- Price monitoring for keyword-based product snapshots and discount tracking  \n- Assortment research to identify which stores and brands appear for category searches  \n- Review intelligence by sorting fetched sets by rating volume to find established products  \n- Delivery benchmarking to compare free/paid delivery and fast-delivery labels across sellers  \n- Catalog enrichment by attaching Naver category IDs, images and product links to existing feeds  \n- Campaign tracking with the ability to keep sponsored cards and mark them for later separation",
       "successRate": null,
       "popularity": 105
+    },
+    {
+      "id": "nimbryxo-studio~google-maps-review-and-contributor-activity",
+      "actorId": "SScmkjFpc4NuTczgt",
+      "title": "Google Maps Review & Contributor Activity Scraper",
+      "description": "Get reviews for any Google Maps business or place, or switch to author mode to pull everything one Google reviewer has written. Includes ratings, review text, dates, likes, and owner replies.",
+      "categories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "COLLECT_AND_ANALYZE_CUSTOMER_REVIEWS",
+        "MAPS_AND_LOCAL_BUSINESSES",
+        "REVIEW_SITES",
+        "GOOGLE",
+        "GOOGLE_MAPS",
+        "PLACES",
+        "PROFILES",
+        "REVIEWS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/8EeHHyXYtqLna_0I3aZyZot-30V8ApWcNhSomfFZoMk/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vSVlnQkRpWHRIT2lqQWFVZWwtYWN0b3ItU1NjbWtqRnBjNE51VGN6Z3QtMHpEOU1OSXpxSC1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/nimbryxo-studio/google-maps-review-and-contributor-activity",
+      "stats": {
+        "totalUsers": 4,
+        "totalRuns": 54,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 1,
+        "totalUsers90Days": 1,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## Google Maps Review & Contributor Activity Scraper\n\nA scraper that harvests Google Maps review and contributor activity data into structured records: complete review histories for places, search-driven place discovery, and reviewer-centric contribution lists. It accepts place links/IDs, shared map links, feature IDs, numeric CIDs, Google Maps search queries, or reviewer profile links and then walks Google Maps pages to collect every review element Google shows — stars, full review text plus Google's translation, exact dates (first-published and edits when available), owner replies, photos and videos (with optional media metadata), sub-ratings and visit/context labels, reviewer identity and activity counts, and place metadata (address, coordinates, phone, website, neighborhood, city, country, operational status). The Actor supports filtering and ordering (date ranges, keywords, star ratings, written-text/owner-reply/photo presence, review language; newest/most-relevant/highest/lowest orders), scheduled monitoring that returns only newly added or edited reviews since a prior run, optional enrichment of reviewer profiles (likes, view counts, Local Guide level and publication timestamps), optional place summaries (rating histograms, topic chips, attribute groups, service options, on-site subplaces, hotel amenities, partner-site reviews) and optional reviewer summaries (lifetime contribution counts and profile metadata). Outputs are conceptually review records, reviewer contribution records, optional place summaries and optional partner-site reviews, with empty Google-hidden fields omitted.\n\n## Use cases\n\n- Reputation tracking for branches and franchises: scheduled monitoring to collect only new reviews per location  \n- Competitor and market research: search a category and city, then compare rating breakdowns, topics and complaints  \n- Customer-experience analytics: feed full review texts, translations, sub-ratings and visit context into sentiment or topic models  \n- Lead generation for agencies: find businesses with recent low ratings or without owner replies  \n- Trust and safety: review a reviewer's whole activity to detect unusual patterns and see which places they reviewed and when",
+      "successRate": null,
+      "popularity": 104
     },
     {
       "id": "dataspryva~home-depot-search-results-and-price-tracker",
@@ -7834,84 +8147,6 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## Facebook Group Feed & Engagement Extractor\n\nA Facebook group scraper and engagement extractor that collects public group posts and individual post threads as structured metadata and content for analysis: full post text, author identity and profile links, creation timestamps, media attachments with direct URLs and dimensions, hashtags/mentions and external links, post type classification (text/photo/video/link/share), reaction totals and per-reaction-type breakdown, comment and share counts, inline top comments and optional full threaded comments with nested replies, and original post details for reshares. The Actor can also enrich results with group profile metadata (name, description, member counts, creation date, admins, rules, privacy/discoverability, and tags), supports multiple feed orderings, applies date and keyword filters while collecting, monitors for new posts across runs, handles multilingual content, respects source pagination for comments, omits empty fields, and operates on public data without login, cookies, or manual proxy configuration.\n\n## Use cases\n\n- Collect public Facebook group posts as structured data for research or analytics (text, media, timestamps, authors).  \n- Extract engagement metrics and reaction breakdowns for trend or sentiment analysis.  \n- Fetch full comment threads including nested replies for moderation, conversation analysis, or dataset building.  \n- Enrich posts with group profile metadata (member counts, admins, rules, privacy) for audience or community profiling.  \n- Scrape individual group post URLs to retrieve a single post and its comment thread.  \n- Monitor groups for new posts on a schedule or across runs (change detection).  \n- Apply in-collection filters by date range or keyword to narrow results.  \n- Collect listings or buy/sell posts using the Actor's feed ordering options.  \n- Handle multilingual group content (English, Arabic, Vietnamese, etc.) and mixed formats.",
-      "successRate": null,
-      "popularity": 103
-    },
-    {
-      "id": "nimbryxo-studio~google-maps-review-and-contributor-activity",
-      "actorId": "SScmkjFpc4NuTczgt",
-      "title": "Google Maps Review & Contributor Activity Scraper",
-      "description": "Get reviews for any Google Maps business or place, or switch to author mode to pull everything one Google reviewer has written. Includes ratings, review text, dates, likes, and owner replies.",
-      "categories": [
-        "RESEARCH_MARKETS_AND_COMPETITORS",
-        "COLLECT_AND_ANALYZE_CUSTOMER_REVIEWS",
-        "MAPS_AND_LOCAL_BUSINESSES",
-        "REVIEW_SITES",
-        "GOOGLE",
-        "GOOGLE_MAPS",
-        "PLACES",
-        "PROFILES",
-        "REVIEWS",
-        "RUN"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/8EeHHyXYtqLna_0I3aZyZot-30V8ApWcNhSomfFZoMk/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vSVlnQkRpWHRIT2lqQWFVZWwtYWN0b3ItU1NjbWtqRnBjNE51VGN6Z3QtMHpEOU1OSXpxSC1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/nimbryxo-studio/google-maps-review-and-contributor-activity",
-      "stats": {
-        "totalUsers": 3,
-        "totalRuns": 52,
-        "totalUsers7Days": 0,
-        "totalUsers30Days": 1,
-        "totalUsers90Days": 1,
-        "actorReviewRating": 0,
-        "actorReviewCount": 0
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "isPPEPlatformUsagePaidByUser": true
-      },
-      "readmeSummary": "## Google Maps Review & Contributor Activity Scraper\n\nA scraper that harvests Google Maps review and contributor activity data into structured records: complete review histories for places, search-driven place discovery, and reviewer-centric contribution lists. It accepts place links/IDs, shared map links, feature IDs, numeric CIDs, Google Maps search queries, or reviewer profile links and then walks Google Maps pages to collect every review element Google shows — stars, full review text plus Google's translation, exact dates (first-published and edits when available), owner replies, photos and videos (with optional media metadata), sub-ratings and visit/context labels, reviewer identity and activity counts, and place metadata (address, coordinates, phone, website, neighborhood, city, country, operational status). The Actor supports filtering and ordering (date ranges, keywords, star ratings, written-text/owner-reply/photo presence, review language; newest/most-relevant/highest/lowest orders), scheduled monitoring that returns only newly added or edited reviews since a prior run, optional enrichment of reviewer profiles (likes, view counts, Local Guide level and publication timestamps), optional place summaries (rating histograms, topic chips, attribute groups, service options, on-site subplaces, hotel amenities, partner-site reviews) and optional reviewer summaries (lifetime contribution counts and profile metadata). Outputs are conceptually review records, reviewer contribution records, optional place summaries and optional partner-site reviews, with empty Google-hidden fields omitted.\n\n## Use cases\n\n- Reputation tracking for branches and franchises: scheduled monitoring to collect only new reviews per location  \n- Competitor and market research: search a category and city, then compare rating breakdowns, topics and complaints  \n- Customer-experience analytics: feed full review texts, translations, sub-ratings and visit context into sentiment or topic models  \n- Lead generation for agencies: find businesses with recent low ratings or without owner replies  \n- Trust and safety: review a reviewer's whole activity to detect unusual patterns and see which places they reviewed and when",
       "successRate": null,
       "popularity": 103
     },
@@ -9537,84 +9772,6 @@
       "popularity": 102
     },
     {
-      "id": "xyrelith-data~amazon-ad-library",
-      "actorId": "7RSZNHchQbsOVYB4R",
-      "title": "Amazon EU Ad Repository Scraper — DSA Ads, Creatives & Reach",
-      "description": "Query Amazon's EU Digital Services Act ad repository across nine storefronts: keyword or ad-id lookup, restricted-ad browse, advertiser and payer filters, per-country reach bands and creatives saved to storage.",
-      "categories": [
-        "GENERATE_LEADS",
-        "RESEARCH_MARKETS_AND_COMPETITORS",
-        "TRACK_COMPETITORS",
-        "B2B_AND_COMPANY_DATA",
-        "ECOMMERCE",
-        "AMAZON",
-        "COMPANY_DATA",
-        "CONTACT_DETAILS",
-        "VIDEOS",
-        "RUN"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/ynq-fdVSy5Yimu95T0gqYUAzS6G-yN957AYFQFJiq4M/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdG5CVmp0M0NYbWNVckVFM0wtYWN0b3ItN1JTWk5IY2hRYnNPVllCNFItUXdmaWpiRzlZbS1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/xyrelith-data/amazon-ad-library",
-      "stats": {
-        "totalUsers": 2,
-        "totalRuns": 19,
-        "totalUsers7Days": 1,
-        "totalUsers30Days": 1,
-        "totalUsers90Days": 1,
-        "actorReviewRating": 0,
-        "actorReviewCount": 0
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "isPPEPlatformUsagePaidByUser": true
-      },
-      "readmeSummary": "## Amazon EU Ad Repository Scraper\n\nA scraper for Amazon's EU public ad repository (published under the Digital Services Act) that converts the ad-library JSON into structured, keyword-rich records for sponsored ads and affiliate/influencer content across nine EU storefronts (Germany, France, Italy, Spain, Netherlands, Poland, Sweden, Belgium, Ireland). Supports three retrieval modes: keyword/browse search, exact ad ID/URL lookup, and fetching the removed/compliance catalogue. Extracts advertiser and payer identity, advertisement text and purposes, first and last delivery dates and delivery duration, targeting methods with plain-language descriptions, per-country and per-store reach/impression bands, landing pages and derived ASIN/product/store links, creatives (image, video, audio) with media metadata and optional download/preservation to run storage and stable media links, moderation and restriction categories and automated detection flags, and provenance fields for traceability. The Actor queries Amazon’s public ad-library endpoints, parses ad records into row-oriented outputs, omits empty fields, and reports media presence and types when files are not preserved.\n\n## Use cases\n\n- Competitive intelligence — follow a brand's sponsored products and affiliate creators across EU stores.  \n- Retail-media research — measure how many ads a seller runs and the reach band per country.  \n- Creative monitoring — keep a dated archive of ad images and videos before source links expire.  \n- Compliance and DSA studies — export removed ads with restriction categories and detection flags.  \n- Lead generation — find active advertisers and the legal entities paying for their ads.  \n- Marketplace analytics — join ad activity with product/ASIN data for category-level insight.",
-      "successRate": null,
-      "popularity": 102
-    },
-    {
       "id": "crawlyth-forge~amazon-live-scraper",
       "actorId": "rtiEnefryPwa4i8op",
       "title": "Amazon Live Shoppable Stream & Creator Tracker",
@@ -9847,84 +10004,6 @@
       "popularity": 102
     },
     {
-      "id": "dataspryva~amazon-search-category-and-seller-listings",
-      "actorId": "jLafkpWTCRAFfUa54",
-      "title": "Amazon Search, Category & Seller Listings Extractor",
-      "description": "Get Amazon products from search results, categories, seller storefronts, or ASIN lookups across 20+ marketplaces, with price, rating, badges, deals, and delivery details.",
-      "categories": [
-        "RESEARCH_MARKETS_AND_COMPETITORS",
-        "TRACK_PRODUCTS_AND_PRICES",
-        "ECOMMERCE",
-        "AMAZON",
-        "PRODUCTS",
-        "PROFILES",
-        "REVIEWS",
-        "SEARCH_RESULTS",
-        "SEO_ANALYTICS",
-        "RUN"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/LHreb2oHfgtNoTy23gsKejJllV94mZhfH7wn8lQcJIU/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20venE4bEticEx6VGpHRGF5UEMtYWN0b3ItakxhZmtwV1RDUkFGZlVhNTQtNlIzSzVDN2RkOS1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/dataspryva/amazon-search-category-and-seller-listings",
-      "stats": {
-        "totalUsers": 2,
-        "totalRuns": 23,
-        "totalUsers7Days": 1,
-        "totalUsers30Days": 1,
-        "totalUsers90Days": 1,
-        "actorReviewRating": 0,
-        "actorReviewCount": 0
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "isPPEPlatformUsagePaidByUser": true
-      },
-      "readmeSummary": "## Amazon Search, Category & Seller Listings Extractor\n\nExtracts Amazon product listings and optionally enriches product-detail pages across searches, category pages, seller storefronts, ASINs, and exact product URLs across multiple marketplaces. Combines multiple input sources in a single run with ASIN-level deduplication and pagination; captures listing-card metadata such as price (current, list/typical, discount), brand, star rating and review count, badges and deal evidence, images and gallery thumbnails, delivery/shipping hints, organic vs sponsored placement and position, variant counts, offer counts and lowest offers, category placement, facets and related searches. Optional detail-page enrichment visits product pages to capture full specifications, gallery images, rating histogram/breakdown, reviews link/answered-questions, seller identity, variant attributes and ASINs, bestseller ranks, breadcrumbs, description/features, delivery/return/support details and stock hints. Technical approach uses a Playwright browser-based scraper with session warm-up, human-like pacing and jitter, automatic non-residential proxy selection in the marketplace country, and retry/classification for interstitials, rate limits and challenges; outputs are product-level records with empty fields omitted and support for sorting and filtering (price ranges, rating thresholds, sponsored/deal/Prime filters) and multi-marketplace comparisons.\n\n## Use cases\n\n- Competitor price tracking — monitor current price, list/typical price, and visible deal evidence.  \n- Category and keyword research — collect top products with brand, rating, and organic rank.  \n- Sponsored-placement analysis — compare organic position with sponsored placements.  \n- Seller storefront audits — enumerate a seller’s listed products across storefronts.  \n- Product research — retrieve full specifications, image gallery, variants, and bestseller ranks for a shortlist.  \n- Multi-marketplace checks — compare the same ASIN or keyword across multiple Amazon storefronts.",
-      "successRate": null,
-      "popularity": 102
-    },
-    {
       "id": "crawlyth-forge~amazon-seller-forums-news-scraper",
       "actorId": "w0LL1QbpPdxEfbkDB",
       "title": "Amazon Seller Forums & Seller News Monitor",
@@ -10025,7 +10104,7 @@
       "url": "https://apify.com/xyrelith-data/amazon-seller-discovery-leads",
       "stats": {
         "totalUsers": 2,
-        "totalRuns": 82,
+        "totalRuns": 84,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
@@ -16030,7 +16109,7 @@
       "url": "https://apify.com/dataspryva/designrush-agency-directory-and-profile-extractor",
       "stats": {
         "totalUsers": 2,
-        "totalRuns": 5,
+        "totalRuns": 6,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
@@ -18028,7 +18107,7 @@
       "url": "https://apify.com/xyrelith-data/fb-keyword-search-scraper",
       "stats": {
         "totalUsers": 2,
-        "totalRuns": 19,
+        "totalRuns": 20,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
@@ -20441,87 +20520,6 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## GOC Optician & Optometrist Register Scraper\n\nScrapes and searches the General Optical Council Specialist Register (str.optical.org) to locate, verify, and export registrant and registered-optical-business records. Supports targeted searches by surname/forename, registration category, specialty, address/town text or postcode radius, company name, and exact registration numbers, plus a dedicated mode for a full registered-business export (~3,000 rows). The actor issues the same public search requests used by the register, parses returned HTML fragments, and optionally performs detail-page enrichment to extract professional qualifications, registered town, all published practice addresses and extracted postcodes, registration dates and statuses, specialty annotations (raw and normalized), fitness-to-practise decision titles and PDF links, canonical profile URLs, and timestamps. Technical capabilities include streaming results, pagination handling, retries for transient list errors, capped detail fetches with fallbacks to list-level data, deduplication by registration number, and multi-term merging for combined searches; outputs are emitted only when fields contain real, non-empty data.\n\n## Use cases\n\n- Search individual registrants by surname, forename, registration category, specialty, address/town text, postcode radius, or exact registration number.  \n- Search registered optical businesses by company name, registration number, or postcode radius.  \n- Bulk-verify a mixed list of registration numbers (registrants and businesses together) and report numbers not found.  \n- Export the entire registered-business list (~3,000 records) in a single run (list-only mode).  \n- Enrich search results with profile-level data: qualifications, registered town, every published practice address, extracted practice postcodes, and links to published fitness-to-practise decision PDFs.  \n- Run multiple search terms (multiple surnames, addresses, or company names) in one job and merge/deduplicate results by registration number.  \n- Produce clean output with empty fields omitted so every emitted field contains substantive data.",
-      "successRate": null,
-      "popularity": 102
-    },
-    {
-      "id": "nimbryxo-studio~goldenpages-ie-business-finder-by-county",
-      "actorId": "KXorsB6UBBJ2pLjCz",
-      "title": "GoldenPages.ie Business Finder by County & Category",
-      "description": "Search Ireland's GoldenPages.ie directory by category and county or town, or fetch full profile data for specific businesses, including hours, ratings, and contact details.",
-      "categories": [
-        "COLLECT_AND_DISTRIBUTE_CONTENT",
-        "GENERATE_LEADS",
-        "RESEARCH_MARKETS_AND_COMPETITORS",
-        "MAP_BUSINESSES_BY_TYPE_AND_LOCATION",
-        "B2B_AND_COMPANY_DATA",
-        "MAPS_AND_LOCAL_BUSINESSES",
-        "YELLOW_PAGES",
-        "COMPANY_DATA",
-        "CONTACT_DETAILS",
-        "PLACES",
-        "PROFILES",
-        "REVIEWS",
-        "RUN"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/yLnmZpsT2A5wEngYCaEat6Wofxj92snbsHjW2Yhcwf0/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vSVlnQkRpWHRIT2lqQWFVZWwtYWN0b3ItS1hvcnNCNlVCQkoycExqQ3otWlR0aGtZYlg3Sy1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/nimbryxo-studio/goldenpages-ie-business-finder-by-county",
-      "stats": {
-        "totalUsers": 2,
-        "totalRuns": 8,
-        "totalUsers7Days": 1,
-        "totalUsers30Days": 1,
-        "totalUsers90Days": 1,
-        "actorReviewRating": 0,
-        "actorReviewCount": 0
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "isPPEPlatformUsagePaidByUser": true
-      },
-      "readmeSummary": "## GoldenPages.ie Business Finder by County & Category\n\nA web-scraping Actor that converts GoldenPages.ie business listings into a structured lead and research dataset for Ireland: it performs category- or keyword-based and location-based searches (county, city, town or nationwide), runs multiple category × location pairs with deduplication, and extracts contact, address components (including Eircode when published), coordinates, business type, ratings, review metadata, opening hours, payment methods, social profiles, images and summary/full descriptions. Technical approach: reads public search and profile pages and extracts embedded JSON-LD from search results to populate listing fields without an extra request, opens profile pages on demand to collect emails, FAQs, full descriptions, gallery images and published review text, computes geospatial distances from a supplied centre using published coordinates for radius filtering, normalises payment and business-type values, parses structured opening-hours entries and review author/date/rating/text, and can copy selected images into run storage to produce stable public image URLs. Extraction pipeline uses a cookieless HTML mirror over HTTP (Chrome user agent) with a headless-browser + regional proxy fallback for pages that require rendering.\n\n## Use cases\n\n- Search businesses by category or free-text keyword across one or many Irish counties, cities or towns, or nationwide.  \n- Run multiple categories and multiple locations in a single batch and remove duplicate business listings.  \n- Filter results before export by verified badge, minimum rating, and presence of contact data (phone, website, published email), opening hours or coordinates.  \n- Perform proximity searches around a latitude/longitude centre with a kilometre radius and computed distances based on published coordinates.  \n- Fetch full business profiles to extract published emails, FAQ items, full descriptions, photo galleries and published review text.  \n- Ingest lists of GoldenPages URLs (profile pages, advanced-search or category browse pages) and paginate listing URLs.  \n- Preserve Irish name diacritics when building search URLs and retain them in outputs.  \n- Normalise payment methods, map schema.org business types, parse structured opening hours and aggregate social profile links and images for lead-generation and market research.",
       "successRate": null,
       "popularity": 102
     },
@@ -25309,7 +25307,7 @@
       "url": "https://apify.com/crawlyth-forge/imdb-people-scraper",
       "stats": {
         "totalUsers": 2,
-        "totalRuns": 12,
+        "totalRuns": 15,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
@@ -29353,80 +29351,6 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## Meetup & Lu.ma Event Finder by City, Group & Calendar\n\nA single Actor that reads public event data from both Meetup and Lu.ma and unifies searching and discovery across platforms. It supports multiple intent modes — keyword search, event lookup, group/profile browsing, group or calendar event lists, nearby discovery, trending discovery, and URL auto-routing — and navigates platform pagination to retrieve full result pages. The Actor applies query filters such as date ranges, event format (physical/online/hybrid), geographic radius, minimum attendance thresholds, free-only filtering, category selection, and sort order. Outputs are structured event, group, calendar, and error records containing rich metadata: scheduling and timezone context, full descriptions, images, venue names/addresses and coordinates, attendance and waitlist counts, pricing and ticket-tier details, hosts/organizers and featured guests, topics/categories, calendar identity and social links, and record-level metadata (platform and scrape timestamp). Optional enrichment can add public attendee/member samples for Meetup and detailed Lu.ma descriptions, ticket tiers, and featured guests. The Actor can also monitor previously seen items per query to return only newly discovered events and emits explicit error records when specific fetches or parses fail.\n\n## Use cases\n\n- Build a combined Meetup + Lu.ma event feed for a city or topic\n- Track a community group's or calendar's upcoming and past schedule\n- Research venues, prices, hosts, and attendance before attending\n- Monitor new events for a saved search with deduplication by prior runs\n- Compare how a topic is represented across both platforms",
-      "successRate": null,
-      "popularity": 102
-    },
-    {
-      "id": "dataspryva~mercadolibre-mexico-marketplace-price-scraper",
-      "actorId": "ivQSE0xqPyobEakbk",
-      "title": "MercadoLibre Mexico Marketplace Price Scraper",
-      "description": "Search MercadoLibre Mexico by keyword or category URL and get price, discount, condition, seller, brand and rating for each matching product, filterable by condition and price range.",
-      "categories": [
-        "TRACK_PRODUCTS_AND_PRICES",
-        "ECOMMERCE",
-        "PRODUCTS",
-        "REVIEWS",
-        "SEARCH_RESULTS",
-        "RUN"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/nRMDrClonUrW36wFiXPhmNICxsYpkKwSZ5cRYQm-_LI/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20venE4bEticEx6VGpHRGF5UEMtYWN0b3ItaXZRU0UweHFQeW9iRWFrYmsteWdOYzJlQTJIZy1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/dataspryva/mercadolibre-mexico-marketplace-price-scraper",
-      "stats": {
-        "totalUsers": 2,
-        "totalRuns": 16,
-        "totalUsers7Days": 1,
-        "totalUsers30Days": 1,
-        "totalUsers90Days": 1,
-        "actorReviewRating": 0,
-        "actorReviewCount": 0
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "isPPEPlatformUsagePaidByUser": true
-      },
-      "readmeSummary": "## MercadoLibre Mexico Marketplace Price Scraper\n\nA web-scraping Actor that extracts product and listing data from the MercadoLibre Mexico marketplace (mercadolibre.com.mx) for price tracking, discount detection, seller comparison and catalog enrichment. It reads public listing pages and individual product pages without credentials, cookies, or API keys; supports searches by keyword, listing URL or category with paginated listing traversal, and full product-page extraction by URL or item identifier. The Actor can apply filters for condition, price range, sort order and free-shipping, optionally open each product page to enrich listing-card results, and emits structured product and listing records containing identifiers, titles and URLs, pricing (current and pre-discount), discount percentage, condition, availability and sold counts, seller and rating information, shipping badges, images and image counts, specifications and variations, category and promotion metadata, and scrape timestamps. Pagination is performed in fixed-size pages until a defined record limit or source exhaustion; the Actor includes request retry and session rotation behavior to mitigate transient access issues.\n\n## Use cases\n\n- Price monitoring to track how listed prices change over time  \n- Competitive research to compare sellers, shipping options and ratings for search queries  \n- Secondary-market analysis by filtering for used or refurbished items  \n- Discount tracking to detect newly discounted listings via percentage-off data  \n- Catalog enrichment by pulling product specs, images, stock and variation details",
       "successRate": null,
       "popularity": 102
     },
@@ -34390,6 +34314,87 @@
       "popularity": 102
     },
     {
+      "id": "xyrelith-data~realtor-ca-property-listings-scraper",
+      "actorId": "TeNjYWMe5jeqypjPo",
+      "title": "REALTOR.ca Canada Property Listings Scraper",
+      "description": "Scrape Canadian MLS property listings from REALTOR.ca by city, province, map bounds, pasted map URL, or listing ID. Returns prices, addresses, property facts, photos, agents, brokerages and open houses.",
+      "categories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_PRODUCTS_AND_PRICES",
+        "BUILD_MARKET_DATASETS",
+        "SCRAPE_CLASSIFIEDS_AND_P2P_MARKETPLACE_LISTINGS",
+        "REAL_ESTATE",
+        "COMPANY_DATA",
+        "CONTACT_DETAILS",
+        "EVENTS",
+        "PLACES",
+        "PROFILES",
+        "REAL_ESTATE_LISTINGS",
+        "VIDEOS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/vQ1R408SOVM6w9zXeijaAyY-sl-uLuKvlOMnJGnrReQ/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdG5CVmp0M0NYbWNVckVFM0wtYWN0b3ItVGVOallXTWU1amVxeXBqUG8tdEQzdDBQSmdEYi1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/xyrelith-data/realtor-ca-property-listings-scraper",
+      "stats": {
+        "totalUsers": 2,
+        "totalRuns": 23,
+        "totalUsers7Days": 1,
+        "totalUsers30Days": 1,
+        "totalUsers90Days": 1,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## REALTOR.ca Canada Property Listings Scraper\n\nA scraper for Canadian MLS listings on REALTOR.ca that harvests structured real-estate data for market inventories and individual listings. Operates in three targeting modes (area and map-bounds search, pasted REALTOR.ca map URLs, and direct listing lookups) and calls the public REALTOR.ca listing search API and listing pages to produce records containing unique listing identifiers and URLs, transaction and status metadata, pricing and sale information (including sold date and sold price when published), full address and geographic coordinates, property facts (bedrooms, bathrooms, interior and land sizes, building/ownership/parking types, storeys, year-built where available, amenities), media (photo galleries in multiple resolutions, videos, virtual tours), agent and brokerage public contact/profile details, open-house schedules and listing timestamps. Technical capabilities include preserving source filters from map URLs, optional per-listing detail-page enrichment for taxes, condo/maintenance fees, appliances, heating/cooling, basement, construction style and room-by-room dimensions, automatic tiling and de-duplication to traverse large result sets, reverse-sort sweeping to capture listings that move between pages, bilingual content extraction (English/French), and operation against public site data without authentication.\n\n## Use cases\n\n- Pull Canadian MLS listings for a city, municipality, neighbourhood, province, explicit map bounds, or center-radius market.\n- Ingest listings from saved REALTOR.ca map URLs while preserving the URL’s bounding box and filters.\n- Bulk lookup specific listings by listing URLs, property IDs or MLS numbers.\n- Build market inventories with pricing, status and sale metadata (including sold date).\n- Collect property facts: room counts, interior and land area, building and ownership types, parking and amenities.\n- Retrieve full photo galleries, video and virtual-tour links in multiple resolutions.\n- Extract agent and brokerage public profiles, phones and profile URLs.\n- Enrich listings with detail-page data: public descriptions, annual property taxes, condo/maintenance fees and what they include, appliances, heating/cooling, basement details, construction style and room dimensions.\n- Monitor open-house dates/times and listing lifecycle timestamps (listed date, days on market, price/photo change events).\n- Tile and paginate large markets to gather more than single-query limits and de-duplicate results.",
+      "successRate": null,
+      "popularity": 102
+    },
+    {
       "id": "nimbryxo-studio~realtor-com-listing-and-property-detail-extractor",
       "actorId": "76arWXzbeyTRhZQcR",
       "title": "Realtor.com Listing & Property Detail Extractor",
@@ -36823,80 +36828,6 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## Shopify Store Catalog & Pricing Extractor\n\nExtracts structured product catalogs and pricing data from public Shopify storefront JSON. The Actor reads the same public JSON endpoints a browser receives to produce normalized product, variant and collection records: product identifiers and handles, titles and URLs, vendor and product-type metadata, HTML and plain-text descriptions, timestamps, localized currency and pricing (current price, compare-at pricing and derived discount/sale indicators), availability and variant counts, per-variant details (SKU, price, compare-at price, availability, option names and values), image lists with metadata (dimensions/ordering/featured image), collection metadata (titles, handles, reported counts) and store metadata. Operates in multiple extraction modes (full store catalog, collection-specific feeds, single-product retrieval, in-store search, collection directory listing, and an automatic URL-driven mode that classifies URLs into product/collection/catalog jobs). Supports optional per-product detail enrichment to retrieve barcodes, physical weights and inventory information via extra requests, optional flattening to emit separate variant-level records, pagination and de-duplication across stores, and direct requests with automatic retry via proxy after HTTP block responses. The Actor pins currency during requests to control localized price reporting.\n\n## Use cases\n\n- Turn any public Shopify storefront into a structured product feed for analytics or ingestion\n- Extract full store catalogs with pagination and de-duplication\n- Export products from specific collection handles or collection URLs\n- Retrieve exact products by product URL or handle\n- Perform in-store product searches across multiple stores and collect search results\n- Emit a collection directory with collection titles, handles and reported product counts\n- Auto-detect and process mixed lists of store, collection and product URLs in a single run\n- Enrich variant records with barcode, weight and inventory details via extra product requests\n- Flatten nested product data into per-variant records for row-oriented workflows\n- Collect pricing data including compare-at prices and derived discounts/sale indicators\n- Gather images and image metadata (dimensions, ordering, featured image) and option/variant structures\n- Filter and extract products by vendor substring, product-type substring, tag substring, price range and availability criteria",
-      "successRate": null,
-      "popularity": 102
-    },
-    {
-      "id": "vexaloom-labs~similarweb-traffic-and-ai-chatbot-analytics",
-      "actorId": "CA9G7LcHX1KciQGeC",
-      "title": "SimilarWeb Traffic & AI Chatbot Analytics Scraper",
-      "description": "Look up website traffic estimates, rankings, traffic-source breakdown, top keywords, and AI-chatbot traffic share for any list of domains, with no login or API key needed.",
-      "categories": [
-        "ANALYZE_SEO_AND_MARKETING",
-        "RESEARCH_MARKETS_AND_COMPETITORS",
-        "PROFILE_COMPANIES_AND_DUE_DILIGENCE",
-        "SEARCH_ENGINES_AND_SEO",
-        "SEO_ANALYTICS",
-        "RUN"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/6LNiA2IirEoDSff2GlfKsbxt4ZLhAaImZJ8YwVT2xqs/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3ItQ0E5RzdMY0hYMUtjaVFHZUMtbnVrQkFtTG5haS1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/vexaloom-labs/similarweb-traffic-and-ai-chatbot-analytics",
-      "stats": {
-        "totalUsers": 2,
-        "totalRuns": 43,
-        "totalUsers7Days": 1,
-        "totalUsers30Days": 1,
-        "totalUsers90Days": 1,
-        "actorReviewRating": 0,
-        "actorReviewCount": 0
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "isPPEPlatformUsagePaidByUser": true
-      },
-      "readmeSummary": "## SimilarWeb Traffic & AI Chatbot Analytics Scraper\n\nA web-scraping Actor that extracts public SimilarWeb website analytics and AI-referral intelligence for lists of domains, producing estimated monthly visits, global/country/category ranks, engagement metrics (bounce, pages per visit, time on site) and three-month visit/rank histories; audience geography, demographics and interests; top organic keywords with CPC; competitor and similar-site discovery with category ranks and affinity; detected technologies; public referral, ad and social entries; company profile metadata; screenshots and favicons; ranked top-website lists and global trending movers; and AI-chatbot referral data including total AI-referred visits, AI share of referral traffic, per-chatbot distribution and three-month AI history plus example prompts. Supports bulk processing with a deep-report mode for full analytics and AI-referral details, a fast snapshot mode for large domain lists, a mode focused on AI-chatbot traffic, similar-site expansion, and ranked/trending website lists, delivering structured rows per domain, per similar site and per ranked/trending site.\n\n## Use cases\n\n- AI-search visibility: identify which competitors receive traffic from ChatGPT, Gemini, Claude, Perplexity (and other chatbots) and which example prompts send that traffic  \n- Competitive benchmarking: compare visits, rank, engagement, geography and audience across a shortlist of domains  \n- SEO and content research: prioritize markets using public keyword names and CPC plus top-country data  \n- Market mapping: build top-website lists by category or country and surface trending movers  \n- Competitor discovery: expand a seed domain into a ranked list of similar sites with traffic and category rank  \n- Due diligence: review a site's three-month trends, audience composition and referral mix before partnerships",
       "successRate": null,
       "popularity": 102
     },
@@ -43438,7 +43369,7 @@
       "url": "https://apify.com/nimbryxo-studio/wellfound-startup-jobs-finder-with-pay-and-remote",
       "stats": {
         "totalUsers": 2,
-        "totalRuns": 35,
+        "totalRuns": 40,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
@@ -45897,86 +45828,6 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## YouTube Channel Video Feed Quick Scraper\n\nA scraper for YouTube channels that reads YouTube's public channel and video pages (no API key or login) to produce channel profiles and per-video records: ordered video lists (newest / most popular / oldest), uploads-playlist coverage (including Shorts and uploads the Videos tab may omit), exact publish timestamps and exact like counts sourced from YouTube's player responses, exact view counts when available and preserved rounded view labels when not, category labels and creator tags, duration metadata including live/short flags, thumbnails and descriptions, badges, and optional public comment counts. The Actor can merge and de-duplicate results from the Videos tab and the uploads playlist, apply client-side sorting, include channel About-page metadata (total views, join date, location, social links), include playlists and Live/Streams, derive channel analytics (last upload date, average views, upload gap and sample size), operate in a monitor mode that emits only videos new since a previous run, and apply country and interface language context to every request.\n\n## Use cases\n\n- Bulk channel monitoring — track upload activity across a long list of channels on a recurring schedule\n- New-upload alerts — emit just the videos published since the previous run\n- Competitor benchmarking — compare exact view/like counts and posting cadence across several creators in a niche\n- Influencer shortlisting — pull subscriber counts, verification status and social links for a batch of candidate channels\n- Content inventory — build a catalog of a channel's videos, Shorts and playlists, including uploads the Videos tab hides\n- Engagement analysis — export exact like/comment counts and category/tag metadata for a published date range\n- Growth tracking — re-run on a schedule to watch subscriber and view counts change over time",
-      "successRate": null,
-      "popularity": 102
-    },
-    {
-      "id": "xyrelith-data~youtube-frame-storyboard-extractor",
-      "actorId": "Z8uYe4P9z5IZs8Z0v",
-      "title": "YouTube Frame & Storyboard Extractor — Frames at Any Timestamp",
-      "description": "Extract still frames from YouTube videos, Shorts, playlists and channels at exact timestamps, every N seconds, chapter starts or scene changes. Storyboard mode slices official preview sprites fast; full-resolution mode cuts frames with ffmpeg.",
-      "categories": [
-        "COLLECT_AND_DISTRIBUTE_CONTENT",
-        "DEVELOPER_TOOLS",
-        "DOWNLOAD_AND_ARCHIVE_MEDIA",
-        "PROCESS_AND_CONVERT_MEDIA",
-        "SOCIAL_MEDIA",
-        "YOUTUBE",
-        "PROFILES",
-        "SOCIAL_POSTS",
-        "TRANSCRIPTS",
-        "VIDEOS",
-        "AI_TOOLS",
-        "RUN"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/KBWzEGnofqGBrysg3pLjl1zZN8CGWPmlIYs3OlcYqjY/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdG5CVmp0M0NYbWNVckVFM0wtYWN0b3ItWjh1WWU0UDl6NUlaczhaMHYtcW52ZzZTaUo3TS1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/xyrelith-data/youtube-frame-storyboard-extractor",
-      "stats": {
-        "totalUsers": 2,
-        "totalRuns": 25,
-        "totalUsers7Days": 1,
-        "totalUsers30Days": 1,
-        "totalUsers90Days": 1,
-        "actorReviewRating": 0,
-        "actorReviewCount": 0
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "isPPEPlatformUsagePaidByUser": true
-      },
-      "readmeSummary": "## YouTube Frame & Storyboard Extractor\n\nExtracts timestamped still images from public YouTube content (videos, Shorts, playlists, channels) and returns image assets with rich contextual metadata for each frame. The Actor can sample video preview storyboards for rapid, low-bandwidth frame extraction or cut the real video stream for full-resolution frames (ffmpeg-based) to produce exact-frame images. Frame selection supports multiple modes including storyboard intervals, exact timestamps, regular intervals, evenly spaced sampling, scene-change detection with scene scores and minimum gaps, and chapter-start captures. Outputs combine each image with video-level metadata (title, channel, duration, publish time, engagement metrics), temporal context (timestamp and chapter), transcript/caption text when available, storyboard level and interval information, scene detection scores, and all available official thumbnail sizes and dimensions. Image outputs are available in common formats and quality levels and are intended for AI vision pipelines, visual search/RAG, thumbnail analysis, storyboard review, and content QA workflows.\n\n## Use cases\n\n- AI vision and multimodal RAG: attach a real frame and its timestamp to every transcript chunk.\n- Thumbnail and cover research: compare official thumbnails with actual frames at key moments.\n- Storyboard and shot-list review: sample a whole video in seconds and inspect scene boundaries.\n- Chapter and tutorial QA: verify that each chapter starts with the promised visual.\n- Podcast and interview clips: find the frame that matches a quote or a chapter title.\n- Channel monitoring: run a channel URL and collect frames from its latest uploads.",
       "successRate": null,
       "popularity": 102
     },
@@ -51624,7 +51475,7 @@
       "url": "https://apify.com/nimbryxo-studio/google-ads-advertiser-creative-history-scraper",
       "stats": {
         "totalUsers": 2,
-        "totalRuns": 46,
+        "totalRuns": 47,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -51704,7 +51555,7 @@
       "url": "https://apify.com/crawlyth-forge/google-store-ratings",
       "stats": {
         "totalUsers": 2,
-        "totalRuns": 78,
+        "totalRuns": 79,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -52069,6 +51920,86 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## X (Twitter) Profile & Post Engagement Extractor\n\nA crawler that collects public X (Twitter) profile headers and posts without authentication, extracting profile metadata, timelines, engagement metrics and media metadata by parsing server-rendered HTML payloads and guest query endpoints. The Actor merges multiple public sources (server-rendered profile HTML, guest GraphQL timelines, guest search Top results, syndication and a public mirror) and cursor-paginates timelines to return profile records with derived activity metrics, post records with counts and engagement measures, media items (photos, videos, GIFs) with variant and preview info, and explicit status records that document provenance, timestamps and collection conditions. It performs local ranking of top posts, filters timelines to produce media-only sets, refreshes individual posts via their status pages to enrich views/bookmarks/media details, and emits structured provenance for every collected row.\n\n## Use cases\n\n- Collect public profile header data and derived account activity metrics for monitoring or reporting.\n- Harvest the newest posts from a profile timeline for trend tracking or content archiving.\n- Assemble and locally rank top posts by engagement using guest search combined with timeline candidates.\n- Extract media-focused posts (photos, videos, GIFs) with deep cursor pagination to reach media quotas.\n- Filter profiles for lead-generation criteria such as follower ranges, account age, website presence, and bio keywords.\n- Retrieve specific post threads and a small set of server-rendered replies for focal-post analysis.\n- Gather replies and curated Highlights sets on a best-effort basis with cursor pagination for large curated collections.\n- Enrich post records with additional engagement metrics (views, bookmarks) and full media variant lists via status-page refreshes.\n- Produce explicit status records that indicate collection outcomes (e.g., filtered/skipped accounts, timeline or search limitations, or other per-account conditions).",
+      "successRate": null,
+      "popularity": 2
+    },
+    {
+      "id": "xyrelith-data~youtube-frame-storyboard-extractor",
+      "actorId": "Z8uYe4P9z5IZs8Z0v",
+      "title": "YouTube Frame & Storyboard Extractor — Frames at Any Timestamp",
+      "description": "Extract still frames from YouTube videos, Shorts, playlists and channels at exact timestamps, every N seconds, chapter starts or scene changes. Storyboard mode slices official preview sprites fast; full-resolution mode cuts frames with ffmpeg.",
+      "categories": [
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "DEVELOPER_TOOLS",
+        "DOWNLOAD_AND_ARCHIVE_MEDIA",
+        "PROCESS_AND_CONVERT_MEDIA",
+        "SOCIAL_MEDIA",
+        "YOUTUBE",
+        "PROFILES",
+        "SOCIAL_POSTS",
+        "TRANSCRIPTS",
+        "VIDEOS",
+        "AI_TOOLS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/KBWzEGnofqGBrysg3pLjl1zZN8CGWPmlIYs3OlcYqjY/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdG5CVmp0M0NYbWNVckVFM0wtYWN0b3ItWjh1WWU0UDl6NUlaczhaMHYtcW52ZzZTaUo3TS1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/xyrelith-data/youtube-frame-storyboard-extractor",
+      "stats": {
+        "totalUsers": 2,
+        "totalRuns": 26,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## YouTube Frame & Storyboard Extractor\n\nExtracts timestamped still images from public YouTube content (videos, Shorts, playlists, channels) and returns image assets with rich contextual metadata for each frame. The Actor can sample video preview storyboards for rapid, low-bandwidth frame extraction or cut the real video stream for full-resolution frames (ffmpeg-based) to produce exact-frame images. Frame selection supports multiple modes including storyboard intervals, exact timestamps, regular intervals, evenly spaced sampling, scene-change detection with scene scores and minimum gaps, and chapter-start captures. Outputs combine each image with video-level metadata (title, channel, duration, publish time, engagement metrics), temporal context (timestamp and chapter), transcript/caption text when available, storyboard level and interval information, scene detection scores, and all available official thumbnail sizes and dimensions. Image outputs are available in common formats and quality levels and are intended for AI vision pipelines, visual search/RAG, thumbnail analysis, storyboard review, and content QA workflows.\n\n## Use cases\n\n- AI vision and multimodal RAG: attach a real frame and its timestamp to every transcript chunk.\n- Thumbnail and cover research: compare official thumbnails with actual frames at key moments.\n- Storyboard and shot-list review: sample a whole video in seconds and inspect scene boundaries.\n- Chapter and tutorial QA: verify that each chapter starts with the promised visual.\n- Podcast and interview clips: find the frame that matches a quote or a chapter title.\n- Channel monitoring: run a channel URL and collect frames from its latest uploads.",
       "successRate": null,
       "popularity": 2
     },
@@ -60513,7 +60444,7 @@
       "url": "https://apify.com/crawlyth-forge/dealroom-scraper",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 3,
+        "totalRuns": 4,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -61267,7 +61198,7 @@
       "url": "https://apify.com/crawlyth-forge/douban-scraper",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 8,
+        "totalRuns": 9,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -62191,7 +62122,7 @@
       "url": "https://apify.com/nimbryxo-studio/espn-soccer-standings-results-and-player-stats",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 0,
+        "totalRuns": 1,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -63020,7 +62951,7 @@
       "url": "https://apify.com/nimbryxo-studio/fastweb-scholarship-finder-by-category-state",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 0,
+        "totalRuns": 1,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -63557,7 +63488,7 @@
       "url": "https://apify.com/nimbryxo-studio/florida-dbpr-license-lookup-by-name-number",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 0,
+        "totalRuns": 1,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -65158,7 +65089,7 @@
       "url": "https://apify.com/nimbryxo-studio/gleif-lei-lookup-and-corporate-hierarchy-finder",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 0,
+        "totalRuns": 1,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -68631,7 +68562,7 @@
       "url": "https://apify.com/dataspryva/instagram-keyword-search-scraper-multi-engine",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 26,
+        "totalRuns": 27,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -71286,6 +71217,79 @@
       "popularity": 1
     },
     {
+      "id": "crawlyth-forge~naukri-gulf-scraper",
+      "actorId": "sT4JIkfdKHEZ4ULcX",
+      "title": "Naukrigulf Jobs Scraper with Company Careers & Filters",
+      "description": "Scrape Naukrigulf jobs across the GCC and wider Middle East. Search by keyword, country or city with experience, freshness, industry, salary and quick-apply filters; get full job, company and recruiter details.",
+      "categories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "JOB_PLATFORMS",
+        "COMPANY_DATA",
+        "JOB_LISTINGS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/XCS9z9aI9De_CvfymHONqIt1IHxayY13vWoodJsYskU/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vNEJpY0pOZm1rOHVFZTNHdFQtYWN0b3Itc1Q0SklrZmRLSEVaNFVMY1gtUVdCMGFxRFh4My1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/crawlyth-forge/naukri-gulf-scraper",
+      "stats": {
+        "totalUsers": 1,
+        "totalRuns": 6,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## Naukrigulf Jobs Scraper with Company Careers & Filters\n\nThis Actor scrapes job listings from Naukrigulf, the Gulf-focused job board operated by Info Edge, covering the UAE, Saudi Arabia, Qatar, Kuwait, Oman, Bahrain, Egypt, Lebanon, Jordan, Morocco, Tunisia, Algeria, Iraq, Palestine, Libya, Yemen, and the GCC. It reads public search results, job detail pages, and company career pages, and returns structured records covering job titles, employers, locations, experience requirements, skills, job descriptions, posting dates, application routes, and employer and listing flags. Search can be narrowed by keyword, city or country, experience band, posting freshness, industry, functional area, nationality and gender preferences, monthly USD salary band, employer type, Easy Apply status, and sort order. The Actor also returns company or recruiter consultancy profiles with their open job listings, and it can pull full records for specific job URLs or numeric job IDs.\n\n## Use cases\n\n- Recruitment and talent sourcing for Gulf and North African job markets\n- Labor market research and hiring trend analysis across GCC countries, Egypt, Jordan, Iraq, and other Naukrigulf markets\n- Salary benchmarking using disclosed monthly USD salary bands\n- Monitoring new job postings by keyword, location, industry, or functional area\n- Collecting full job descriptions, skills, and requirements for specific job URLs or IDs\n- Tracking open positions and hiring activity for particular employers or recruitment consultancies\n- Competitive intelligence on company profiles, employee counts, industries, and headquarters\n- Filtering listings by experience level, nationality or gender preferences, and Easy Apply availability",
+      "successRate": null,
+      "popularity": 1
+    },
+    {
       "id": "dataspryva~naver-place-visitor-and-blog-review-finder",
       "actorId": "YRhCBuZlgIYwIEIUT",
       "title": "Naver Place Visitor & Blog Review Finder",
@@ -71361,6 +71365,82 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## Naver Place Visitor & Blog Review Finder\n\nCollects and consolidates Naver Place visitor reviews, rating-only entries, and linked Naver Blog/Cafe posts for places discovered by place identifier or keyword search. Technical capabilities include paginated cursor-driven collection across separate text and rating-only review streams, extraction of exact timestamps (review creation, visit date, blog publish date) normalized to Korea Standard Time, retrieval of reviewer identity and reviewer statistics, owner replies, and optional photo/video thumbnail URLs with media counts. The Actor also emits aggregated per-place statistics such as average rating, half-star and integer rating distributions, theme labels, top menu items, voted-keyword counts, image/author counts, and totals for text vs rating-only reviews. Supports large-scale collection (multi-thousand reviews per place and up to Naver’s blog-post cap per place), incremental filtering by visit date and exclusion lists, and uses public cookieless Naver endpoints.\n\n## Use cases\n\n- Market entry research: analyze local customer reviews by category or area before entering the Korean market  \n- Restaurant and cafe competitive analysis: compare ratings, rating distributions, voted keywords, and review volume across competitors  \n- Customer sentiment tracking: build structured, NLP-ready archives of Korean-language reviews with exact dates and visit context  \n- Brand reputation monitoring: track voted keywords, owner replies, and review themes for listed businesses  \n- Academic research: study Korean consumer review behavior at scale, including rating-only reviews and blog/cafe coverage",
+      "successRate": null,
+      "popularity": 1
+    },
+    {
+      "id": "crawlyth-forge~naver-smart-store-scraper",
+      "actorId": "fKBF9Kd7ILmCulEBL",
+      "title": "Naver SmartStore Product Detail & Search Scraper",
+      "description": "Read Naver SmartStore and Brand Store product pages by URL for price, discount, stock, options, delivery, brand, images, category, store profile and review summary, or collect Naver Shopping product cards by keyword.",
+      "categories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_PRODUCTS_AND_PRICES",
+        "ECOMMERCE",
+        "SEARCH_ENGINES_AND_SEO",
+        "PRODUCTS",
+        "REVIEWS",
+        "SEARCH_RESULTS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/M4iCJkzs53icrbX4R60SoCyKUajh63g36JoCgR1FBlM/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vNEJpY0pOZm1rOHVFZTNHdFQtYWN0b3ItZktCRjlLZDdJTG1DdWxFQkwtS1RGYmxEMzNnbS1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/crawlyth-forge/naver-smart-store-scraper",
+      "stats": {
+        "totalUsers": 1,
+        "totalRuns": 4,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## Naver SmartStore Product Detail & Search Scraper\n\nThis Actor scrapes product data from Naver SmartStore and Naver Brand Store (brand.naver.com) product pages and from Naver Shopping search results, a Korean e-commerce scraper for 네이버 스마트스토어 and 네이버 쇼핑 data. From SmartStore or Brand Store product links, it returns structured product records with the product name and canonical link, store name and grade, sales count, brand, manufacturer and model, full category path with category IDs, list and discounted prices, discount rate, seller discount, earned points, stock quantity, sale and sold-out status, delivery fee and carrier details, representative image and image gallery, seller tags, rating, review count, and a 1-to-5-star distribution. Optionally, it includes the seller's detail-page description text. Its keyword mode collects Naver Shopping product cards for Korean or English search terms, covering SmartStore and Brand Store listings. Each card includes product and catalog IDs, title, store, price and coupon price, rating, review count, purchase and wish counts, delivery promise, category IDs, images, and ad and SmartStore/Brand Store flags.\n\n## Use cases\n\n- Extracting structured product details from Naver SmartStore product links\n- Extracting structured product details from Naver Brand Store (brand.naver.com) product links\n- Collecting Naver Shopping product cards for Korean or English product keywords\n- Retrieving Naver SmartStore product prices, discounts, and coupon prices\n- Monitoring Naver SmartStore stock levels, sale status, and sold-out status\n- Gathering Naver product ratings, review counts, and star rating distributions\n- Analyzing Naver SmartStore delivery fees, carriers, and delivery promises\n- Tracking Naver product category paths and category IDs\n- Collecting seller product descriptions and image galleries from Naver storefronts\n- Monitoring Naver Shopping search rankings, purchase counts, and wish counts by keyword",
       "successRate": null,
       "popularity": 1
     },
@@ -72183,6 +72263,81 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## NHTSA VIN Decoder & Vehicle Data\n\nA VIN decoding and vehicle data Actor that queries NHTSA's public vPIC and Safety APIs to produce structured factory build-sheet and catalog information: identity and model mapping, body/dimensions, engine/transmission/electrification and battery specifications, drivetrain, plant/manufacturer details, safety equipment and driver‑assistance features, and other vehicle variables. Supports single and batch VIN decoding (batched calls to NHTSA), optional attachments that enrich records with recall campaigns (including safety flags and remedy summaries), owner-complaint counts and event flags, and the nearest NCAP crash-test variant with star ratings, rollover results and media. Also provides catalog and lookup capabilities across makes, models, vehicle types, manufacturers, WMIs, variable definitions and Canadian configuration/specification mappings, and direct safety lookups (recalls, complaints, NCAP ratings) by make/model/year or by campaign/ODI/vehicle identifiers.\n\n## Use cases\n\n- Decode dealer inventory or fleet VINs into structured factory specifications.\n- Flag open recall campaigns and do-not-drive warnings before a vehicle is listed or rented.\n- Match a VIN to the closest NCAP crash-test variant and its photos/videos.\n- Build make/model/type pickers from the official NHTSA catalog.\n- Enrich vehicle records with owner-complaint counts and component patterns.\n- Look up Canadian configuration dimensions for a specific year/make/model/type.",
+      "successRate": null,
+      "popularity": 1
+    },
+    {
+      "id": "crawlyth-forge~niconico-scraper",
+      "actorId": "J3ng93X5XT30RP5O8",
+      "title": "Niconico Video Search, Rankings & Channel Upload Explorer",
+      "description": "Scrape Niconico video search, genre rankings, details and creator or channel uploads. Filter by target, sort, date, views, genre and length; get tags, engagement counts, thumbnails and channel data.",
+      "categories": [
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_TRENDS",
+        "ENTERTAINMENT_AND_STREAMING",
+        "SOCIAL_MEDIA",
+        "VIDEOS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/owe6Mk8pEIS7Adl_GZMbZpAHboc-ncbQp5ibCdapltM/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vNEJpY0pOZm1rOHVFZTNHdFQtYWN0b3ItSjNuZzkzWDVYVDMwUlA1TzgtWmRvTmhobnFWWS1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/crawlyth-forge/niconico-scraper",
+      "stats": {
+        "totalUsers": 1,
+        "totalRuns": 9,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## Niconico Video Search, Rankings & Channel Upload Explorer\n\nThis Actor searches and extracts video metadata from Niconico (ニコニコ動画), Japan's video platform known for Vocaloid music, anime, game commentary, MMD, VTuber content, and tag-driven fandom culture. It covers keyword and tag search across titles, descriptions, tags, genres, and comments; genre rankings over hourly, daily, weekly, monthly, and all-time periods; video details by video ID or URL; and uploads by user or channel. It draws on Niconico's public snapshot search index, ranking pages, official thumbnail feed, user-video API, and channel pages, returning one consistent video record per result with view, comment, like, and mylist counts, owner and channel information, duration, and thumbnails.\n\n## Use cases\n\n- Searching Niconico videos by keyword, phrase, or tag, with sorting by relevance, date, views, comments, mylist saves, likes, or length\n- Finding videos by exact tag, such as fandom or series tags (e.g., 東方Project)\n- Filtering searches by upload date range, genre, duration, short or long format, and minimum or maximum view, like, comment, or mylist counts\n- Collecting Niconico genre rankings (Vocaloid, VTuber, MMD, game, anime, music, and others) by hourly, 24-hour, weekly, monthly, or all-time period\n- Retrieving full metadata for specific videos by video ID or watch URL, including owner, movie type, and embeddability\n- Listing a creator's public uploads, with optional keyword filtering\n- Listing a channel's uploads by channel ID, vanity channel name, or channel URL\n- Collecting large result sets beyond the snapshot search limit of 100,000 matches per query by splitting the search into upload-time windows\n- Gathering Japanese video trend, fandom, and tag research data from Niconico\n- Tracking view, comment, like, and mylist counts for Niconico videos over time",
       "successRate": null,
       "popularity": 1
     },
@@ -74534,7 +74689,7 @@
       "url": "https://apify.com/dataspryva/preply-tutor-directory-and-rate-comparison",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 1,
+        "totalRuns": 2,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -74890,87 +75045,6 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## Quince.com Price and Stock Scraper by Color Variant\n\nA web-scraping Actor that discovers Quince product pages (via free-text catalog search, categorical browsing, collection page crawling, or direct product links) and produces one record per product color variant containing structured retail intelligence: current selling price, published traditional retail price and computed discount, per-size stock and total inventory, per-variant SKU and pricing where available, full color-specific image gallery and video links, review summary and newest review texts with fit/length/price-quality profiles, transparent-pricing cost breakdown and comparison-brand prices when published, merchandising tags and catalog hierarchy, plain-text product content (description, details, size-and-fit notes, care instructions, dimensions/specs, materials/ingredients), and return/sale terms. The Actor reads public storefront pages and public JSON services, splits multi-color products into separate product-color records, captures per-size availability and inventory counts, extracts media and metadata for assortment analysis, and includes provenance and ISO 8601 UTC timestamps for each record; it runs against the live Quince storefront without authentication.\n\n## Use cases\n\n- Price tracking: monitor selling price versus published traditional retail to detect markdowns and discounts.  \n- Inventory monitoring: track color- and size-level stock and remaining units.  \n- Collection/category monitoring: crawl and diff assortment across category or collection pages.  \n- Review mining: aggregate ratings, recent review text, and fit/length feedback for sentiment or feature analysis.  \n- Cost research: analyze published transparent-pricing breakdowns (materials, crafting, shipping/fees) for cost benchmarking.  \n- Assortment comparisons: compare materials, pricing mixes, and published comparison-brand prices across DTC products.",
-      "successRate": null,
-      "popularity": 1
-    },
-    {
-      "id": "xyrelith-data~realtor-ca-property-listings-scraper",
-      "actorId": "TeNjYWMe5jeqypjPo",
-      "title": "REALTOR.ca Canada Property Listings Scraper",
-      "description": "Scrape Canadian MLS property listings from REALTOR.ca by city, province, map bounds, pasted map URL, or listing ID. Returns prices, addresses, property facts, photos, agents, brokerages and open houses.",
-      "categories": [
-        "RESEARCH_MARKETS_AND_COMPETITORS",
-        "TRACK_PRODUCTS_AND_PRICES",
-        "BUILD_MARKET_DATASETS",
-        "SCRAPE_CLASSIFIEDS_AND_P2P_MARKETPLACE_LISTINGS",
-        "REAL_ESTATE",
-        "COMPANY_DATA",
-        "CONTACT_DETAILS",
-        "EVENTS",
-        "PLACES",
-        "PROFILES",
-        "REAL_ESTATE_LISTINGS",
-        "VIDEOS",
-        "RUN"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/vQ1R408SOVM6w9zXeijaAyY-sl-uLuKvlOMnJGnrReQ/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdG5CVmp0M0NYbWNVckVFM0wtYWN0b3ItVGVOallXTWU1amVxeXBqUG8tdEQzdDBQSmdEYi1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/xyrelith-data/realtor-ca-property-listings-scraper",
-      "stats": {
-        "totalUsers": 1,
-        "totalRuns": 21,
-        "totalUsers7Days": 0,
-        "totalUsers30Days": 0,
-        "totalUsers90Days": 0,
-        "actorReviewRating": 0,
-        "actorReviewCount": 0
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "isPPEPlatformUsagePaidByUser": true
-      },
-      "readmeSummary": "## REALTOR.ca Canada Property Listings Scraper\n\nA scraper for Canadian MLS listings on REALTOR.ca that harvests structured real-estate data for market inventories and individual listings. Operates in three targeting modes (area and map-bounds search, pasted REALTOR.ca map URLs, and direct listing lookups) and calls the public REALTOR.ca listing search API and listing pages to produce records containing unique listing identifiers and URLs, transaction and status metadata, pricing and sale information (including sold date and sold price when published), full address and geographic coordinates, property facts (bedrooms, bathrooms, interior and land sizes, building/ownership/parking types, storeys, year-built where available, amenities), media (photo galleries in multiple resolutions, videos, virtual tours), agent and brokerage public contact/profile details, open-house schedules and listing timestamps. Technical capabilities include preserving source filters from map URLs, optional per-listing detail-page enrichment for taxes, condo/maintenance fees, appliances, heating/cooling, basement, construction style and room-by-room dimensions, automatic tiling and de-duplication to traverse large result sets, reverse-sort sweeping to capture listings that move between pages, bilingual content extraction (English/French), and operation against public site data without authentication.\n\n## Use cases\n\n- Pull Canadian MLS listings for a city, municipality, neighbourhood, province, explicit map bounds, or center-radius market.\n- Ingest listings from saved REALTOR.ca map URLs while preserving the URL’s bounding box and filters.\n- Bulk lookup specific listings by listing URLs, property IDs or MLS numbers.\n- Build market inventories with pricing, status and sale metadata (including sold date).\n- Collect property facts: room counts, interior and land area, building and ownership types, parking and amenities.\n- Retrieve full photo galleries, video and virtual-tour links in multiple resolutions.\n- Extract agent and brokerage public profiles, phones and profile URLs.\n- Enrich listings with detail-page data: public descriptions, annual property taxes, condo/maintenance fees and what they include, appliances, heating/cooling, basement details, construction style and room dimensions.\n- Monitor open-house dates/times and listing lifecycle timestamps (listed date, days on market, price/photo change events).\n- Tile and paginate large markets to gather more than single-query limits and de-duplicate results.",
       "successRate": null,
       "popularity": 1
     },
@@ -76494,6 +76568,80 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## Shopify Store Discovery & Leads by Niche\n\nAn Apify Actor that discovers live Shopify merchants from the public Shop marketplace or enriches a list of storefront domains, producing outreach-ready lead records. It supports marketplace keyword search, Shop category browsing, and domain enrichment; applies marketplace-level filters (shipping destination, price band, in-stock / on-sale filtering, page caps) and lead filters (store location, storefront currency, published catalogue size, minimum marketplace rating, required contact presence). For each store it extracts identity and discovery metadata, registered location, storefront currency, published product and collection counts, price-range statistics and sample products derived from public product variants, counts of discounted items, marketplace rating and review totals, permanent Shopify identifiers, live theme name, detected marketing and commerce apps grouped by function (reviews, email/SMS, subscription, loyalty, upsell, analytics, support, page builders, payments), public contact emails and phone numbers scraped from storefront and contact pages with placeholder/tracking addresses removed, social profile links (Instagram, Facebook, TikTok, YouTube, Pinterest, X, LinkedIn), shipping destinations and published payment/installment signals, and catalogue freshness and product-type/vendor mix. Records are returned as flat, de-duplicable lead entries suitable for outreach, market sizing, tech-stack analysis and catalog sampling.\n\n## Use cases\n\n- Build a niche list of live Shopify brands for agency, app or service outreach.\n- Find stores that already use a review, subscription, loyalty or email tool, or stores that do not.\n- Size a market by published product counts, collection counts and price bands.\n- Research the Shopify themes and marketing stacks common in a category.\n- Turn a short list of store URLs into a complete contact and tech-stack profile.\n- Refresh a lead list over time without re-contacting the same stores.",
+      "successRate": null,
+      "popularity": 1
+    },
+    {
+      "id": "vexaloom-labs~similarweb-traffic-and-ai-chatbot-analytics",
+      "actorId": "CA9G7LcHX1KciQGeC",
+      "title": "SimilarWeb Traffic & AI Chatbot Analytics Scraper",
+      "description": "Look up website traffic estimates, rankings, traffic-source breakdown, top keywords, and AI-chatbot traffic share for any list of domains, with no login or API key needed.",
+      "categories": [
+        "ANALYZE_SEO_AND_MARKETING",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "PROFILE_COMPANIES_AND_DUE_DILIGENCE",
+        "SEARCH_ENGINES_AND_SEO",
+        "SEO_ANALYTICS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/6LNiA2IirEoDSff2GlfKsbxt4ZLhAaImZJ8YwVT2xqs/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3ItQ0E5RzdMY0hYMUtjaVFHZUMtbnVrQkFtTG5haS1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/vexaloom-labs/similarweb-traffic-and-ai-chatbot-analytics",
+      "stats": {
+        "totalUsers": 1,
+        "totalRuns": 45,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## SimilarWeb Traffic & AI Chatbot Analytics Scraper\n\nA web-scraping Actor that extracts public SimilarWeb website analytics and AI-referral intelligence for lists of domains, producing estimated monthly visits, global/country/category ranks, engagement metrics (bounce, pages per visit, time on site) and three-month visit/rank histories; audience geography, demographics and interests; top organic keywords with CPC; competitor and similar-site discovery with category ranks and affinity; detected technologies; public referral, ad and social entries; company profile metadata; screenshots and favicons; ranked top-website lists and global trending movers; and AI-chatbot referral data including total AI-referred visits, AI share of referral traffic, per-chatbot distribution and three-month AI history plus example prompts. Supports bulk processing with a deep-report mode for full analytics and AI-referral details, a fast snapshot mode for large domain lists, a mode focused on AI-chatbot traffic, similar-site expansion, and ranked/trending website lists, delivering structured rows per domain, per similar site and per ranked/trending site.\n\n## Use cases\n\n- AI-search visibility: identify which competitors receive traffic from ChatGPT, Gemini, Claude, Perplexity (and other chatbots) and which example prompts send that traffic  \n- Competitive benchmarking: compare visits, rank, engagement, geography and audience across a shortlist of domains  \n- SEO and content research: prioritize markets using public keyword names and CPC plus top-country data  \n- Market mapping: build top-website lists by category or country and surface trending movers  \n- Competitor discovery: expand a seed domain into a ranked list of similar sites with traffic and category rank  \n- Due diligence: review a site's three-month trends, audience composition and referral mix before partnerships",
       "successRate": null,
       "popularity": 1
     },
@@ -78159,6 +78307,82 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## Thomasnet Industrial Company Profile Extractor\n\nExtracts supplier profiles from the Thomasnet directory by converting product or service keyword searches, company-name queries, A–Z browsing, category pages, profile links, or company IDs into structured supplier profiles. Produces per-supplier records containing contact and branding details (phone, website, logos), postal addresses with geocoordinates, company size and revenue bands, year founded and employee ranges, location-level entries for multi-site companies, named personnel and titles, certifications with scopes/dates/document links, product lists and product-family capability maps, brands and directory categories, capability and catalog indicators, videos/news/whitepapers, branch locations, regional and ZIP-radius distance information, validation/advertiser/listing flags, and provenance metadata. Resolves keyword queries to the best-matching Thomasnet category, supports company-name and A–Z index lookups, accepts category or profile URLs and supplier IDs, applies region, ZIP+radius, company-type, certification, verification, video and catalog filters, and partitions and deduplicates large category searches across regions and company types to retrieve extensive result sets. Reads public Thomasnet directory data directly without requiring credentials, cookies, or proxy access.\n\n## Use cases\n\n- Procurement: build a shortlist of manufacturers, custom machinists, distributors, or service suppliers for a part, material, or process in a target region  \n- Sales and lead generation: assemble outreach lists with firmographics, phone numbers, websites, and named contacts  \n- Supply-chain risk: verify supplier certifications, audit scopes, and compliance evidence before sourcing or RFQ issuance  \n- Market research: count and compare suppliers by category, geography, certification, or capability  \n- CRM enrichment: append firmographics, geocoordinates, branch locations, products, and capability profiles to account records",
+      "successRate": null,
+      "popularity": 1
+    },
+    {
+      "id": "vexaloom-labs~threads-public-post-reply-and-profile-data",
+      "actorId": "NDX2IJDj7DrmBJF2J",
+      "title": "Threads Public Post, Reply & Profile Data Extractor",
+      "description": "Pull posts, replies, media, reposts, keyword search, hashtag search, or a post's reply thread from Threads, with real engagement counts, captions, media, and profile bios.",
+      "categories": [
+        "BRAND_MONITORING",
+        "TRACK_ONLINE_CONVERSATIONS_AND_ENGAGEMENT",
+        "SOCIAL_MEDIA",
+        "THREADS",
+        "COMMENTS",
+        "PROFILES",
+        "SOCIAL_POSTS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/so4vjkRaf5jPztJUFVdsm6rY3PFcc9dkXjMYe6hqfmA/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3ItTkRYMklKRGo3RHJtQkpGMkotangwOURNR1doSS1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/vexaloom-labs/threads-public-post-reply-and-profile-data",
+      "stats": {
+        "totalUsers": 1,
+        "totalRuns": 43,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 1,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## Threads Public Post, Reply & Profile Data Extractor\n\nExtracts public data from Threads: collects profile posts, replies, media, reposts, keyword and hashtag search results, discovered profiles, or a single post with its full reply thread. Operates in multiple modes (profile feeds, profile replies, profile media, profile reposts, keyword search, hashtag/topic search, profile discovery by keyword, and post+reply-thread capture). Uses deep pagination for profile feeds and reply threads to retrieve large volumes of items, and supports date-window filtering (ISO dates or relative windows). Returns structured, timestamped records that include post text and timestamps, public engagement metrics (likes, replies/comments, reposts, quote counts, reshares), thread context (reply relationships and thread position), extracted entities (hashtags, mentions, outbound URLs, link-card metadata), and full media metadata (photo, video, carousel links and dimensions). Media rehosting is supported: photos and videos are copied to durable storage while preserving the original signed link and its expiry. Emits profile metadata alongside posts or via profile discovery runs, including bio text, follower and thread counts, verification status, profile pictures, bio links, topical labels, account visibility flags, public view counts, and connected profile links. Empty fields are omitted; all timestamps use ISO 8601 UTC. The Actor reads only publicly visible content and does not require authentication or manual proxy configuration.\n\n## Use cases\n\n- Social listening: follow keywords or hashtags and monitor new posts for dashboards and alerts.  \n- Competitor tracking: compare engagement and export post histories for trend analysis.  \n- Influencer research: collect follower counts, bios, topical labels, and recent performance for partnership assessment.  \n- Community analysis: export full reply threads and analyze conversation development and dynamics.  \n- Content planning: study formats and topics that generate likes, replies, and reposts in a niche.  \n- Academic research: archive public conversations with stable, structured metadata for later analysis.",
       "successRate": null,
       "popularity": 1
     },
