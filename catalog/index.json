@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T22:50:28.351Z",
+  "generatedAt": "2026-12-15T04:50:30.723Z",
   "orgCount": 5,
-  "actorCount": 1075,
+  "actorCount": 1077,
   "actors": [
     {
       "id": "vexaloom-labs~tiktok-keyword-search-and-discovery-scraper",
@@ -224,7 +224,7 @@
       "url": "https://apify.com/vexaloom-labs/facebook-page-and-profile-finder-by-keyword-or-url",
       "stats": {
         "totalUsers": 22,
-        "totalRuns": 522,
+        "totalRuns": 526,
         "totalUsers7Days": 2,
         "totalUsers30Days": 6,
         "totalUsers90Days": 10,
@@ -1791,6 +1791,83 @@
       "popularity": 303
     },
     {
+      "id": "xyrelith-data~fb-url-id-resolver",
+      "actorId": "DOOE3pFl8cveau93b",
+      "title": "Facebook URL to ID & Entity Resolver",
+      "description": "Resolve public Facebook URLs to numeric IDs and entity details without login: Pages, profiles, groups, posts, videos, reels, photos and Ad Library ads. Returns canonical links, owner IDs, names, usernames, member counts and audit statuses.",
+      "categories": [
+        "DEVELOPER_TOOLS",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_COMPETITORS",
+        "SOCIAL_MEDIA",
+        "FACEBOOK",
+        "PROFILES",
+        "SOCIAL_POSTS",
+        "VIDEOS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/FV-5znGvr2r6m7PsNyiw-Dv3LC_3JopfRuB4U82EcVE/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdG5CVmp0M0NYbWNVckVFM0wtYWN0b3ItRE9PRTNwRmw4Y3ZlYXU5M2ItQ1k1SVJ6NUpjci1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/xyrelith-data/fb-url-id-resolver",
+      "stats": {
+        "totalUsers": 8,
+        "totalRuns": 29,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 2,
+        "totalUsers90Days": 2,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## Facebook URL to ID & Entity Resolver\n\nA resolver that turns public Facebook links and bare numeric IDs into stable numeric entity identifiers, canonical URLs, entity types and human-readable entity metadata. Designed to read the logged-out public page for each link, follow redirects (including short/share links and fb.watch), and extract structured page-embedded data such as canonical URLs, profile headers, story/video objects and group About data. Outputs normalized records for pages, profiles, groups, posts (page and group), videos, Reels, photos and Ad Library ads that include numeric IDs, classic Page IDs, canonical slugs and display names, verification flags, owner identity and type, group facts (privacy, member counts, activity, creation date, description, admins, rules, locations, tags), engagement metrics (text, reactions, comments, shares, views, duration), and Ad Library creative and advertiser details (advertiser identity, ad status, copy, CTA, landing link, run dates). Each record carries an audit status indicating whether it was resolved, not found, blocked by a login wall, an invalid URL, or errored. Extraction uses public Graph oEmbed as fallback and a public Ad Library challenge flow; no login, cookies or API key are required.\n\n## Use cases\n\n- Convert bulk lists of Facebook links into stable numeric IDs and canonical URLs for lookup, indexing or deduplication.\n- Audit mixed or large link lists with per-row status reporting (resolved, not found, login required, invalid, error).\n- Retrieve the classic Page ID used by advertising and business tools.\n- Resolve short, share and redirecting links (fb.watch, share codes) to the underlying post, video or Reel.\n- Enrich links with entity metadata: owner details, verification, followers/audience figures, and category.\n- Extract group metadata and activity signals: privacy, member counts, posts activity, creation date, admins, rules and tags.\n- Collect content engagement facts for posts, videos and photos: text, reactions, comments, shares, view counts and duration.\n- Retrieve Ad Library ad metadata and advertiser identity, creative text, CTA and run dates.\n- Reverse bare numeric IDs into canonical, typed Facebook entity records.",
+      "successRate": null,
+      "popularity": 208
+    },
+    {
       "id": "vexaloom-labs~fiverr-gig-and-seller-sitemap-directory-scraper",
       "actorId": "yra4HTNkAQ1pjZ1g7",
       "title": "Fiverr Gig & Seller Sitemap Directory Scraper",
@@ -1942,83 +2019,6 @@
       "readmeSummary": "## Google Maps Restaurant Menu & Price Scraper\n\nA scraper that collects restaurant menu and price data from Google Maps place entries and from restaurants' public menu pages, producing dish-level records that include menu section, item name, item description, published price text, parsed numeric price and currency when unambiguous, dish photos, detected menu sections and menu URL, menu provenance and provider label, and full place context such as address, rating, review count, price level, categories, website and geographic coordinates. The Actor supports lookup by place identifiers/URLs or by search queries (cuisine + city), processes batches of restaurants with a per-place item cap, detects Google's inline menus and provider-supplied menus, optionally captures popularity badges, emits a single summary row when no readable menu is present, and omits empty/unavailable fields instead of returning explicit nulls.\n\n## Use cases\n\n- Menu intelligence: track dish names, sections and prices across a city or chain  \n- Delivery and food-tech catalogues: seed dish catalogs with names, descriptions, photos and price text  \n- Restaurant lead enrichment: attach menu coverage, website, rating and place context to place lists  \n- Market research: compare cuisine pricing and menu depth across neighbourhoods  \n- Hospitality monitoring: detect menu changes, new sections and removed dishes over time",
       "successRate": null,
       "popularity": 208
-    },
-    {
-      "id": "xyrelith-data~fb-url-id-resolver",
-      "actorId": "DOOE3pFl8cveau93b",
-      "title": "Facebook URL to ID & Entity Resolver",
-      "description": "Resolve public Facebook URLs to numeric IDs and entity details without login: Pages, profiles, groups, posts, videos, reels, photos and Ad Library ads. Returns canonical links, owner IDs, names, usernames, member counts and audit statuses.",
-      "categories": [
-        "DEVELOPER_TOOLS",
-        "RESEARCH_MARKETS_AND_COMPETITORS",
-        "TRACK_COMPETITORS",
-        "SOCIAL_MEDIA",
-        "FACEBOOK",
-        "PROFILES",
-        "SOCIAL_POSTS",
-        "VIDEOS",
-        "RUN"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/FV-5znGvr2r6m7PsNyiw-Dv3LC_3JopfRuB4U82EcVE/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdG5CVmp0M0NYbWNVckVFM0wtYWN0b3ItRE9PRTNwRmw4Y3ZlYXU5M2ItQ1k1SVJ6NUpjci1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/xyrelith-data/fb-url-id-resolver",
-      "stats": {
-        "totalUsers": 7,
-        "totalRuns": 27,
-        "totalUsers7Days": 0,
-        "totalUsers30Days": 2,
-        "totalUsers90Days": 2,
-        "actorReviewRating": 0,
-        "actorReviewCount": 0
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "isPPEPlatformUsagePaidByUser": true
-      },
-      "readmeSummary": "## Facebook URL to ID & Entity Resolver\n\nA resolver that turns public Facebook links and bare numeric IDs into stable numeric entity identifiers, canonical URLs, entity types and human-readable entity metadata. Designed to read the logged-out public page for each link, follow redirects (including short/share links and fb.watch), and extract structured page-embedded data such as canonical URLs, profile headers, story/video objects and group About data. Outputs normalized records for pages, profiles, groups, posts (page and group), videos, Reels, photos and Ad Library ads that include numeric IDs, classic Page IDs, canonical slugs and display names, verification flags, owner identity and type, group facts (privacy, member counts, activity, creation date, description, admins, rules, locations, tags), engagement metrics (text, reactions, comments, shares, views, duration), and Ad Library creative and advertiser details (advertiser identity, ad status, copy, CTA, landing link, run dates). Each record carries an audit status indicating whether it was resolved, not found, blocked by a login wall, an invalid URL, or errored. Extraction uses public Graph oEmbed as fallback and a public Ad Library challenge flow; no login, cookies or API key are required.\n\n## Use cases\n\n- Convert bulk lists of Facebook links into stable numeric IDs and canonical URLs for lookup, indexing or deduplication.\n- Audit mixed or large link lists with per-row status reporting (resolved, not found, login required, invalid, error).\n- Retrieve the classic Page ID used by advertising and business tools.\n- Resolve short, share and redirecting links (fb.watch, share codes) to the underlying post, video or Reel.\n- Enrich links with entity metadata: owner details, verification, followers/audience figures, and category.\n- Extract group metadata and activity signals: privacy, member counts, posts activity, creation date, admins, rules and tags.\n- Collect content engagement facts for posts, videos and photos: text, reactions, comments, shares, view counts and duration.\n- Retrieve Ad Library ad metadata and advertiser identity, creative text, CTA and run dates.\n- Reverse bare numeric IDs into canonical, typed Facebook entity records.",
-      "successRate": null,
-      "popularity": 207
     },
     {
       "id": "nimbryxo-studio~youtube-channel-contact-email-finder",
@@ -3538,82 +3538,6 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## GulfTalent Jobs & Salary Benchmarks\n\nA web data extraction tool that converts GulfTalent public job search results, employer careers pages and salary-benchmark pages into clean, structured job and salary records for the Gulf and wider Middle East. It performs multi-keyword job searches with pagination and de-duplication, scrapes every open job from employer career pages (including very large employer pages), ingests mixed lists of job/search/company URLs, and extracts salary benchmark data (percentile bands, sample sizes, allowance percentages) across multiple markets and currencies. Outputs include structured job metadata (company details, location, employment type, career level, salary ranges and labels, full descriptions and application links), and salary-benchmark records with percentile distributions, sample counts, related titles and currency conversions. Technical behaviors include reading public search/job/company/salary pages directly, true row-offset paging through results, optional detail-page visits to enrich records, canonical URL normalization, ISO 8601 UTC timestamps, automatic omission of empty fields, and multi-currency salary bands for benchmark entries. Coverage spans 38 markets, 32 job categories, 39 industries and ten benchmark currencies, with salary benchmarks published for six GCC countries.\n\n## Use cases\n\n- Conduct keyword-based bulk job searches across GulfTalent with deduplication and full pagination.\n- Filter and retrieve job lists by country, city, category, industry, career level, employment type, nationality preference, remote flag, Easy Apply, exclusivity and posting age.\n- Scrape all current openings from a single employer’s GulfTalent careers page, including employers with thousands of roles.\n- Ingest mixed lists of job, search/listing and company URLs and route each to the appropriate collector.\n- Export salary benchmarks for specified job titles in a GCC country, including percentile bands (10/25/50/75/90), sample sizes, allowance percentages and related job titles.\n- Enrich job records by visiting detail pages to capture full descriptions, published salary information, address and preference fields.\n- Normalize job URLs to canonical domain form and produce ISO 8601 UTC timestamps for records.",
-      "successRate": null,
-      "popularity": 203
-    },
-    {
-      "id": "vexaloom-labs~guru-freelance-jobs-scraper",
-      "actorId": "w3MLIvf5nAAxvLT7g",
-      "title": "Guru Freelance Jobs Scraper",
-      "description": "Scrape live freelance job postings from Guru.com. Browse by category/skill, filter by budget type and keyword, or fetch full job detail pages by job ID/URL - no login or API key required.",
-      "categories": [
-        "GENERATE_LEADS",
-        "RESEARCH_MARKETS_AND_COMPETITORS",
-        "PROFILE_COMPANIES_AND_DUE_DILIGENCE",
-        "JOB_PLATFORMS",
-        "COMPANY_DATA",
-        "JOB_LISTINGS",
-        "PROFILES",
-        "RUN"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/gLURRYwe3UT9P2OC9frj1Ag4STlx69CMvcN4voEu-Cs/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3ItdzNNTEl2ZjVuQUF4dkxUN2ctUm42enZrQ1ZibC1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/vexaloom-labs/guru-freelance-jobs-scraper",
-      "stats": {
-        "totalUsers": 3,
-        "totalRuns": 7,
-        "totalUsers7Days": 2,
-        "totalUsers30Days": 2,
-        "totalUsers90Days": 2,
-        "actorReviewRating": 0,
-        "actorReviewCount": 0
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "isPPEPlatformUsagePaidByUser": true
-      },
-      "readmeSummary": "## Guru Freelance Jobs Scraper\n\nA web scraper for extracting live freelance job postings from Guru.com, supporting filtered listing and optional per-job detail retrieval; it crawls Guru marketplace categories and subcategories, performs keyword search via Guru's skill/keyword paths with a client-side fallback, applies server-side skill, location and budget-type filters, maps and applies multiple sort orders, paginates through listings with de-duplication by job identifier, and can optionally open each job-detail page to enrich records with full descriptions and employer statistics and payment-verification status. Generates structured per-job data including identifiers, titles and URLs, category taxonomy and subcategory, skill tags, short and full descriptions, budget type and numeric budget bounds with currency, hourly estimates and project duration, location preferences and employer country, posting timestamp and application deadline, number of quotes/applications, employer name and per-employer statistics when available. Handles rate-limiting by switching to a datacenter proxy when needed and omits empty fields from results.\n\n## Use cases\n\n- Freelance market research — track posting volume and budget types per category  \n- Lead generation for freelancers — pull fresh postings for specific skills to find prospective clients  \n- Rate benchmarking — compare numeric budget ranges and budget types across jobs within subcategories  \n- Employer due diligence — fetch detailed job pages to check employer payment-verification status and posting history before bidding  \n- Category trend tracking — monitor activity across all categories over time",
       "successRate": null,
       "popularity": 203
     },
@@ -7219,6 +7143,83 @@
       "popularity": 113
     },
     {
+      "id": "nimbryxo-studio~google-maps-popular-times-and-live-busyness",
+      "actorId": "DyqwW70LMciEDk5Aq",
+      "title": "Google Maps Place Data & Popular Times (When Available)",
+      "description": "Scrape Google Maps places by URL, Place ID or query: address, phone, rating, hours, Plus Code, photos and review summary. Popular Times and live busyness appear only when Google serves them; limited view places return honest basic records.",
+      "categories": [
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "MAP_BUSINESSES_BY_TYPE_AND_LOCATION",
+        "MAPS_AND_LOCAL_BUSINESSES",
+        "GOOGLE",
+        "GOOGLE_MAPS",
+        "PLACES",
+        "REVIEWS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/a5O04r-j65bNlFVElyfgjvJW1PX119SOWsvs6tqAn_0/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vSVlnQkRpWHRIT2lqQWFVZWwtYWN0b3ItRHlxd1c3MExNY2lFRGs1QXEtOHU4UWlYNGJ2WS1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/nimbryxo-studio/google-maps-popular-times-and-live-busyness",
+      "stats": {
+        "totalUsers": 12,
+        "totalRuns": 63,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 1,
+        "totalUsers90Days": 2,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## Google Maps Place Data & Popular Times (When Available)\n\nExtracts structured Google Maps place metadata and, when Google's page renders it, hourly Popular Times and live busyness readings; resolves place identifiers from URLs, search queries or canonical place tokens and returns per-place records containing stable identity, name, address, coordinates, local timezone and scrape timestamp, category, contact details, website, rating and review count, Plus Code, weekly opening hours, photo URLs (optional), visible review summary and newest reviews (optional), per-day hourly busyness profiles (0–100) and live vs usual comparisons (including live reading, usual level, ratio/difference and live label), visit-duration text, and multilingual closure-mention detection. Includes run-to-run monitoring summaries that track history, low-activity streaks, status changes, chart changes, review-count deltas and closure signals for scheduled lists; operates across Google Maps coverage worldwide and multiple languages, and reports unresolved or unavailable inputs as explicit outcomes.\n\n## Use cases\n\n- Place enrichment and lead-list augmentation with name, address, category, contact details, ratings and opening hours.  \n- Foot-traffic monitoring and time-series of hourly busyness for restaurants, stores, gyms and attractions.  \n- Closure detection and early warning using closure-mention extraction from recent reviews, sustained low live-to-usual ratios, missing live readings during open hours, chart disappearance and listing-status changes.  \n- Site selection and competitor research by comparing busy hours and usual profiles across locations.  \n- Staffing, shift planning and delivery scheduling based on typical and live busy-hour signals.  \n- Travel and “when to go” recommendations using weekly opening hours, typical visit duration and Popular Times.  \n- Research, dashboards and aggregate analysis by city, category or chain using stable place identifiers and monitored historical readings.",
+      "successRate": null,
+      "popularity": 112
+    },
+    {
       "id": "nimbryxo-studio~tiktok-profile-mention-scraper",
       "actorId": "DEEd7YgSb54ZumfKB",
       "title": "TikTok Verified Mention Tracker",
@@ -7295,83 +7296,6 @@
       "readmeSummary": "## TikTok Verified Mention Tracker\n\nA TikTok mention-tracking Actor that finds and records public TikTok posts that reference one or more tracked accounts, distinguishing real clickable tags from typed @handles and related search results. It labels why each post matched, ties each match to the tracked account by including the account’s identity and verification/follower metadata, and produces one record per post per tracked account containing post-level and profile-level details. Technical features include multi-mode searching (standard vs deep multi-search and related-video traversal), country-specific search perspective, date-window and sort controls, minimum-view filtering, duplicate merging across multiple search passes, optional permanent video download, and extraction of full caption text, hashtags, every tagged account, timestamps, engagement counts (views/likes/comments/shares/saves/reposts) as of collection time, author profile metadata, music/sound metadata, video/slideshow media details, location and country tags, ad/paid-partnership flags, and AI-generated content labels. The Actor runs without a TikTok login and reports per-post reasons for matches to support monitoring, deduplication, and automated workflows.\n\n## Use cases\n\n- Brand and sponsorship monitoring: watch which posts tag a brand handle, flag paid-partnership posts, and keep permanent video proof.  \n- Influencer discovery: find creators who tag a product or account and rank them by views or likes.  \n- Campaign reporting: collect post-level engagement and captions for reporting and dashboards.  \n- Competitor watch: monitor which creators tag competitor accounts and frequency across multiple accounts.  \n- Market research: compare who mentions a handle when searching from different countries and analyze caption language.",
       "successRate": null,
       "popularity": 112
-    },
-    {
-      "id": "nimbryxo-studio~google-maps-popular-times-and-live-busyness",
-      "actorId": "DyqwW70LMciEDk5Aq",
-      "title": "Google Maps Place Data & Popular Times (When Available)",
-      "description": "Scrape Google Maps places by URL, Place ID or query: address, phone, rating, hours, Plus Code, photos and review summary. Popular Times and live busyness appear only when Google serves them; limited view places return honest basic records.",
-      "categories": [
-        "COLLECT_AND_DISTRIBUTE_CONTENT",
-        "RESEARCH_MARKETS_AND_COMPETITORS",
-        "MAP_BUSINESSES_BY_TYPE_AND_LOCATION",
-        "MAPS_AND_LOCAL_BUSINESSES",
-        "GOOGLE",
-        "GOOGLE_MAPS",
-        "PLACES",
-        "REVIEWS",
-        "RUN"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/a5O04r-j65bNlFVElyfgjvJW1PX119SOWsvs6tqAn_0/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vSVlnQkRpWHRIT2lqQWFVZWwtYWN0b3ItRHlxd1c3MExNY2lFRGs1QXEtOHU4UWlYNGJ2WS1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/nimbryxo-studio/google-maps-popular-times-and-live-busyness",
-      "stats": {
-        "totalUsers": 11,
-        "totalRuns": 62,
-        "totalUsers7Days": 0,
-        "totalUsers30Days": 1,
-        "totalUsers90Days": 1,
-        "actorReviewRating": 0,
-        "actorReviewCount": 0
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "isPPEPlatformUsagePaidByUser": true
-      },
-      "readmeSummary": "## Google Maps Place Data & Popular Times (When Available)\n\nExtracts structured Google Maps place metadata and, when Google's page renders it, hourly Popular Times and live busyness readings; resolves place identifiers from URLs, search queries or canonical place tokens and returns per-place records containing stable identity, name, address, coordinates, local timezone and scrape timestamp, category, contact details, website, rating and review count, Plus Code, weekly opening hours, photo URLs (optional), visible review summary and newest reviews (optional), per-day hourly busyness profiles (0–100) and live vs usual comparisons (including live reading, usual level, ratio/difference and live label), visit-duration text, and multilingual closure-mention detection. Includes run-to-run monitoring summaries that track history, low-activity streaks, status changes, chart changes, review-count deltas and closure signals for scheduled lists; operates across Google Maps coverage worldwide and multiple languages, and reports unresolved or unavailable inputs as explicit outcomes.\n\n## Use cases\n\n- Place enrichment and lead-list augmentation with name, address, category, contact details, ratings and opening hours.  \n- Foot-traffic monitoring and time-series of hourly busyness for restaurants, stores, gyms and attractions.  \n- Closure detection and early warning using closure-mention extraction from recent reviews, sustained low live-to-usual ratios, missing live readings during open hours, chart disappearance and listing-status changes.  \n- Site selection and competitor research by comparing busy hours and usual profiles across locations.  \n- Staffing, shift planning and delivery scheduling based on typical and live busy-hour signals.  \n- Travel and “when to go” recommendations using weekly opening hours, typical visit duration and Popular Times.  \n- Research, dashboards and aggregate analysis by city, category or chain using stable place identifiers and monitored historical readings.",
-      "successRate": null,
-      "popularity": 111
     },
     {
       "id": "nimbryxo-studio~facebook-public-follower-and-following-snapshot",
@@ -29053,6 +28977,82 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## LinkedIn Profile Scraper with Company & Credential Data\n\nA web scraping Actor that converts lists of public LinkedIn profile URLs or bare usernames into one structured person record per profile by reading the LinkedIn pages served to logged-out visitors and link-preview crawlers. It normalizes and deduplicates inputs, selects the cheapest working public access path, retries blocked requests and can use a server-side anti-bot fallback when needed; it extracts the full public profile surface (identity, about/bio, location, profile photo and canonical URL, stable member identifier, current employer and top-card school links), structured work and education history with dates and descriptions where shown, recent posts and articles with basic engagement metrics, authored sections such as certifications, recommendations, languages, publications, patents, courses, honors, volunteering, projects, skills and profile badges, plus optional employer firmographics by reading the employer’s public company page (employee count/size band, industry, headquarters/address, website/logo, description/tagline, organization type, specialties, followers, locations, affiliated/similar pages and recent updates). The Actor omits fields the public page does not confirm (no empty or placeholder values), emits a structured record per readable profile, and includes enriched company data only when a public company page is available.\n\n## Use cases\n\n- Sales prospecting: convert known profile links into structured records with employer context  \n- Recruiting and talent sourcing: compare schools, employers, certifications, languages and public work links across candidates  \n- CRM enrichment: append public job, company and education attributes to contacts  \n- Account research: obtain current-employer firmographics (size, industry, headquarters, website) for key people  \n- Academic and market research: analyze career paths, credentials, publications, patents and project histories  \n- Due diligence: cross-reference public certifications, honors, volunteer history and company affiliations",
+      "successRate": null,
+      "popularity": 102
+    },
+    {
+      "id": "vexaloom-labs~linkedin-trending-posts-and-top-voices-feed",
+      "actorId": "GKUGR8NfNU7naugLT",
+      "title": "LinkedIn Trending Posts & Top Voices Feed Scraper",
+      "description": "Pull LinkedIn's trending and top-performing posts by topic keyword, with reaction/comment/repost counts, a per-reaction-type breakdown, author headline, and media type, so you can filter by engagement thresholds, date window, or media type.",
+      "categories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_TRENDS",
+        "SPOT_VIRAL_CONTENT_AND_CREATORS",
+        "SOCIAL_MEDIA",
+        "LINKEDIN",
+        "PROFILES",
+        "SOCIAL_POSTS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/bqnd3JGHGewoxXRgH9InoPPGBkXVyJPojimmyx4vsjc/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3ItR0tVR1I4TmZOVTduYXVnTFQtYmZpWDl1QjE3Si1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/vexaloom-labs/linkedin-trending-posts-and-top-voices-feed",
+      "stats": {
+        "totalUsers": 2,
+        "totalRuns": 29,
+        "totalUsers7Days": 1,
+        "totalUsers30Days": 1,
+        "totalUsers90Days": 1,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## LinkedIn Top Content & Top Voices Directory Scraper\n\nA LinkedIn-focused scraper that extracts editorial \"Top Content\" topic pages and LinkedIn News \"Top Voices\" class articles to collect ranked posts and honoree records from LinkedIn's public surface. It crawls topic hierarchies (expandable to subtopics and leaf pages), enriches specific public post URLs, and returns per-post data including exact ISO publish timestamps, full post text and first-line headline, author profile metadata (name, profile URL, avatar, follower counts, and public Influencer marker), reaction and comment counts, embedded top comments with author/date/text/reaction counts, media metadata for images and videos (URLs, thumbnails, duration, captions), shared-article metadata and link previews, parsed hashtags/mentions/external links, directory topic location and editorial rank, a computed engagement score, deduplicated results across topics, and per-honoree records for Top Voices classes (name, profile, headline, follower counts, badge, class label/region). The Actor supports selective depth crawling, post-enrichment mode, multiple filtering and sorting options (date windows, date bounds, media-type filters, minimum reactions/comments, influencer-only filtering, and several sort orders), and can include embedded comments and video transcripts where present; it operates on public LinkedIn pages without requiring login.\n\n## Use cases\n\n- Content research: identify editor-ranked LinkedIn posts in a topic with exact dates and full text  \n- Influencer discovery: collect authors, follower counts, and public Influencer badges within a niche  \n- PR and media prospecting: compile Top Voices honoree lists with profile URLs and headlines  \n- Benchmarking: compare reactions, comments, and media formats across topics and time windows  \n- Corpus building: export complete posts with top comments for analysis or retrieval-augmented workflows",
       "successRate": null,
       "popularity": 102
     },
@@ -62801,7 +62801,7 @@
       "url": "https://apify.com/nimbryxo-studio/exploit-db-and-google-hacking-database-extractor",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 1,
+        "totalRuns": 2,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -67071,6 +67071,82 @@
       "popularity": 1
     },
     {
+      "id": "vexaloom-labs~guru-freelance-jobs-scraper",
+      "actorId": "w3MLIvf5nAAxvLT7g",
+      "title": "Guru Freelance Jobs Scraper",
+      "description": "Scrape live freelance job postings from Guru.com. Browse by category/skill, filter by budget type and keyword, or fetch full job detail pages by job ID/URL - no login or API key required.",
+      "categories": [
+        "GENERATE_LEADS",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "PROFILE_COMPANIES_AND_DUE_DILIGENCE",
+        "JOB_PLATFORMS",
+        "COMPANY_DATA",
+        "JOB_LISTINGS",
+        "PROFILES",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/gLURRYwe3UT9P2OC9frj1Ag4STlx69CMvcN4voEu-Cs/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3ItdzNNTEl2ZjVuQUF4dkxUN2ctUm42enZrQ1ZibC1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/vexaloom-labs/guru-freelance-jobs-scraper",
+      "stats": {
+        "totalUsers": 1,
+        "totalRuns": 15,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## Guru Freelance Jobs Scraper\n\nA web scraper for extracting live freelance job postings from Guru.com, supporting filtered listing and optional per-job detail retrieval; it crawls Guru marketplace categories and subcategories, performs keyword search via Guru's skill/keyword paths with a client-side fallback, applies server-side skill, location and budget-type filters, maps and applies multiple sort orders, paginates through listings with de-duplication by job identifier, and can optionally open each job-detail page to enrich records with full descriptions and employer statistics and payment-verification status. Generates structured per-job data including identifiers, titles and URLs, category taxonomy and subcategory, skill tags, short and full descriptions, budget type and numeric budget bounds with currency, hourly estimates and project duration, location preferences and employer country, posting timestamp and application deadline, number of quotes/applications, employer name and per-employer statistics when available. Handles rate-limiting by switching to a datacenter proxy when needed and omits empty fields from results.\n\n## Use cases\n\n- Freelance market research — track posting volume and budget types per category  \n- Lead generation for freelancers — pull fresh postings for specific skills to find prospective clients  \n- Rate benchmarking — compare numeric budget ranges and budget types across jobs within subcategories  \n- Employer due diligence — fetch detailed job pages to check employer payment-verification status and posting history before bidding  \n- Category trend tracking — monitor activity across all categories over time",
+      "successRate": null,
+      "popularity": 1
+    },
+    {
       "id": "xyrelith-data~hm-multi-market-catalog-scraper",
       "actorId": "XSI6hsVHCG8bdnjOr",
       "title": "H&M Multi-Market Catalog Scraper",
@@ -70152,82 +70228,6 @@
       "popularity": 1
     },
     {
-      "id": "vexaloom-labs~linkedin-trending-posts-and-top-voices-feed",
-      "actorId": "GKUGR8NfNU7naugLT",
-      "title": "LinkedIn Trending Posts & Top Voices Feed Scraper",
-      "description": "Pull LinkedIn's trending and top-performing posts by topic keyword, with reaction/comment/repost counts, a per-reaction-type breakdown, author headline, and media type, so you can filter by engagement thresholds, date window, or media type.",
-      "categories": [
-        "RESEARCH_MARKETS_AND_COMPETITORS",
-        "TRACK_TRENDS",
-        "SPOT_VIRAL_CONTENT_AND_CREATORS",
-        "SOCIAL_MEDIA",
-        "LINKEDIN",
-        "PROFILES",
-        "SOCIAL_POSTS",
-        "RUN"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/bqnd3JGHGewoxXRgH9InoPPGBkXVyJPojimmyx4vsjc/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3ItR0tVR1I4TmZOVTduYXVnTFQtYmZpWDl1QjE3Si1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/vexaloom-labs/linkedin-trending-posts-and-top-voices-feed",
-      "stats": {
-        "totalUsers": 1,
-        "totalRuns": 27,
-        "totalUsers7Days": 0,
-        "totalUsers30Days": 0,
-        "totalUsers90Days": 0,
-        "actorReviewRating": 0,
-        "actorReviewCount": 0
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "isPPEPlatformUsagePaidByUser": true
-      },
-      "readmeSummary": "## LinkedIn Top Content & Top Voices Directory Scraper\n\nA LinkedIn-focused scraper that extracts editorial \"Top Content\" topic pages and LinkedIn News \"Top Voices\" class articles to collect ranked posts and honoree records from LinkedIn's public surface. It crawls topic hierarchies (expandable to subtopics and leaf pages), enriches specific public post URLs, and returns per-post data including exact ISO publish timestamps, full post text and first-line headline, author profile metadata (name, profile URL, avatar, follower counts, and public Influencer marker), reaction and comment counts, embedded top comments with author/date/text/reaction counts, media metadata for images and videos (URLs, thumbnails, duration, captions), shared-article metadata and link previews, parsed hashtags/mentions/external links, directory topic location and editorial rank, a computed engagement score, deduplicated results across topics, and per-honoree records for Top Voices classes (name, profile, headline, follower counts, badge, class label/region). The Actor supports selective depth crawling, post-enrichment mode, multiple filtering and sorting options (date windows, date bounds, media-type filters, minimum reactions/comments, influencer-only filtering, and several sort orders), and can include embedded comments and video transcripts where present; it operates on public LinkedIn pages without requiring login.\n\n## Use cases\n\n- Content research: identify editor-ranked LinkedIn posts in a topic with exact dates and full text  \n- Influencer discovery: collect authors, follower counts, and public Influencer badges within a niche  \n- PR and media prospecting: compile Top Voices honoree lists with profile URLs and headlines  \n- Benchmarking: compare reactions, comments, and media formats across topics and time windows  \n- Corpus building: export complete posts with top comments for analysis or retrieval-augmented workflows",
-      "successRate": null,
-      "popularity": 1
-    },
-    {
       "id": "dataspryva~liquipedia-esports-wiki-page-directory",
       "actorId": "9NrME6md5A2RFx66L",
       "title": "Liquipedia Esports Wiki Page Directory",
@@ -72872,6 +72872,154 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## OFAC SDN Sanctions List Lookup & Export\n\nAn Apify Actor that queries and parses the U.S. Treasury Office of Foreign Assets Control (OFAC) Specially Designated Nationals (SDN) list to provide programmatic sanctions screening, targeted lookups, and full-list exports. Supports name/alias substring search, exporting every entry under a specific sanctions program, and exporting the entire SDN dataset (roughly 19,000 entries) in one run. Offers filters by entry type (individual, entity, vessel, aircraft) and by country to narrow results. Fetches the current OFAC SDN data at run time and parses entries into structured records that include the OFAC identifier, full and split name parts, role/title, entry type, associated sanctions program codes (examples: SDGT, IRAN, DPRK, CUBA, SYRIA, GLOBAL-MAGNITSKY), aliases, addresses, nationality, birth details, identity documents (type/number/country), vessel-specific metadata (type, flag, owner, tonnage, call sign), source reference, and record metadata such as record classification and scrape timestamp. Keywords: OFAC, SDN, sanctions, sanctions screening, sanctions program export, AML, KYC, trade compliance, due diligence, vessel sanctions, aircraft sanctions, alias search, name lookup, data export, sanctions dataset.\n\n## Use cases\n\n- AML / KYC screening to check counterparties against the SDN list by name before onboarding.  \n- Trade compliance: obtain a sanctions program’s complete entry list for cross-referencing shipments or client rosters.  \n- Due diligence teams: look up specific individuals, companies, vessels, or aircraft before transactions.  \n- Research and journalism: export sanctioned entities under a program or country for analysis.  \n- Data warehousing: refresh a local copy of the full SDN list for downstream data systems.",
+      "successRate": null,
+      "popularity": 1
+    },
+    {
+      "id": "crawlyth-forge~olive-young-scraper",
+      "actorId": "BT7Yp3wW1feM4c4FZ",
+      "title": "Olive Young Global Bestsellers, Products & Reviews",
+      "description": "Scrape Olive Young Global bestsellers, category shelves, keyword search, product details and public reviews. Get USD prices, discounts, ratings, options, ingredients, volume, origin and reviewer skin profiles.",
+      "categories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_PRODUCTS_AND_PRICES",
+        "COLLECT_AND_ANALYZE_CUSTOMER_REVIEWS",
+        "ECOMMERCE",
+        "PRODUCTS",
+        "REVIEWS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/_fp9iP5hNCa9EbwyJM9OPfoJI5ZbfGh0k0dLjkzxIuQ/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vNEJpY0pOZm1rOHVFZTNHdFQtYWN0b3ItQlQ3WXAzd1cxZmVNNGM0RlotTkhtTEhpVEI3Ni1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/crawlyth-forge/olive-young-scraper",
+      "stats": {
+        "totalUsers": 1,
+        "totalRuns": 6,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## Olive Young Global Bestsellers, Products & Reviews\n\nThis Actor scrapes Olive Young Global, the international storefront of Korea's largest beauty retailer, to collect K-beauty bestseller rankings, Korean sales charts, category product listings, keyword search results, product details, and buyer reviews from the public catalog without login. It returns structured product records with USD sale and normal prices, price ranges across options, discount rates, ratings, review counts, rank positions, bestseller, new, flash, and trending flags, stock status, and every product option with its own pricing and stock. Product records also include brand, category paths, image URLs, and notice-panel details such as volume, shelf life, manufacturer, country of origin, precautions, and the full ingredient text with a parsed ingredient list. Review records contain star ratings, review text, dates, purchased option, helpfulness counts, masked reviewer identifiers, photos and videos, and, where published, reviewer skin type, skin tone, skin concerns, and the store's evaluation scores such as adhesion and moisturizing. Keywords include beauty e-commerce, cosmetics, skincare, makeup, K-beauty, bestseller ranking, product catalog, ingredient lists, price monitoring, and skin-profile reviews.\n\n## Use cases\n\n- Tracking global and Korean bestseller rankings and what is selling now in beauty and skincare\n- Monitoring domestic Korean demand as an early signal before products trend globally\n- Taking assortment snapshots and monitoring prices and discounts across beauty categories\n- Discovering brands, products, or ingredients through keyword search\n- Collecting deep product records, including options, stock, ingredients, and notice-panel data\n- Researching sentiment, skin-profile patterns, and review photos for beauty products\n- Running daily bestseller checks in skincare and other categories\n- Exporting large sets of public product reviews for a given product",
+      "successRate": null,
+      "popularity": 1
+    },
+    {
+      "id": "crawlyth-forge~online-jobs-ph-scraper",
+      "actorId": "jD8ZImfFpeiSvip7a",
+      "title": "OnlineJobs.ph Filipino Remote Job Search & Salary Scraper",
+      "description": "Scrape OnlineJobs.ph remote Filipino jobs by keyword, category, skill, pay or date. Get full descriptions, parsed salary, hours, employer details and application links, with pagination and new-job monitoring.",
+      "categories": [
+        "OTHER",
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "JOB_PLATFORMS",
+        "JOB_LISTINGS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/yhh9Ea485ko7XmKZPGhLjXHJqr2nYQ5nskunhrGxvf0/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vNEJpY0pOZm1rOHVFZTNHdFQtYWN0b3ItakQ4WkltZkZwZWlTdmlwN2EtSWJKb09qVU00dS1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/crawlyth-forge/online-jobs-ph-scraper",
+      "stats": {
+        "totalUsers": 1,
+        "totalRuns": 56,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## OnlineJobs.ph Filipino Remote Job Search & Salary Scraper\n\nThis Actor scrapes public job listings from OnlineJobs.ph, a job board for Filipino remote workers and virtual assistants. It searches by keyword or category, reads public search results and job detail pages, and follows pagination to collect remote job postings. Each listing becomes a structured record with the job title, work type, employment type, required skills, weekly hours, posting time, full job description, and employer details when available. Salary text is preserved as written and parsed into amounts, currency, and pay period, with PHP pay converted to a monthly figure. Duplicate job IDs are removed so each listing appears once per run. The Actor also supports filtering by employment type, skills, salary range, posting recency, and excluded keywords.\n\n## Use cases\n\n- Searching remote job listings for Filipino remote workers and virtual assistants\n- Collecting remote job postings by keyword, such as software development or data entry roles\n- Browsing all current jobs within a specific top-level category\n- Scraping saved searches, tag pages, or multi-category batches on OnlineJobs.ph\n- Looking up specific jobs by numeric job ID or job URL\n- Benchmarking remote salaries, including PHP monthly equivalents and foreign-currency pay\n- Filtering job listings by required skills, employment type, and salary range\n- Finding recently posted remote jobs within the last 1, 3, 7, 14, or 30 days\n- Monitoring new job postings on a recurring schedule, returning only listings not seen in earlier runs\n- Extracting full job descriptions, skill requirements, and weekly hours for recruitment research",
       "successRate": null,
       "popularity": 1
     },
