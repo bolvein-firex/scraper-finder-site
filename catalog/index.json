@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T04:50:30.723Z",
+  "generatedAt": "2026-12-15T08:50:34.761Z",
   "orgCount": 5,
-  "actorCount": 1077,
+  "actorCount": 1080,
   "actors": [
     {
       "id": "vexaloom-labs~tiktok-keyword-search-and-discovery-scraper",
@@ -104,9 +104,9 @@
       "url": "https://apify.com/dataspryva/instagram-downloader-api-reels-video-and-photo",
       "stats": {
         "totalUsers": 18,
-        "totalRuns": 170,
-        "totalUsers7Days": 8,
-        "totalUsers30Days": 13,
+        "totalRuns": 171,
+        "totalUsers7Days": 7,
+        "totalUsers30Days": 12,
         "totalUsers90Days": 13,
         "actorReviewRating": 0,
         "actorReviewCount": 0
@@ -198,7 +198,7 @@
       },
       "readmeSummary": "## Instagram Downloader API\n\nA tool to download Instagram media (photos, videos, Reels, IGTV and carousel items) from post links and from profile usernames, producing a per-file record and saved media files for cataloguing and analysis. The Actor fetches posts live from Instagram, resolves multi-item carousel posts into separate image/video files, deduplicates duplicate links, and can harvest recent posts from listed profiles (profile-level batch harvesting). For each downloaded file it extracts technical metadata such as pixel dimensions, aspect ratio, file extension and size, and for video files also duration, frame rate, codec identifier and overall bitrate; it also records the source post and post owner. Public content is downloadable without signing in; the Actor can optionally use user-provided Instagram authentication cookies to access age-restricted posts and private accounts that the account can view. The Actor emits a compact record per file and emits a short record with a reason code when a post could not be retrieved.\n\n## Use cases\n\n- Social media managers: offline backup of brand posts and Reels before editing or deletion  \n- Content and creative teams: collect user-generated photos and clips from campaigns for review and rights clearance  \n- Digital archivists and librarians: preserve public cultural, news or institutional accounts with file-level metadata  \n- Academics and journalists: build media samples from named public accounts for research or analysis  \n- Video editors and agencies: pull reference footage and measure resolution, duration and bitrate before planning edits  \n- Competitive analysts: review visual style and format mix (photo, carousel, Reel) of rival accounts",
       "successRate": null,
-      "popularity": 1318
+      "popularity": 1218
     },
     {
       "id": "vexaloom-labs~facebook-page-and-profile-finder-by-keyword-or-url",
@@ -224,8 +224,8 @@
       "url": "https://apify.com/vexaloom-labs/facebook-page-and-profile-finder-by-keyword-or-url",
       "stats": {
         "totalUsers": 22,
-        "totalRuns": 526,
-        "totalUsers7Days": 2,
+        "totalRuns": 529,
+        "totalUsers7Days": 3,
         "totalUsers30Days": 6,
         "totalUsers90Days": 10,
         "actorReviewRating": 0,
@@ -671,6 +671,82 @@
       "popularity": 508
     },
     {
+      "id": "dataspryva~twitter-x-media-downloader",
+      "actorId": "fnHBLqMkGad5UusrY",
+      "title": "Twitter (X) Media Downloader",
+      "description": "Download videos, photos, GIFs, audio and poster images from public Twitter/X posts - no login, no cookies. Works with post links or usernames, supports every video quality, audio-only M4A/MP3, quoted-post media and public signed download links.",
+      "categories": [
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "DOWNLOAD_AND_ARCHIVE_MEDIA",
+        "SOCIAL_MEDIA",
+        "X_TWITTER",
+        "PROFILES",
+        "SOCIAL_POSTS",
+        "VIDEOS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/Z9AR88kWgIcJLbA8Xvj078DPLOrcdCsrkG_t22fAW70/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20venE4bEticEx6VGpHRGF5UEMtYWN0b3ItZm5IQkxxTWtHYWQ1VXVzclktWmxiM09HUTZudS1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/dataspryva/twitter-x-media-downloader",
+      "stats": {
+        "totalUsers": 42,
+        "totalRuns": 99,
+        "totalUsers7Days": 2,
+        "totalUsers30Days": 4,
+        "totalUsers90Days": 5,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## Twitter (X) Media Downloader\n\nA media scraper and downloader for Twitter/X that collects public post media without an account, cookies, or a browser. The Actor accepts post links or profile identifiers and returns downloadable media files and rich post/profile metadata: videos (multiple available MP4 quality variants including best/2160p/1080p/720p/480p), photos (original/large/medium/small), animated GIFs (MP4), audio tracks extracted from video (M4A or MP3), and poster/thumbnail images. It operates in single-post and profile-scan modes with de-duplication across modes, can include media from quoted posts, applies profile-level filters (minimum likes, minimum reposts, verified-only), and attaches author and post context such as timestamps, engagement counts, hashtags, mentions and links. Technically, the Actor merges data from X public endpoints and an FxTwitter mirror, falls back to X status pages and oEmbed when needed, prefers X CDN direct media URLs with a yt-dlp fallback for difficult files, streams and validates files, reports download status per item, and exposes quality and format variants alongside metadata for each collected media item.\n\n## Use cases\n\n- Download media from one or more specific Tweet/X post links, obtaining video/photo/GIF files and poster thumbnails.\n- Bulk-scan a profile’s media timeline page-by-page to collect media across many posts.\n- Retrieve all available video quality variants or target a specific video quality (e.g., 1080p, 720p, 2160p).\n- Extract audio tracks from videos as M4A or MP3 audio-only files.\n- Include media contained in quoted posts and mark quoted-post media separately.\n- Filter profile scans by minimum likes, minimum reposts, and verified authors only.\n- Save poster/thumbnail images and attach image descriptions (alt text) when present.\n- Produce explicit status entries for deleted, protected, media-less, or rate-limited targets to aid auditing and error handling.",
+      "successRate": null,
+      "popularity": 442
+    },
+    {
       "id": "dataspryva~linkedin-university-alumni-search-by-degree",
       "actorId": "cjWVUgzowY5Z65q1C",
       "title": "LinkedIn University Alumni Search by Degree & Year",
@@ -900,82 +976,6 @@
       "readmeSummary": "## LinkedIn People Finder by Name & Company (No Login)\n\nA name-to-LinkedIn-profile lookup tool that converts lists of personal names (full names, single names, middle names, and one-sided first/last queries) into matched public LinkedIn profiles by searching LinkedIn's public people directory and using a search-engine fallback. It performs name-based lookups, narrows and verifies candidates by opening each public profile to confirm current employer and location, and enriches matches by extracting public profile attributes such as the canonical profile URL, public headline and parsed job title, location, current employer metadata and directory summary, follower counts and public connection indicators, about text with source/truncation flags, education entries, and profile photo URLs. The Actor removes duplicate profiles, supports company-augmented rescue queries via external search engines to recover matches for common names, and operates without LinkedIn credentials, cookies, or proxy setup.\n\n## Use cases\n\n- Lead research — turn a list of names into current employer, role and profile links.  \n- Recruiting — confirm a candidate's current company and location before outreach.  \n- CRM cleanup — refresh LinkedIn URLs and employers for existing contacts.  \n- Name disambiguation — use company or location to pick the right person among namesakes.",
       "successRate": null,
       "popularity": 348
-    },
-    {
-      "id": "dataspryva~twitter-x-media-downloader",
-      "actorId": "fnHBLqMkGad5UusrY",
-      "title": "Twitter (X) Media Downloader",
-      "description": "Download videos, photos, GIFs, audio and poster images from public Twitter/X posts - no login, no cookies. Works with post links or usernames, supports every video quality, audio-only M4A/MP3, quoted-post media and public signed download links.",
-      "categories": [
-        "COLLECT_AND_DISTRIBUTE_CONTENT",
-        "DOWNLOAD_AND_ARCHIVE_MEDIA",
-        "SOCIAL_MEDIA",
-        "X_TWITTER",
-        "PROFILES",
-        "SOCIAL_POSTS",
-        "VIDEOS",
-        "RUN"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/Z9AR88kWgIcJLbA8Xvj078DPLOrcdCsrkG_t22fAW70/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20venE4bEticEx6VGpHRGF5UEMtYWN0b3ItZm5IQkxxTWtHYWQ1VXVzclktWmxiM09HUTZudS1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/dataspryva/twitter-x-media-downloader",
-      "stats": {
-        "totalUsers": 40,
-        "totalRuns": 98,
-        "totalUsers7Days": 1,
-        "totalUsers30Days": 3,
-        "totalUsers90Days": 4,
-        "actorReviewRating": 0,
-        "actorReviewCount": 0
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "isPPEPlatformUsagePaidByUser": true
-      },
-      "readmeSummary": "## Twitter (X) Media Downloader\n\nA media scraper and downloader for Twitter/X that collects public post media without an account, cookies, or a browser. The Actor accepts post links or profile identifiers and returns downloadable media files and rich post/profile metadata: videos (multiple available MP4 quality variants including best/2160p/1080p/720p/480p), photos (original/large/medium/small), animated GIFs (MP4), audio tracks extracted from video (M4A or MP3), and poster/thumbnail images. It operates in single-post and profile-scan modes with de-duplication across modes, can include media from quoted posts, applies profile-level filters (minimum likes, minimum reposts, verified-only), and attaches author and post context such as timestamps, engagement counts, hashtags, mentions and links. Technically, the Actor merges data from X public endpoints and an FxTwitter mirror, falls back to X status pages and oEmbed when needed, prefers X CDN direct media URLs with a yt-dlp fallback for difficult files, streams and validates files, reports download status per item, and exposes quality and format variants alongside metadata for each collected media item.\n\n## Use cases\n\n- Download media from one or more specific Tweet/X post links, obtaining video/photo/GIF files and poster thumbnails.\n- Bulk-scan a profile’s media timeline page-by-page to collect media across many posts.\n- Retrieve all available video quality variants or target a specific video quality (e.g., 1080p, 720p, 2160p).\n- Extract audio tracks from videos as M4A or MP3 audio-only files.\n- Include media contained in quoted posts and mark quoted-post media separately.\n- Filter profile scans by minimum likes, minimum reposts, and verified authors only.\n- Save poster/thumbnail images and attach image descriptions (alt text) when present.\n- Produce explicit status entries for deleted, protected, media-less, or rate-limited targets to aid auditing and error handling.",
-      "successRate": null,
-      "popularity": 340
     },
     {
       "id": "dataspryva~instagram-transcript-scraper-reels-and-video",
@@ -1494,7 +1494,7 @@
       "url": "https://apify.com/dataspryva/amazon-brand-store-page-and-merchandising-crawler",
       "stats": {
         "totalUsers": 3,
-        "totalRuns": 30,
+        "totalRuns": 31,
         "totalUsers7Days": 0,
         "totalUsers30Days": 3,
         "totalUsers90Days": 3,
@@ -6421,87 +6421,6 @@
       "popularity": 202
     },
     {
-      "id": "nimbryxo-studio~facebook-timeline-posts-and-reel-transcript",
-      "actorId": "xDhqAyk88by2eLk0v",
-      "title": "Facebook Timeline Posts & Reel Transcript Extractor",
-      "description": "Pull recent posts and Reels from a public Facebook Page or Profile, or fetch one post by its link, with text, reaction breakdown, comments, media, and real auto-generated video captions. No login or cookies required.",
-      "categories": [
-        "BRAND_MONITORING",
-        "COLLECT_AND_DISTRIBUTE_CONTENT",
-        "BUILD_AI_TRAINING_DATA",
-        "TRACK_ONLINE_CONVERSATIONS_AND_ENGAGEMENT",
-        "EXTRACT_VIDEO_TRANSCRIPTS_AND_CAPTIONS",
-        "SOCIAL_MEDIA",
-        "FACEBOOK",
-        "COMMENTS",
-        "PROFILES",
-        "SOCIAL_POSTS",
-        "TRANSCRIPTS",
-        "VIDEOS",
-        "RUN"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/OAfhZJf24g5kql-B-AaIP4FN8ZBov08dfg7PEyFY230/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vSVlnQkRpWHRIT2lqQWFVZWwtYWN0b3IteERocUF5azg4YnkyZUxrMHYtWUJtek16alBZYy1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/nimbryxo-studio/facebook-timeline-posts-and-reel-transcript",
-      "stats": {
-        "totalUsers": 2,
-        "totalRuns": 50,
-        "totalUsers7Days": 2,
-        "totalUsers30Days": 2,
-        "totalUsers90Days": 2,
-        "actorReviewRating": 0,
-        "actorReviewCount": 0
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "isPPEPlatformUsagePaidByUser": true
-      },
-      "readmeSummary": "## Facebook Timeline Posts & Reel Transcript Extractor\n\nExtracts structured post records from public Facebook Pages, Profiles and individual post/reel/video links into a spreadsheet-ready feed. The Actor crawls whole timelines (newest-first), opens individual Facebook links (posts, reels, videos, watch/share links and mobile/permalink variants), and extracts post text, author and collaborator metadata, timestamps (including backdated dates), content classification (photo/album/video/reel/link/share/text), hashtags and mentions, external links, reaction totals with per-type breakdown, comment and share totals, multiple video/reel view metrics, play counts, reel audio and remix metadata, music titles, location and tagged profiles. It can fetch top comments or full threaded comment lists with replies and per-comment reaction breakdowns, retrieve Facebook’s caption/transcript files for videos and reels, and keep permanent copies of photos (and optionally videos) plus original Facebook media links and expiry metadata. Output is itemized per post with media attachments and metadata suitable for analysis: link-preview metadata, original-shared-post details, engagement identifiers, ad flags, and a timestamp for when each record was scraped.\n\n## Use cases\n\n- Competitor and brand tracking: chart posting cadence, formats and reactions by type for any set of Pages.  \n- Reel and video performance reports: compare play counts across creators and read caption transcripts.  \n- Audience research: collect entire comment threads, replies included, for sentiment or topic analysis.  \n- Newsroom and fact-check work: freeze a viral post’s text, media, counters and discussion at a known moment.  \n- Content archiving: preserve album photos and permanent media copies beyond Facebook’s expiring links.  \n- Lead and partner discovery: find who comments on, collaborates with, or is re-shared by a Page.",
-      "successRate": null,
-      "popularity": 202
-    },
-    {
       "id": "dataspryva~instagram-profile-scraper-bio-and-posts",
       "actorId": "eVCmIqrAiaiMAKEF7",
       "title": "Instagram Profile Scraper - Bio & Posts",
@@ -6753,7 +6672,7 @@
       "url": "https://apify.com/vexaloom-labs/petrovich-building-materials-scraper",
       "stats": {
         "totalUsers": 2,
-        "totalRuns": 4,
+        "totalRuns": 5,
         "totalUsers7Days": 2,
         "totalUsers30Days": 2,
         "totalUsers90Days": 2,
@@ -21480,7 +21399,7 @@
       "url": "https://apify.com/xyrelith-data/google-lens-scraper",
       "stats": {
         "totalUsers": 2,
-        "totalRuns": 37,
+        "totalRuns": 38,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
@@ -22977,7 +22896,7 @@
       "url": "https://apify.com/dataspryva/google-scholar-paper-and-citation-search-scraper",
       "stats": {
         "totalUsers": 2,
-        "totalRuns": 41,
+        "totalRuns": 43,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
@@ -34178,7 +34097,7 @@
       "url": "https://apify.com/nimbryxo-studio/quora-space-activity-and-content-change-monitor",
       "stats": {
         "totalUsers": 2,
-        "totalRuns": 16,
+        "totalRuns": 18,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
@@ -38287,7 +38206,7 @@
       "url": "https://apify.com/vexaloom-labs/substack-publication-post-exporter",
       "stats": {
         "totalUsers": 2,
-        "totalRuns": 33,
+        "totalRuns": 34,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
@@ -40810,7 +40729,7 @@
       "url": "https://apify.com/nimbryxo-studio/trustpilot-review-and-business-rating-scraper",
       "stats": {
         "totalUsers": 2,
-        "totalRuns": 14,
+        "totalRuns": 15,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
@@ -42084,7 +42003,7 @@
       "url": "https://apify.com/vexaloom-labs/vinted-secondhand-listings-closets-and-seller",
       "stats": {
         "totalUsers": 2,
-        "totalRuns": 34,
+        "totalRuns": 36,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
@@ -47082,7 +47001,7 @@
       "url": "https://apify.com/vexaloom-labs/ziprecruiter-job-search-results-and-salary-scraper",
       "stats": {
         "totalUsers": 2,
-        "totalRuns": 25,
+        "totalRuns": 26,
         "totalUsers7Days": 1,
         "totalUsers30Days": 1,
         "totalUsers90Days": 1,
@@ -51452,6 +51371,87 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## Facebook Business Page Finder by Keyword & City\n\nA Facebook Page discovery and enrichment Actor that finds business Pages via keyword-plus-location search and/or enriches supplied Page URLs/IDs by fetching publicly exposed Page root and About tabs. It performs keyword discovery using Facebook’s page search with a logged-in browser session and residential routing, then cookielessly retrieves Page and About content with efficient partial reads to minimize bandwidth. The Actor outputs structured business metadata and public review objects: Page identity and canonical/resolved URLs, category, parsed address and geolocation, phone/email/website/messaging contacts, linked social accounts, follower counts (parsed and raw label), recommendation metrics and review counts, current open/closed status, price range and services text, Page Transparency/ad status and ad-library link, profile and cover images, and an array of public review records with reviewer, recommendation flag, review text, date, reactions and comment counts. It supports optional review fetching per Page, post-fetch filters for location matching, category, minimum follower thresholds, verification status, and presence of contact channels, and emits diagnostic rows with stable error codes and details for failed targets. The Actor omits fields that Facebook does not publish rather than returning empty values, runs polite concurrent enrichment requests with jitter, and is designed for lead-generation, research, and large-scale Page mapping.\n\n## Use cases\n\n- Local lead generation: collect businesses by keyword and city with public phone/email/website contacts.  \n- CRM enrichment: append category, address, followers, and social links to known Facebook Pages.  \n- Franchise and multi-location mapping: compare follower counts and recommendation percentages across locations.  \n- Market research: size a category in a region and inspect price ranges, services, and Page creation dates.  \n- Trust and ad checks: qualify Pages using verification status, transparency dates, and ad-library links.  \n- Review monitoring: pull public review text and recommendation verdicts for Pages that expose reviews.",
+      "successRate": null,
+      "popularity": 2
+    },
+    {
+      "id": "nimbryxo-studio~facebook-timeline-posts-and-reel-transcript",
+      "actorId": "xDhqAyk88by2eLk0v",
+      "title": "Facebook Timeline Posts & Reel Transcript Extractor",
+      "description": "Pull recent posts and Reels from a public Facebook Page or Profile, or fetch one post by its link, with text, reaction breakdown, comments, media, and real auto-generated video captions. No login or cookies required.",
+      "categories": [
+        "BRAND_MONITORING",
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "BUILD_AI_TRAINING_DATA",
+        "TRACK_ONLINE_CONVERSATIONS_AND_ENGAGEMENT",
+        "EXTRACT_VIDEO_TRANSCRIPTS_AND_CAPTIONS",
+        "SOCIAL_MEDIA",
+        "FACEBOOK",
+        "COMMENTS",
+        "PROFILES",
+        "SOCIAL_POSTS",
+        "TRANSCRIPTS",
+        "VIDEOS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/OAfhZJf24g5kql-B-AaIP4FN8ZBov08dfg7PEyFY230/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vSVlnQkRpWHRIT2lqQWFVZWwtYWN0b3IteERocUF5azg4YnkyZUxrMHYtWUJtek16alBZYy1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/nimbryxo-studio/facebook-timeline-posts-and-reel-transcript",
+      "stats": {
+        "totalUsers": 2,
+        "totalRuns": 51,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 2,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## Facebook Timeline Posts & Reel Transcript Extractor\n\nExtracts structured post records from public Facebook Pages, Profiles and individual post/reel/video links into a spreadsheet-ready feed. The Actor crawls whole timelines (newest-first), opens individual Facebook links (posts, reels, videos, watch/share links and mobile/permalink variants), and extracts post text, author and collaborator metadata, timestamps (including backdated dates), content classification (photo/album/video/reel/link/share/text), hashtags and mentions, external links, reaction totals with per-type breakdown, comment and share totals, multiple video/reel view metrics, play counts, reel audio and remix metadata, music titles, location and tagged profiles. It can fetch top comments or full threaded comment lists with replies and per-comment reaction breakdowns, retrieve Facebook’s caption/transcript files for videos and reels, and keep permanent copies of photos (and optionally videos) plus original Facebook media links and expiry metadata. Output is itemized per post with media attachments and metadata suitable for analysis: link-preview metadata, original-shared-post details, engagement identifiers, ad flags, and a timestamp for when each record was scraped.\n\n## Use cases\n\n- Competitor and brand tracking: chart posting cadence, formats and reactions by type for any set of Pages.  \n- Reel and video performance reports: compare play counts across creators and read caption transcripts.  \n- Audience research: collect entire comment threads, replies included, for sentiment or topic analysis.  \n- Newsroom and fact-check work: freeze a viral post’s text, media, counters and discussion at a known moment.  \n- Content archiving: preserve album photos and permanent media copies beyond Facebook’s expiring links.  \n- Lead and partner discovery: find who comments on, collaborates with, or is re-shared by a Page.",
       "successRate": null,
       "popularity": 2
     },
@@ -60520,7 +60520,7 @@
       "url": "https://apify.com/nimbryxo-studio/decathlon-us-catalog-explorer-price-stock",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 0,
+        "totalRuns": 4,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -60573,7 +60573,7 @@
         },
         "isPPEPlatformUsagePaidByUser": true
       },
-      "readmeSummary": "## Decathlon US Catalog Explorer: Price, Stock & Variants\n\nThis Actor scrapes Decathlon's US storefront to search, browse and fetch structured product and category data focused on pricing, stock and variant information. It operates in five modes: keyword search across title/description/brand/category/tags, browsing curated categories, fetching specific products by handle or URL, discovering related/similar products via Decathlon's recommendation widget, and listing collections. It supports filters by brand, product type/category, gender labeling, price range, in-stock only and on-sale only, plus sorting by relevance, price, title or newest. Outputs are structured product records containing identifiers, titles and URLs, vendor/brand and category, optional gender label, plain-text descriptions and tags, price ranges and currency, discount indicators and percentage when applicable, stock availability and variant counts, option lists for colors and sizes, per-variant metadata (SKU, price, compare price, availability, weight, barcode, inventory), images and image counts, and timestamps; collection records include collection identifiers, title, description, product counts, images and timestamps. The Actor targets Decathlon’s US storefront and covers roughly 500 products across 200+ curated categories.\n\n## Use cases\n\n- Price monitoring of Decathlon’s own-brand gear and discounts over time  \n- Competitor research and assortment/pricing comparison for sporting goods  \n- Building product feeds for comparison-shopping or affiliate purposes  \n- Inventory intelligence: monitoring stock status and new arrivals across categories  \n- Market research: analyzing category breadth, brand mix and pricing by sport/activity",
+      "readmeSummary": "## Decathlon US Catalog Explorer: Price, Stock & Variants Scrape\n\nThis Actor scrapes Decathlon's US storefront (decathlon.com) for sporting goods priced in USD. It supports keyword site search, browsing of curated category collections, lookup of specific products by handle or URL, retrieval of related products, listing of all collections, and full-catalog export. Returned product data includes variant-level pricing, compare-at prices, discounts, availability, exact per-variant inventory quantity, SKU, barcode, weight, images, brand, product category, gender and age group labels, sports tags, and optional ratings, review counts, latest customer reviews, features, specifications, composition, country of origin, and care instructions. Collection records include titles, descriptions, and product counts.\n\n## Use cases\n\n- Price monitoring of Decathlon's own-brand products, including discounts and compare-at prices over time\n- Assortment research comparing category breadth, brands, and price bands across collections\n- Building comparison-shopping or affiliate product feeds from the US catalog\n- Inventory intelligence tracking stock status and exact per-size quantities\n- Review and content analysis using ratings, latest customer reviews, features, and specifications\n- Market research on sport, gender, age-group, and seasonal assortment mixes",
       "successRate": null,
       "popularity": 1
     },
@@ -61743,7 +61743,7 @@
       "url": "https://apify.com/nimbryxo-studio/edjoin-k-12-school-job-postings-and-hiring",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 0,
+        "totalRuns": 1,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -61796,7 +61796,7 @@
         },
         "isPPEPlatformUsagePaidByUser": true
       },
-      "readmeSummary": "## EdJoin K-12 School Job Postings & Hiring Contacts Scrape\n\nScrapes K‑12 job postings from EdJoin.org (California-focused education jobs board) to extract structured, per‑posting data for recruitment and labor‑market analysis. Supports exact lookups by posting ID or URL and broad keyword/filter searches; applies rich filters by job category and role, employment type, geography, district, online‑application availability, recency window, and sort order. For each posting the Actor captures full posting details when available: job title and summary, qualifications and requirements, required application documents, employer profile and branding, advertised salary and pay-range information, number of openings and work‑year details, hiring contact information (name, email, phone), online application flag and seasonal flags, key dates, and canonical posting URL; records omit any fields that are not present on the source page. Operates by querying EdJoin.org in real time and can optionally fetch individual detail pages to enrich search results.\n\n## Use cases\n\n- Education recruitment agencies monitoring new California teaching and classified vacancies by role  \n- Job aggregators syndicating California K‑12 job postings  \n- Labour‑market researchers tracking district hiring volume and job-type/category trends  \n- District HR teams benchmarking postings, salaries, and openings against peer districts",
+      "readmeSummary": "## EdJoin K-12 Job Board Scraper: Postings, Pay & District Contacts\n\nThis Actor collects K-12 education job postings from EdJoin.org, California's public school and county-office hiring board. It runs keyword, location, category, job type, employment type, state, California county or region, district, application type, and posting-age searches. It can also fetch specific postings by numeric posting ID or posting URL, process saved EdJoin search URLs, or resolve a school district portal URL. Each posting record combines listing data with the public detail page, including job title, district and employer details, location and mailing address, normalized salary figures and pay periods, advertised pay text, posting and application deadline dates, hiring contact name, email, and phone, application method and links, full description in plain text and HTML, requirements, required documents and credentials, comments, employer description, related links, and job-type and category classifications. Keywords: K-12 jobs, teacher jobs, school district vacancies, California education jobs, certificated and classified positions, education job scraper, EdJoin scraper, school hiring data, teaching job postings, substitute teacher, principal, counselor, public school employment.\n\n## Use cases\n\n- Education recruiters tracking new teaching, counselor, principal, and substitute postings by county or role.\n- Job boards and aggregators compiling structured K-12 vacancies with salary, contact, and application details.\n- District HR benchmarking of salary ranges, work-year lengths, openings, and hiring timelines across peer districts.\n- Workforce researchers measuring hiring demand across job types, regions, and application channels.\n- Lead-generation teams collecting district hiring-contact names, emails, phone numbers, and mailing addresses from public postings.",
       "successRate": null,
       "popularity": 1
     },
@@ -62248,6 +62248,81 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## ESPN Team Roster & Player Stats Extractor\n\nA keyless extractor that pulls team rosters, player profiles and sport-specific stat lines from ESPN's public JSON feeds for roster aggregation, analytics, and profiling. It supports whole-league roster sweeps, targeted team pulls, and player lookups by name or ESPN URL across 67 leagues in 7 sports (examples: NBA, WNBA, NCAA basketball, NFL, MLB, NHL, MLS, EPL, LaLiga, UEFA competitions, many domestic soccer leagues, plus volleyball and AFL). The Actor returns one record per player or one record per player-season (when season-level stats are requested), combining team context and identifiers with biographical data, physical measurements, career timing, media/profile links, and optional enrichment such as draft, awards, former teams, salary and injury details when published by ESPN. It outputs sport-specific statistical aggregates (career totals, per-game averages, and season-by-season rows suitable for modeling) and includes error records for failed fetches or empty feeds. The workflow is driven by ESPN's public JSON endpoints and does not require ESPN authentication or an API key.\n\n## Use cases\n\n- Fantasy and DFS — current rosters plus career and per-game baselines.  \n- Sports media — player bio pages with headshots, colleges and career totals.  \n- Scouting and analytics — season-by-season stat tables for model inputs.  \n- Trading cards and fan apps — salaries, draft data, awards and team history.  \n- Historical research — soccer rosters and stat lines by season.",
+      "successRate": null,
+      "popularity": 1
+    },
+    {
+      "id": "xyrelith-data~estately-us-home-listings-and-property-detail",
+      "actorId": "zjm4IEd6gjju7d0BQ",
+      "title": "Estately US Home Listings & Property Detail Lookup",
+      "description": "Search Estately.com for active or recently sold US homes by city, ZIP or state with price, bed/bath and size filters, or pull a full property record with features, agent and walkability scores by URL.",
+      "categories": [
+        "RESEARCH_MARKETS_AND_COMPETITORS",
+        "TRACK_PRODUCTS_AND_PRICES",
+        "EXTRACT_VEHICLE_LISTINGS_AND_AUTOMOTIVE_DATA",
+        "REAL_ESTATE",
+        "CONTACT_DETAILS",
+        "REAL_ESTATE_LISTINGS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/gG-9zWe2FQ_UDg4dkzCZZs9jAPlrbhZWUhRE4TqFukw/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vdG5CVmp0M0NYbWNVckVFM0wtYWN0b3ItemptNElFZDZnamp1N2QwQlEtREh2Z3BFNUJ2TS1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/xyrelith-data/estately-us-home-listings-and-property-detail",
+      "stats": {
+        "totalUsers": 1,
+        "totalRuns": 0,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## Estately US Home Listings & Property Detail Lookup\n\nThis Actor searches the Estately.com catalog of US real estate listings, covering active for-sale homes and recently sold comparable properties (comps), by city, ZIP code, or US state. Results can be narrowed by property type, price range, minimum bedrooms and bathrooms, and square footage. For any Estately listing URL, it can also return a full property record with the listing description, a detailed feature list covering building, interior, financial, school, parking, and utility attributes, agent contact details, walkability, bikeability, and transit scores, and a photo gallery. Summary results include listing status, MLS identifiers, price, sold date, days on market, beds, baths, square footage, lot size, address, geographic coordinates, listing office, and thumbnail image. Keywords: real estate scraper, MLS listings, home listings, property search, housing market data, comparable sales, comps, for-sale homes, sold homes, property details, real estate agent contact, listing office, walk score, transit score, bike score, home prices, price per square foot, condos, townhouses, multi-family, land, ZIP code search.\n\n## Use cases\n\n- Home buyers and renters tracking new listings and price drops in a target city or ZIP code\n- Real estate investors pulling recently sold comparable properties alongside active listings for a market\n- PropTech companies and data product builders collecting structured property listing data\n- Market researchers comparing price per square foot and inventory mix across cities\n- Lead generation teams collecting listing office contact details for a target area",
       "successRate": null,
       "popularity": 1
     },
@@ -66864,7 +66939,7 @@
       "url": "https://apify.com/nimbryxo-studio/grailed-streetwear-resale-listing-search",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 0,
+        "totalRuns": 1,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -66917,7 +66992,7 @@
         },
         "isPPEPlatformUsagePaidByUser": true
       },
-      "readmeSummary": "## Grailed Streetwear Resale Listing Search\n\nSearch and extract Grailed marketplace resale listings for streetwear and designer fashion (examples: Supreme, Off-White, Rick Owens, Yeezy) by free-text keyword and combined filters for brand/designer, category and subcategory, size, condition, and price range; returns structured listing records with unique identifiers, titles, designer/brand tags, categorical labels, size and condition codes, pricing and currency, descriptive text, photo URLs, seller username and location, sold timestamps for completed sales, listing creation timestamps, direct listing links, and collection timestamps. Core technical capabilities include full-text listing search, multi-criteria filtering applied simultaneously, detection and flagging of sold versus active listings, and extraction of multimedia and seller metadata for resale market analysis, price tracking, deal discovery, size availability monitoring, and dataset-driven seller/listing analytics.\n\n## Use cases\n\n- Price tracking — monitor current asking prices for a specific item or drop.  \n- Resale market research — compare asking prices and listing patterns for a brand or category.  \n- Deal hunting — scan fresh listings to find underpriced pieces before they sell.  \n- Size-specific monitoring — track availability of a particular size for an item.  \n- Seller/listing analytics — build datasets of listing behavior for brands or categories.",
+      "readmeSummary": "## Grailed Streetwear Resale Listing Search\n\nThis Actor searches Grailed, the peer-to-peer marketplace for streetwear, archive fashion and designer resale, and returns either live active listings or records from the sold archive. Searches can be filtered by keyword, designer, seller, category, subcategory, department, size, condition, colour, location, market tier, staff picks and price range, and sorted by relevance, newest, price, popularity, trending, follower count or recent updates. Each listing is enriched with its full seller description, complete photo gallery, measurements in inches and centimetres, size label, regional shipping costs, price-drop history, badges and seller reputation (ratings, feedback tags, trusted and verified status). For sold listings, the Actor returns the final sale price, sold date and shipping details. Listing URLs or numeric IDs can also be provided directly to retrieve specific listings. Keywords: Grailed, streetwear resale, archive fashion, designer resale, sold listings, sold prices, asking prices, price drops, resale comps, menswear, womenswear, luxury, hype, sartorial, seller ratings, Supreme, Rick Owens.\n\n## Use cases\n\n- **Resale price research:** Compare current asking prices across sizes, colours and market tiers for a brand.\n- **Sold comps and valuation:** Retrieve actual sold prices and dates to benchmark what items really sell for.\n- **Deal hunting:** Sort fresh listings by newest or lowest price and review their price-drop histories.\n- **Inventory monitoring:** Track specific sellers, sizes or categories over time with scheduled runs.\n- **Resale analytics:** Build datasets covering designer, category, size, condition and shipping patterns.\n- **Listing QA and cataloguing:** Look up specific listings and capture full descriptions, photo galleries and measurements.",
       "successRate": null,
       "popularity": 1
     },
@@ -70766,6 +70841,79 @@
       "popularity": 1
     },
     {
+      "id": "vexaloom-labs~ml-paper-leaderboard-and-dataset-lookup-papers",
+      "actorId": "oBAhhbdDL04dL49X8",
+      "title": "ML Paper, Leaderboard and Dataset Lookup (Papers with Code)",
+      "description": "Search machine learning papers with their code repositories, pull leaderboard rankings for a benchmark task, or browse ML tasks, datasets and methods, each with the metadata Papers with Code publishes.",
+      "categories": [
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "BUILD_AI_TRAINING_DATA",
+        "COLLECT_ACADEMIC_PAPERS",
+        "AI_AND_ML",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/i5TO3ZapjIFOKvD5SiyluLYtPukiL5eJ4v8kCKlrEY0/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vTkw0VGhnSXRBd2FvQmxmZlEtYWN0b3Itb0JBaGhiZERMMDRkTDQ5WDgtZkZjeTFmS2ZkWS1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/vexaloom-labs/ml-paper-leaderboard-and-dataset-lookup-papers",
+      "stats": {
+        "totalUsers": 1,
+        "totalRuns": 0,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## ML Paper, Leaderboard and Dataset Lookup (Papers with Code)\n\nThis Actor searches and retrieves machine learning research papers, benchmark tasks, datasets, and methods from Papers with Code. It finds papers by keyword or arXiv ID and returns bibliographic details such as title, abstract, authors, publication date, and arXiv links. Each paper record also reports whether it has a linked GitHub code repository and, when one exists, its URL. Papers can be filtered to those with linked code. The Actor can also list recent papers associated with a benchmark task as a leaderboard-style result, return ML task and benchmark metadata (name and description), and return dataset records describing the data modalities (such as images or text) and a popularity indicator. It can also find papers that introduce or discuss ML methods and architectures by keyword, returning them as method-style records with the paper's title and abstract.\n\n## Use cases\n\n- Literature review: collecting papers on a research topic along with their code availability\n- Benchmark discovery: surfacing recent papers published around a specific ML benchmark task\n- Reproducibility research: identifying papers with linked code for a given topic\n- ML education content: gathering papers that introduce or discuss specific methods for a glossary or course\n- Dataset discovery: browsing ML datasets by keyword and data modality\n- Paper lookup: retrieving metadata and linked repositories for a specific paper by its arXiv ID",
+      "successRate": null,
+      "popularity": 1
+    },
+    {
       "id": "dataspryva~mls-and-north-american-soccer-teams-players",
       "actorId": "dOuBlkPvUD9a1Us54",
       "title": "MLS & North American Soccer Teams, Players & Results",
@@ -71159,7 +71307,7 @@
       "url": "https://apify.com/nimbryxo-studio/n8n-workflow-template-library-search-browse",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 0,
+        "totalRuns": 1,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -71212,7 +71360,7 @@
         },
         "isPPEPlatformUsagePaidByUser": true
       },
-      "readmeSummary": "## n8n Workflow Template Library\n\nSearches and retrieves workflow templates from n8n’s public template marketplace: performs full-text keyword search across template titles and descriptions, browses the full catalog by category (31 categories covering AI, CRM, DevOps, File Management, Productivity, Support, and more), and looks up templates by numeric ID. Returns full template records with metadata such as numeric identifiers, human-readable names and descriptions, assigned category, creator profile and verification status, public view counts, pricing information when applicable, creation and scrape timestamps, integration node metadata (per-node name, type and categories), flattened lists of integration display names and aggregated node categories, and direct template URLs. Designed for automation-template discovery and catalog analysis with emphasis on cloud-storage integrations (e.g., Dropbox) alongside cross-app integration mapping and AI workflow patterns.\n\n## Use cases\n\n- Dropbox integration discovery: find workflows that automate Dropbox syncing, backups, and file operations  \n- Automation research: explore how teams connect cloud storage with productivity tools via n8n workflows  \n- Template market analysis: analyze template popularity by view count and category  \n- Integration mapping: discover which SaaS tools and integrations are most commonly used together  \n- AI workflow trends: browse the AI category to inspect LLM/agent automation patterns  \n- Creator profiles: research template creators by profile metadata, verification status, view counts, and pricing information",
+      "readmeSummary": "## n8n Workflow Template Library: Search, Browse & Lookup\n\nThis Actor searches, browses, and retrieves templates from n8n's public workflow template library, which contains over 14,000 community-built automations. It supports keyword search, catalog browsing filtered by category or app integration, and lookup by numeric template ID or n8n.io workflow URL. It can also retrieve one of eight curated starter collections, such as Advanced AI, Cybersecurity, eCommerce Starter Pack, and Marketing/Growth Starter Pack. The Actor returns template titles, descriptions, categories, creator names and verification status, all-time and recent view counts, USD pricing and purchase links, creation, update, and publish dates, node lists and node type counts, and preview images. Optional detail enrichment adds the full node graph, recent views, and complete importable n8n workflow JSON. Results can be sorted by relevance, newest, oldest, or view count, and filtered by app integrations, minimum views, free or paid pricing, and verified creators.\n\n## Use cases\n\n- **Automation discovery:** Find ready-made n8n workflow templates for invoicing, lead generation, support triage, AI agents, and internal tooling.\n- **Integration mapping:** Identify which SaaS apps and integrations appear together in templates by filtering on exact app names and comparing node lists.\n- **Template market analysis:** Track view counts, pricing, creator verification, categories, and publish dates across the template catalog.\n- **AI and automation research:** Browse all 31 categories or the Advanced AI collection to study current agent and retrieval-augmented generation (RAG) patterns.\n- **Importable workflow library:** Extract complete importable workflow JSON for templates to inspect or adapt in n8n.\n- **Curated onboarding packs:** Retrieve the eight starter collections with template names, categories, nodes, and purchase links.",
       "successRate": null,
       "popularity": 1
     },
@@ -76736,7 +76884,7 @@
       "url": "https://apify.com/vexaloom-labs/similarweb-traffic-and-ai-chatbot-analytics",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 45,
+        "totalRuns": 53,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
@@ -79289,6 +79437,78 @@
       "popularity": 1
     },
     {
+      "id": "nimbryxo-studio~tvmaze-tv-show-episode-cast-and-air-schedule",
+      "actorId": "sdxAceOEZngSJiEXs",
+      "title": "TVMaze TV Show, Episode, Cast & Air Schedule Extractor",
+      "description": "Search TV shows, pull full episode lists, browse a country's daily air schedule, or look up people, with ratings, genres, network/streaming platform and cross-reference IDs. No API key required.",
+      "categories": [
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "ENTERTAINMENT_AND_STREAMING",
+        "VIDEOS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/wJUWIsZOkwgfOq12Q4QYvpiADCD8kLp-25HVmtp47rQ/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vSVlnQkRpWHRIT2lqQWFVZWwtYWN0b3Itc2R4QWNlT0VabmdTSmlFWHMtQWJQYjJqOHMxbC1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/nimbryxo-studio/tvmaze-tv-show-episode-cast-and-air-schedule",
+      "stats": {
+        "totalUsers": 1,
+        "totalRuns": 0,
+        "totalUsers7Days": 0,
+        "totalUsers30Days": 0,
+        "totalUsers90Days": 0,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## TVMaze TV Show, Episode, Cast & Air Schedule Extractor\n\nThis Actor extracts TV show, episode, cast, and broadcast schedule data from the TVMaze database, a free, community-curated catalog of tens of thousands of TV shows worldwide. It searches shows by title or keyword, browses shows filtered by genre and airing status, retrieves complete episode guides with air dates and synopses, returns a country's daily TV air schedule, and looks up actors and directors. Show records include user ratings, genres, production type, airing status, runtime, premiere and end dates, broadcast network or streaming platform, poster images, official website, and IMDb and TheTVDB cross-reference IDs where available. Summaries are returned as plain text with HTML removed. Keywords: TV shows, TV series, episodes, episode guide, TV schedule, broadcast schedule, air dates, ratings, genres, networks, streaming platforms, cast, actors, directors, TVMaze, IMDb ID, TheTVDB ID, TV metadata.\n\n## Use cases\n\n- Recommendation engines: building a TV show catalog with genres, ratings, and network or streaming metadata\n- Episode guides: compiling complete episode lists with air dates and synopses for show trackers\n- Content calendars: retrieving a country's daily air schedule to show what is on television tonight\n- Cross-dataset joins: matching shows to other TV and film datasets using IMDb and TheTVDB IDs\n- Cast directories: building actor and director reference tables from people lookups",
+      "successRate": null,
+      "popularity": 1
+    },
+    {
       "id": "xyrelith-data~twitch-clip-highlight-mp4-downloader",
       "actorId": "XtdHFubJRRIccMx6c",
       "title": "Twitch Clip & Highlight MP4 Downloader",
@@ -81489,7 +81709,7 @@
       "url": "https://apify.com/nimbryxo-studio/wildberries-product-price-and-review-scraper",
       "stats": {
         "totalUsers": 1,
-        "totalRuns": 17,
+        "totalRuns": 18,
         "totalUsers7Days": 0,
         "totalUsers30Days": 0,
         "totalUsers90Days": 0,
