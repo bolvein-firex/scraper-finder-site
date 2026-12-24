@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T02:07:37.679Z",
+  "generatedAt": "2026-12-24T02:53:56.766Z",
   "orgCount": 5,
   "actorCount": 1172,
   "actors": [
@@ -224,7 +224,7 @@
       "url": "https://apify.com/vexaloom-labs/facebook-page-and-profile-finder-by-keyword-or-url",
       "stats": {
         "totalUsers": 22,
-        "totalRuns": 536,
+        "totalRuns": 537,
         "totalUsers7Days": 2,
         "totalUsers30Days": 6,
         "totalUsers90Days": 10,
@@ -2355,7 +2355,7 @@
       "url": "https://apify.com/vexaloom-labs/amazon-customer-review-and-rating-summary-scraper",
       "stats": {
         "totalUsers": 4,
-        "totalRuns": 199,
+        "totalRuns": 209,
         "totalUsers7Days": 1,
         "totalUsers30Days": 2,
         "totalUsers90Days": 3,
@@ -15092,6 +15092,78 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## Designer Portfolio Finder: 99designs, Behance & Dribbble\n\nDesigner Portfolio Finder is a scraper for finding freelance designers and creative portfolio work across six platforms: 99designs, DesignCrowd, Behance, Dribbble, Designhill, and Carbonmade. It searches designer directories by keyword, design category, or country, opens specific designer profiles, and collects portfolio projects, shots, trending work, and tag-based listings. Designer records include details such as level, rank, ratings, reviews, contest wins, earnings, follower counts, skills, languages, certifications, and hire availability. Project and shot records include titles, descriptions, publication dates, engagement counts, tags, tools, creative fields, and owner information. Results can be filtered by platform, rating, earnings, followers, and availability.\n\n## Use cases\n\n- **Talent sourcing:** Compare designer profiles by platform, category, country, rating, followers, and availability.\n- **Portfolio research:** Collect project metadata, tags, tools, and engagement counts from Behance and Dribbble.\n- **Contest and earnings screening:** Identify 99designs and DesignCrowd designers by contest record, rank, and earnings.\n- **Agency and studio discovery:** Find agencies and solo creatives with public portfolios and hiring signals.",
+      "successRate": null,
+      "popularity": 102
+    },
+    {
+      "id": "dataspryva~deviantart-artwork-search-gallery-and-trending",
+      "actorId": "kRArTHZZpiZh36Qda",
+      "title": "DeviantArt Artwork Search, Gallery & Trending Feed",
+      "description": "Collect DeviantArt artwork by keyword, tag, artist gallery, Daily Deviations or direct URL. Returns signed images, stats, AI and maturity flags, licence, dimensions, tags and artist profile data.",
+      "categories": [
+        "COLLECT_AND_DISTRIBUTE_CONTENT",
+        "SOCIAL_MEDIA",
+        "SOCIAL_POSTS",
+        "RUN"
+      ],
+      "pictureUrl": "https://images.apifyusercontent.com/-yQLvwMH3T343id8HaCoM7450APZr1i8pm4qMbiIUvQ/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20venE4bEticEx6VGpHRGF5UEMtYWN0b3Ita1JBclRIWlpwaVpoMzZRZGEtNGQzcGFlV2ZKRC1sb2dvLnBuZw.webp",
+      "url": "https://apify.com/dataspryva/deviantart-artwork-search-gallery-and-trending",
+      "stats": {
+        "totalUsers": 2,
+        "totalRuns": 43,
+        "totalUsers7Days": 1,
+        "totalUsers30Days": 1,
+        "totalUsers90Days": 1,
+        "actorReviewRating": 0,
+        "actorReviewCount": 0
+      },
+      "pricing": {
+        "pricingModel": "PAY_PER_EVENT",
+        "pricingPerEvent": {
+          "actorChargeEvents": {
+            "apify-actor-start": {
+              "eventTitle": "Actor Start",
+              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
+              "isOneTimeEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.1
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.077
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.053
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.03
+                }
+              }
+            },
+            "apify-default-dataset-item": {
+              "eventTitle": "result",
+              "eventDescription": "Single result in the default dataset.",
+              "isPrimaryEvent": true,
+              "eventTieredPricingUsd": {
+                "FREE": {
+                  "tieredEventPriceUsd": 0.00099
+                },
+                "BRONZE": {
+                  "tieredEventPriceUsd": 0.00082
+                },
+                "SILVER": {
+                  "tieredEventPriceUsd": 0.00066
+                },
+                "GOLD": {
+                  "tieredEventPriceUsd": 0.00049
+                }
+              }
+            }
+          }
+        },
+        "isPPEPlatformUsagePaidByUser": true
+      },
+      "readmeSummary": "## DeviantArt Artwork Search, Gallery & Trending Feed\n\nCollects artwork and related metadata from DeviantArt public pages by keyword search, tag browsing, artist gallery traversal, the Daily Deviations feed, or direct artwork URLs/IDs. The Actor scrapes DeviantArt pages and extracts structured artwork metadata (title, artist attribution, publication time, media and file types, language, licence and daily-deviation flag), engagement statistics (views, favourites, comments, downloads, private collections), and rights/provenance flags (mature/sensitive, downloadable, AI-generated, AI-use-disallowed). It constructs signed preview and thumbnail media URLs from page image tokens and captures display dimensions; optional detail enrichment adds tags, full descriptions, original image dimensions, file size, original file type and watermark indicators; optional artist-profile enrichment adds watcher counts, deviation counts, pageviews and join date. The Actor supports both image and literature content (literature list modes return text excerpts and omit image fields), de-duplicates records by artwork ID, omits empty fields when sources lack data, and provides controls for content filtering, ordering and maximum collection depth.\n\n## Use cases\n\n- Find new artwork around a theme, fandom or tag.\n- Monitor an artist's public gallery over time.\n- Track which genres and creators appear in the Daily Deviations feed.\n- Build mood boards or training sets from signed preview images and attribution metadata.\n- Compare engagement across tags and creators.",
       "successRate": null,
       "popularity": 102
     },
@@ -61070,78 +61142,6 @@
         "isPPEPlatformUsagePaidByUser": true
       },
       "readmeSummary": "## Depositphotos Stock Media Search & Portfolio Scraper\n\nA scraper and search agent for Depositphotos that performs anonymous web-session queries against the site's JSON search and media endpoints to collect structured stock-media metadata and public preview assets. It supports keyword searches, saved search/portfolio/asset URLs, contributor portfolio browsing and exact-asset detail fetches; applies media-type, sort, orientation, people, color, editorial/AI and license filters; pages results and batches detail requests for efficiency; retries on rate limits and refreshes anonymous sessions automatically. The Actor returns per-asset structured records including identifying metadata, title and description, alternative text and filename, media classification (photo/vector/illustration/video/editorial/AI/free), contributor metadata, keyword and category lists (available via additional detail requests), dimensions and orientation, video duration, thumbnails and preview URLs, asset and source page URLs, upload dates, license availability (standard/extended/free), engagement metrics (ratings/views), and search-context metadata (query, media type, sort, rank, portfolio info).\n\n## Use cases\n\n- Stock keyword and concept research before buying credits\n- Contributor portfolio monitoring and catalog audits\n- Building visual search indexes and moodboards from public previews\n- Editorial image tracking for news and media teams\n- Comparing license availability across collections",
-      "successRate": null,
-      "popularity": 1
-    },
-    {
-      "id": "dataspryva~deviantart-artwork-search-gallery-and-trending",
-      "actorId": "kRArTHZZpiZh36Qda",
-      "title": "DeviantArt Artwork Search, Gallery & Trending Feed",
-      "description": "Collect DeviantArt artwork by keyword, tag, artist gallery, Daily Deviations or direct URL. Returns signed images, stats, AI and maturity flags, licence, dimensions, tags and artist profile data.",
-      "categories": [
-        "COLLECT_AND_DISTRIBUTE_CONTENT",
-        "SOCIAL_MEDIA",
-        "SOCIAL_POSTS",
-        "RUN"
-      ],
-      "pictureUrl": "https://images.apifyusercontent.com/-yQLvwMH3T343id8HaCoM7450APZr1i8pm4qMbiIUvQ/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20venE4bEticEx6VGpHRGF5UEMtYWN0b3Ita1JBclRIWlpwaVpoMzZRZGEtNGQzcGFlV2ZKRC1sb2dvLnBuZw.webp",
-      "url": "https://apify.com/dataspryva/deviantart-artwork-search-gallery-and-trending",
-      "stats": {
-        "totalUsers": 1,
-        "totalRuns": 42,
-        "totalUsers7Days": 0,
-        "totalUsers30Days": 0,
-        "totalUsers90Days": 0,
-        "actorReviewRating": 0,
-        "actorReviewCount": 0
-      },
-      "pricing": {
-        "pricingModel": "PAY_PER_EVENT",
-        "pricingPerEvent": {
-          "actorChargeEvents": {
-            "apify-actor-start": {
-              "eventTitle": "Actor Start",
-              "eventDescription": "Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).",
-              "isOneTimeEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.1
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.077
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.053
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.03
-                }
-              }
-            },
-            "apify-default-dataset-item": {
-              "eventTitle": "result",
-              "eventDescription": "Single result in the default dataset.",
-              "isPrimaryEvent": true,
-              "eventTieredPricingUsd": {
-                "FREE": {
-                  "tieredEventPriceUsd": 0.00099
-                },
-                "BRONZE": {
-                  "tieredEventPriceUsd": 0.00082
-                },
-                "SILVER": {
-                  "tieredEventPriceUsd": 0.00066
-                },
-                "GOLD": {
-                  "tieredEventPriceUsd": 0.00049
-                }
-              }
-            }
-          }
-        },
-        "isPPEPlatformUsagePaidByUser": true
-      },
-      "readmeSummary": "## DeviantArt Artwork Search, Gallery & Trending Feed\n\nCollects artwork and related metadata from DeviantArt public pages by keyword search, tag browsing, artist gallery traversal, the Daily Deviations feed, or direct artwork URLs/IDs. The Actor scrapes DeviantArt pages and extracts structured artwork metadata (title, artist attribution, publication time, media and file types, language, licence and daily-deviation flag), engagement statistics (views, favourites, comments, downloads, private collections), and rights/provenance flags (mature/sensitive, downloadable, AI-generated, AI-use-disallowed). It constructs signed preview and thumbnail media URLs from page image tokens and captures display dimensions; optional detail enrichment adds tags, full descriptions, original image dimensions, file size, original file type and watermark indicators; optional artist-profile enrichment adds watcher counts, deviation counts, pageviews and join date. The Actor supports both image and literature content (literature list modes return text excerpts and omit image fields), de-duplicates records by artwork ID, omits empty fields when sources lack data, and provides controls for content filtering, ordering and maximum collection depth.\n\n## Use cases\n\n- Find new artwork around a theme, fandom or tag.\n- Monitor an artist's public gallery over time.\n- Track which genres and creators appear in the Daily Deviations feed.\n- Build mood boards or training sets from signed preview images and attribution metadata.\n- Compare engagement across tags and creators.",
       "successRate": null,
       "popularity": 1
     },
